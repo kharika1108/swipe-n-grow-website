@@ -2,7 +2,12 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import swipeLogo from './assets/Logo.png';
 
-export default function Navbar({ isSignUp = false, showLogo = true }) {
+export default function Navbar({ isSignUp = false, showLogo = true, active = '' }) {
+  const linkClass = (key) =>
+    active === key
+      ? 'bg-[#1E3A8A] text-white px-5 py-2 rounded-full transition-colors'
+      : 'hover:text-green-600 transition-colors';
+
   return (
     <header className="absolute top-0 left-0 w-full px-16 py-8 flex items-center justify-between z-10">
       {/* Left Area */}
@@ -12,10 +17,10 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
         </div>
       ) : (
         <nav className="flex items-center gap-10 text-[12px] font-semibold text-gray-800 tracking-wide">
-          <Link to="/" className="hover:text-green-600 transition-colors">Home</Link>
-          <a href="#" className="hover:text-green-600 transition-colors">Plans</a>
-          <a href="#" className="hover:text-green-600 transition-colors">Calculator</a>
-          <a href="#" className="hover:text-green-600 transition-colors">Portfolio</a>
+          <Link to="/" className={linkClass('home')}>Home</Link>
+          <Link to="/plans" className={linkClass('plans')}>Plans</Link>
+          <Link to="/calculator" className={linkClass('calculator')}>Calculator</Link>
+          <Link to="/portfolio" className={linkClass('portfolio')}>Portfolio</Link>
         </nav>
       )}
 

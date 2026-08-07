@@ -4,6 +4,7 @@ import clientsImg from './assets/Clients.jpeg';
 import LoginBackground from './LoginBackground';
 import Navbar from './Navbar';
 
+
 export default function LoginPage() {
   return (
     <div className="relative min-h-screen w-full bg-white font-sans overflow-hidden flex flex-col items-center justify-center">
