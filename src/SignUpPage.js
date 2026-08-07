@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import swipeLogo from './assets/Logo.png';
-import clientsImg from './assets/Clients.jpeg';
+import clientsImg from './assets/Clients.png';
 import LoginBackground from './LoginBackground';
 import Navbar from './Navbar';
 
@@ -21,15 +21,14 @@ export default function SignUpPage() {
 
                 <div className="flex flex-col items-center z-20">
 
-                    {/* ── Center: Form Card ── */}
                     <div
                         className="backdrop-blur-md flex flex-col items-center relative mt-5"
                         style={{
-                            width: '420px',
+                            width: '400px',
                             borderRadius: '24px',
                             boxShadow: '0px 0px 0px rgba(0,0,0,0.04)',
-                            padding: '40px 48px',
-                            gap: '18px',
+                            padding: '48px 48px',
+                            gap: '24px',
                             boxSizing: 'border-box',
                         }}
                     >
@@ -49,14 +48,12 @@ export default function SignUpPage() {
                         {/* Heading */}
                         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px' }}>
                             <h2
-                                className="text-[26px] font-medium leading-none text-gray-900 "
-                                style={{ fontFamily: "'Google Sans Flex'" }}
+                                style={{ fontFamily: "'Google Sans Flex'", fontWeight: 500, fontSize: '26px', color: '#000000', fontStyle: 'medium', lineHeight: '100%', letterSpacing: '0%' }}
                             >
                                 Create your account
                             </h2>
                             <p
-                                className="text-[12px] font-medium text-center"
-                                style={{ color: '#475569', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
+                                style={{ color: '#00000080', fontFamily: "'Google Sans Flex'", fontWeight: 500, fontSize: '12px', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'medium', textAlign: 'center' }}
                             >
                                 Join thousands of investors building a secure <br /> financial future with SwipeNGrow.
                             </p>
@@ -66,7 +63,9 @@ export default function SignUpPage() {
                         <form className="flex flex-col w-full" style={{ gap: '14px' }}>
                             {/* Email */}
                             <div className="flex flex-col w-full" style={{ gap: '6px' }}>
-                                <label className="text-[11px] font-medium text-gray-600 font-['Google Sans Flex']">Email Address</label>
+                                <label
+                                    style={{ fontFamily: "'Google Sans Flex'", fontWeight: 300, fontSize: '11px', color: '#000000', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'light' }}
+                                >Email Address</label>
                                 <input
                                     type="email"
                                     placeholder="name@gmail.com"
@@ -86,7 +85,7 @@ export default function SignUpPage() {
 
                             {/* Password */}
                             <div className="flex flex-col w-full" style={{ gap: '6px' }}>
-                                <label className="text-[11px] font-medium text-gray-600 font-['Google Sans Flex']">Password</label>
+                                <label style={{ fontFamily: "'Google Sans Flex'", fontWeight: 300, fontSize: '11px', color: '#000000', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'light' }}>Password</label>
                                 <div className="relative">
                                     <input
                                         type={showPassword ? "text" : "password"}
@@ -111,7 +110,7 @@ export default function SignUpPage() {
 
                             {/* Re-enter Password */}
                             <div className="flex flex-col w-full" style={{ gap: '6px' }}>
-                                <label className="text-[11px] font-medium text-gray-600 font-['Google Sans Flex']">Re enter Password</label>
+                                <label style={{ fontFamily: "'Google Sans Flex'", fontWeight: 300, fontSize: '11px', color: '#000000', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'light' }}>Re enter Password</label>
                                 <div className="relative">
                                     <input
                                         type={showConfirmPassword ? "text" : "password"}
@@ -137,10 +136,11 @@ export default function SignUpPage() {
                             {/* Terms Checkbox */}
                             <div className="flex items-start gap-2 mt-1">
                                 <input type="checkbox" className="mt-[2px]" />
-                                <p className="text-[10.5px] text-gray-500 font-['Google Sans Flex'] leading-snug">
+                                <p
+                                    style={{ fontFamily: "'Google Sans Flex'", fontWeight: 200, fontSize: '11px', color: '#00000080', lineHeight: '14px', letterSpacing: '0%', fontStyle: 'ExtraLight' }}>
                                     By creating an account, I agree to the{' '}
-                                    <a href="#" className="text-blue-500 font-medium hover:underline">Terms of service</a> and{' '}
-                                    <a href="#" className="text-blue-500 font-medium hover:underline">Privacy policy</a>
+                                    <a href="#" style={{ fontFamily: "'Google Sans Flex'", fontWeight: 500, fontSize: '11px', color: '#346ef6', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'ExtraLight' }}>Terms of service</a> and{' '}
+                                    <a href="#" style={{ fontFamily: "'Google Sans Flex'", fontWeight: 500, fontSize: '11px', color: '#346ef6', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'ExtraLight' }}>Privacy policy</a>
                                 </p>
                             </div>
 
@@ -149,15 +149,19 @@ export default function SignUpPage() {
                                 type="submit"
                                 style={{
                                     width: '100%',
-                                    background: '#1C64F2',
-                                    color: '#fff',
-                                    fontWeight: '600',
+                                    background: '#0044FF',
+                                    color: '#ffffff',
+                                    fontWeight: '500',
                                     fontSize: '13px',
                                     padding: '12px',
                                     borderRadius: '10px',
                                     border: 'none',
                                     cursor: 'pointer',
                                     marginTop: '4px',
+                                    fontFamily: 'Google Sans Flex"',
+                                    fontStyle: 'medium',
+                                    LetterSpacing: '0%',
+                                    HorizontalAlignment: 'center',
                                 }}
                             >
                                 Create Account
@@ -166,22 +170,24 @@ export default function SignUpPage() {
 
                         {/* Divider */}
                         <div className="flex items-center w-full gap-3">
-                            <div className="flex-1 h-[1px] bg-gray-200" />
-                            <span className="text-[10px] text-gray-400 font-['Google Sans Flex']">or continue with</span>
-                            <div className="flex-1 h-[1px] bg-gray-200" />
+                            <div className="flex-1 h-[1px] bg-[#00000040]" />
+                            <span style={{
+                                fontFamily: 'Inter', fontWeight: 600, fontSize: '11px', color: '#00000040', lineHeight: '100%', letterSpacing: '0%', fontStyle: 'Semi Bold', textAlign: 'center'
+                            }}>or continue with</span>
+                            <div className="flex-1 h-[1px] bg-[#00000040]" />
                         </div>
 
                         {/* Google Login */}
                         <button
                             type="button"
-                            className="w-full flex items-center justify-center gap-2 border border-gray-200 rounded-[10px] py-2.5 text-[12px] font-medium text-gray-700 hover:bg-gray-50 transition-colors"
+                            className="w-full flex items-center justify-center gap-2 border border-gray-200 rounded-[10px] py-2.5 text-[12px] font-semibold text-[#000000] hover:bg-gray-50 transition-colors font-['Google Sans Flex']"
                         >
                             <GoogleIcon />
                             Log in With Google
                         </button>
 
                         {/* Sign In */}
-                        <p className="text-[11px] text-gray-500 text-center font-['Google Sans Flex']">
+                        <p style={{ fontFamily: 'Roboto', fontWeight: 300, fontSize: '11px', color: '#000000', lineHeight: '23px', letterSpacing: '0%', fontStyle: 'Light' }}>
                             Already have an account?{' '}
                             <Link to="/login" className="text-blue-500 font-semibold hover:underline">Sign In</Link>
                         </p>
@@ -195,7 +201,7 @@ export default function SignUpPage() {
                 </div>
 
                 {/* ── Floating Badge: Secure & Trusted (Left) ── */}
-                <div className="absolute top-[45%] -translate-y-1/2 left-[70px] flex items-center gap-4 w-max">
+                <div className="hidden lg:flex absolute top-[45%] -translate-y-1/2 left-[60px] items-center gap-4 w-max">
                     <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
                         <div
                             className="absolute inset-0 pointer-events-none"
@@ -231,14 +237,14 @@ export default function SignUpPage() {
                         </svg>
                     </div>
                     <div className="flex flex-col gap-1">
-                        <p className="text-[13px] font-normal text-black font-['Poppins'] leading-none">Secure & Trusted</p>
-                        <p className="text-[11px] font-extralight text-gray-500 font-['Poppins'] leading-none max-w-[220px]">Bank-level security for peace <br />of mind</p>
+                        <p style={{ font: 'Poppins', fontWeight: 400, fontSize: '13px', color: '#000000', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', HorizontalAlignment: 'center', verticalAlignment: 'middle' }}>Secure & Trusted</p>
+                        <p style={{ font: 'Poppins', fontWeight: 275, fontSize: '11px', color: '#000000', fontStyle: 'ExtraLight', lineHeight: '100%', letterSpacing: '0%', HorizontalAlignment: 'center', verticalAlignment: 'middle' }}>Bank-level security for peace of mind</p>
                     </div>
                 </div>
 
                 {/* ── Floating Badge: Fast & Easy (Right) ── */}
                 {/* ── Floating Badge & Text (Right) ── */}
-                <div className="absolute top-[40%] -translate-y-1/2 right-[60px] flex flex-col gap-6 w-max">
+                <div className="hidden lg:flex absolute top-[35%] -translate-y-1/2 right-[60px] flex-col gap-6 w-max">
                     {/* Fast & Easy Badge */}
                     <div className="flex items-center gap-4">
                         <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
@@ -273,30 +279,31 @@ export default function SignUpPage() {
                             </svg>
                         </div>
                         <div className="flex flex-col gap-1">
-                            <p className="text-[13px] font-normal text-black font-['Poppins'] leading-none">Fast & Easy</p>
-                            <p className="text-[11px] font-light text-gray-500 font-['Poppins'] leading-none max-w-[220px]">Invest, track & grow effortlessly</p>
+                            <p style={{ font: 'Poppins', fontWeight: 400, fontSize: '13px', color: '#000000', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', HorizontalAlignment: 'center', verticalAlignment: 'middle' }}>Fast & Easy</p>
+                            <p style={{ font: 'Poppins', fontWeight: 300, fontSize: '11px', color: '#000000', fontStyle: 'Light', lineHeight: '100%', letterSpacing: '0%', HorizontalAlignment: 'center', verticalAlignment: 'middle' }}>Invest, track & grow effortlessly</p>
                         </div>
                     </div>
 
                     {/* Large Typography */}
-                    <h3 className="text-[28px] font-medium leading-[1.2] text-gray-400 font-['Poppins']">
+                    <h3 style={{ font: 'Poppins', fontWeight: 500, fontSize: '28px', color: '#00000033', fontStyle: 'Medium', lineHeight: '35px', letterSpacing: '-1%', verticalAlignment: 'Middle' }}>
                         Start Growing <br />
-                        Your <span className="text-[#00A651] font-semibold">Wealth</span> <br />
+                        Your <span style={{ font: 'Poppins', fontWeight: 500, fontSize: '28px', color: '#0DB561', fontStyle: 'Medium', lineHeight: '35px', letterSpacing: '-1%', verticalAlignment: 'Middle' }}>Wealth</span> <br />
                         Today
                     </h3>
                 </div>
 
             </div>
 
-            {/* ── Footer Elements ── */}
             <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 z-10 w-full">
-                <div className="text-[11px] font-medium text-gray-500 flex gap-3 mt-2">
+                {/* Legal Links */}
+                <div className="text-[11px] font-light text-[#000000] flex gap-3 mt-2 font=['Roboto']">
                     <a href="#" className="hover:text-gray-800 transition-colors">Privacy Policy</a>
                     <span>|</span>
                     <a href="#" className="hover:text-gray-800 transition-colors">Terms & Conditions</a>
                 </div>
 
-                <p className="text-[8.5px] text-gray-400">
+                {/* Copyright */}
+                <p className="text-[8.5px] text-[#020202] font-['Roboto'] font-light">
                     © Copyright 2024 - SwipeNGrow Private Limited. All Right Reserved.
                 </p>
             </div>

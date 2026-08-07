@@ -1,8 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import clientsImg from './assets/Clients.jpeg';
+import clientsImg from './assets/Clients.png';
 import LoginBackground from './LoginBackground';
 import Navbar from './Navbar';
+import Graph from './assets/Graph.png';
 
 
 export default function LoginPage() {
@@ -52,7 +53,7 @@ export default function LoginPage() {
                 Welcome Back !
               </h2>
               <p
-                className="text-[14px] font-medium"
+                className="text-[14px] font-semibold text-[#0F172A] font-['Google Sans Flex']"
                 style={{ color: '#0F172A', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
               >
                 Login to your account
@@ -63,7 +64,7 @@ export default function LoginPage() {
             <form className="flex flex-col w-full" style={{ gap: '16px' }}>
               {/* Email */}
               <div className="flex flex-col w-full" style={{ gap: '6px' }}>
-                <label className="text-[11px] font-medium text-gray-600 font-['Google Sans Flex']">Email</label>
+                <label className="text-[11px] font-regular text-[#344054] font-['Poppins']">Email</label>
                 <input
                   type="email"
                   placeholder="Enter your email"
@@ -84,8 +85,8 @@ export default function LoginPage() {
               {/* Password */}
               <div className="flex flex-col w-full" style={{ gap: '6px' }}>
                 <div className="flex justify-between items-center">
-                  <label className="text-[11px] font-medium text-gray-600 font-['Google Sans Flex']">Password</label>
-                  <a href="#" className="text-[11px] text-blue-500 font-medium hover:underline font-['Google Sans Flex']">Forgot ?</a>
+                  <label className="text-[11px] font-regular text-[#344054] font-['Poppins']">Password</label>
+                  <a href="#" className="text-[11px] text-[#1570EF] font-medium hover:underline font-['Poppins']">Forgot ?</a>
                 </div>
                 <div className="relative">
                   <input
@@ -97,7 +98,7 @@ export default function LoginPage() {
                       borderRadius: '10px',
                       border: '1px solid #D1D5DB',
                       fontSize: '12px',
-                      color: '#1F2937',
+                      color: '#98A2B3',
                       background: '#fff',
                       outline: 'none',
                       boxSizing: 'border-box',
@@ -117,15 +118,17 @@ export default function LoginPage() {
                 type="submit"
                 style={{
                   width: '100%',
-                  background: '#1C64F2',
+                  height: '40px',
+                  background: '#1570EF',
                   color: '#fff',
                   fontWeight: '600',
                   fontSize: '13px',
-                  padding: '12px',
                   borderRadius: '10px',
                   border: 'none',
                   cursor: 'pointer',
                   marginTop: '8px',
+                  fontFamily: 'Poppins',
+                  font: 'Semibold',
                 }}
               >
                 Log in now
@@ -133,9 +136,9 @@ export default function LoginPage() {
             </form>
 
             {/* Sign Up */}
-            <p className="text-[11px] text-gray-500 text-center font-['Google Sans Flex']">
+            <p className="text-[11px] text-[#98A2B3] text-center font-['Poppins']">
               Don't Have An Account ?{' '}
-              <Link to="/signup" className="text-blue-500 font-semibold hover:underline font-['Google Sans Flex']">Sign Up</Link>
+              <Link to="/signup" className="text-[#1570EF] font-regular hover:underline font-['Google Sans Flex']">Sign Up</Link>
             </p>
           </div>
 
@@ -167,8 +170,14 @@ export default function LoginPage() {
             </svg>
           </div>
           <div className="flex flex-col gap-1">
-            <p className="text-[13px] font-normal text-black font-['Poppins'] leading-none">Complete Control</p>
-            <p className="text-[11px] font-extralight text-gray-500 font-['Poppins'] leading-none max-w-[243px]">Withdraw or adjust your savings <br />anytime seamlessly</p>
+            <p className="text-[13px] font-regular text-black font-['Poppins'] leading-none">Complete Control</p>
+            <p
+              style={{
+                font: 'Poppins',
+                fontWeight: 275,
+                fontSize: '11px',
+              }}
+            >Withdraw or adjust your savings <br />anytime seamlessly</p>
           </div>
         </div>
 
@@ -187,14 +196,16 @@ export default function LoginPage() {
                 maskComposite: 'exclude',
               }}
             />
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00A651" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="relative z-10">
-              <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
-              <path d="M22 12A10 10 0 0 0 12 2v10z" />
-            </svg>
+            <img
+              src={Graph} alt="Graph" className="relative z-10 w-[20px] h-[20px] object-contain" />
           </div>
           <div className="flex flex-col gap-1">
-            <p className="text-[13px] font-normal text-black font-['Poppins'] leading-none">Smart Automation</p>
-            <p className="text-[11px] font-light text-gray-500 font-['Poppins'] leading-none max-w-[243px]">Save & invest your spare <br /> change automatically</p>
+            <p className="text-[13px] font-regular text-black font-['Poppins'] leading-none">Smart Automation</p>
+            <p style={{
+              font: 'Poppins',
+              fontWeight: 275,
+              fontSize: '11px',
+            }}>Save & invest your spare <br /> change automatically</p>
           </div>
         </div>
 
@@ -203,14 +214,14 @@ export default function LoginPage() {
       {/* ── Footer Elements ── */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 z-10 w-full">
         {/* Legal Links */}
-        <div className="text-[11px] font-medium text-gray-500 flex gap-3 mt-2">
+        <div className="text-[11px] font-light text-[#000000] flex gap-3 mt-2 font=['Roboto']">
           <a href="#" className="hover:text-gray-800 transition-colors">Privacy Policy</a>
           <span>|</span>
           <a href="#" className="hover:text-gray-800 transition-colors">Terms & Conditions</a>
         </div>
 
         {/* Copyright */}
-        <p className="text-[8.5px] text-gray-400">
+        <p className="text-[8.5px] text-[#020202] font-['Roboto'] font-light">
           © Copyright 2024 - SwipeNGrow Private Limited. All Right Reserved.
         </p>
       </div>
