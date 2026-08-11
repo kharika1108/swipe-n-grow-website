@@ -4,6 +4,7 @@ import clientsImg from './assets/Clients.png';
 import LoginBackground from './LoginBackground';
 import Navbar from './Navbar';
 import Graph from './assets/Graph.png';
+import SliceGraph from './assets/SliceGraph.png';
 
 
 export default function LoginPage() {
@@ -196,8 +197,8 @@ export default function LoginPage() {
                 maskComposite: 'exclude',
               }}
             />
-            <img
-              src={Graph} alt="Graph" className="relative z-10 w-[20px] h-[20px] object-contain" />
+            <img src={SliceGraph} alt="Smart Automation" className="relative z-10 w-[20px] h-[20px] object-contain" />
+            
           </div>
           <div className="flex flex-col gap-1">
             <p className="text-[13px] font-regular text-black font-['Poppins'] leading-none">Smart Automation</p>
@@ -222,7 +223,7 @@ export default function LoginPage() {
 
         {/* Copyright */}
         <p className="text-[8.5px] text-[#020202] font-['Roboto'] font-light">
-          © Copyright 2024 - SwipeNGrow Private Limited. All Right Reserved.
+          © Copyright 2026 - SwipeNGrow Private Limited. All Right Reserved.
         </p>
       </div>
 

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import LoginBackground from './LoginBackground';
@@ -7,6 +8,7 @@ import Arrow from './assets/Arrow - Right.png';
 import PlanDetailsModal from './PlanDetailsModal';
 
 export default function PlansPage() {
+  const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('ALL');
   const [selectedPlan, setSelectedPlan] = useState(null);
 
@@ -134,7 +136,7 @@ export default function PlansPage() {
                   <div className="flex flex-col gap-4 font-['Poppins'] font-regular mb-8">
                     <div className="flex justify-between items-center text-[13px]">
                       <span className="text-[#000000]">Daily Interest</span>
-                      <span className="text-[#00A651] font-regular">{plan.dailyInterest}</span>
+                      <span className="text-[#00A651] font-semibold">{plan.dailyInterest}</span>
                     </div>
                     <div className="flex justify-between items-center text-[13px]">
                       <span className="text-[#000000]">Lock-in Period</span>
@@ -153,7 +155,10 @@ export default function PlansPage() {
                     >
                       Details
                     </button>
-                    <button className="flex-1 py-2 px-4 rounded-2xl bg-[#23489F] text-white text-[13px] font-medium flex items-center justify-center gap-1 hover:bg-[#1E3A8A] transition-colors font-['Poppins']">
+                    <button 
+                      onClick={() => navigate('/calculator', { state: { plan } })}
+                      className="flex-1 py-2 px-4 rounded-2xl bg-[#23489F] text-white text-[13px] font-medium flex items-center justify-center gap-1 hover:bg-[#1E3A8A] transition-colors font-['Poppins']"
+                    >
                       Get Started
                       <img src={Arrow} alt="Arrow" className=" w-4 h-4 object-contain" />
                     </button>

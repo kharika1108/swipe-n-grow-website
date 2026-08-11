@@ -304,7 +304,7 @@ export default function SignUpPage() {
 
                 {/* Copyright */}
                 <p className="text-[8.5px] text-[#020202] font-['Roboto'] font-light">
-                    © Copyright 2024 - SwipeNGrow Private Limited. All Right Reserved.
+                    © Copyright 2026 - SwipeNGrow Private Limited. All Right Reserved.
                 </p>
             </div>
 

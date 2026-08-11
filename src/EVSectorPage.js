@@ -179,6 +179,14 @@ export default function EVSectorPage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
+                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/ev-sector" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
+                    <span className="text-[13px] font-semibold text-white">EV</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
                   <Link to="/real-estate" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
                     <span className="text-[13px] font-semibold text-black">
                       Real Estate
@@ -191,14 +199,7 @@ export default function EVSectorPage() {
                     <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
-                  <Link to="/portfolio" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
-                    <span className="text-[13px] font-semibold text-white">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
+                  
                 </div>
               </div>
             </div>

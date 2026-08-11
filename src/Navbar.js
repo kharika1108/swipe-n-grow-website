@@ -7,17 +7,17 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
   const location = useLocation();
 
   const isActive = (path) => location.pathname === path;
-  
+
   const isPortfolioActive = () => {
     return ['/real-estate', '/automobile', '/portfolio', '/ev-sector'].includes(location.pathname);
   };
 
   return (
     <header className="absolute top-0 left-0 w-full px-6 lg:px-16 py-6 lg:py-8 flex items-center justify-between z-50">
-      
+
       {/* Mobile Menu Button (Hamburger) */}
       {!isSignUp && (
-        <button 
+        <button
           className="lg:hidden z-[60] flex flex-col justify-center items-center w-8 h-8 space-y-1.5 focus:outline-none"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
@@ -38,17 +38,17 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
           <Link to="/plans" className={`transition-colors px-4 py-1.5 rounded-full ${isActive('/plans') ? 'bg-[#23489F] text-white' : 'hover:text-green-600'}`}>Plans</Link>
           <Link to="/calculator" className={`transition-colors px-4 py-1.5 rounded-full ${isActive('/calculator') ? 'bg-[#23489F] text-white' : 'hover:text-green-600'}`}>Calculator</Link>
           <div className="relative group">
-            <button 
+            <button
               className={`transition-colors px-4 py-1.5 rounded-full inline-flex items-center gap-1 focus:outline-none ${isPortfolioActive() ? 'bg-[#23489F] text-white' : 'hover:text-green-600'}`}
             >
               Portfolio
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-[1px]"><path d="m6 9 6 6 6-6"/></svg>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-[1px]"><path d="m6 9 6 6 6-6" /></svg>
             </button>
             <div className="absolute top-full left-0 mt-2 w-48 bg-white border border-gray-100 rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 flex flex-col py-2">
-              <Link to="/real-estate" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Real Estate</Link>
-              <Link to="/automobile" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/automobile') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Auto Mobile</Link>
               <Link to="/it-&-technology" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/it-&-technology') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>IT & Technology</Link>
               <Link to="/ev-sector" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/ev-sector') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>EV</Link>
+              <Link to="/real-estate" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Real Estate</Link>
+              <Link to="/automobile" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/automobile') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Auto Mobile</Link>
             </div>
           </div>
         </nav>
@@ -57,7 +57,7 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
       {/* Center Area (Logo) */}
       <div className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 ${isSignUp ? 'hidden lg:block' : ''}`}>
         {(!isSignUp && showLogo) && (
-          <img src={swipeLogo} alt="SwipeNGrow" className="w-[120px] lg:w-[160px] h-auto object-contain" />
+          <img src={swipeLogo} alt="SwipeNGrow" className="w-[120px] lg:w-[230px] h-auto object-contain" />
         )}
       </div>
 
@@ -81,7 +81,7 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
             <div className="flex flex-col items-center">
               <button className={`transition-colors flex items-center gap-1 focus:outline-none text-[18px] font-medium tracking-wide font-['Poppins'] ${isPortfolioActive() ? 'text-[#23489F]' : 'hover:text-green-600'}`}>
                 Portfolio
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-[1px]"><path d="m6 9 6 6 6-6"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-[1px]"><path d="m6 9 6 6 6-6" /></svg>
               </button>
               <div className="flex flex-col items-center gap-3 mt-3 text-[14px] text-gray-500">
                 <Link to="/real-estate" onClick={() => setIsMenuOpen(false)} className={`transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'hover:text-[#23489F]'}`}>Real Estate</Link>

@@ -18,24 +18,21 @@ import vector1 from './assets/Vector 1.png';
 import vector2 from './assets/Vector 2.png';
 import vector3 from './assets/Vector 3.png';
 import Activity from './assets/Activity.png';
-import history1 from "./assets/History1.png";
-import history2 from "./assets/History2.png";
-import history3 from "./assets/History3.png";
-import history4 from "./assets/History4.png";
 import Shield from "./assets/blackshield.png";
-import testimonials1 from "./assets/testimonials1.png";
-import testimonials2 from "./assets/testimonials2.png";
-import testimonials3 from "./assets/testimonials3.png";
-import testimonials4 from "./assets/testimonials4.png";
-import testimonials5 from "./assets/testimonials5.png";
+import client1 from './assets/indian_avatar_1_1786188562991.png';
+import client2 from './assets/indian_avatar_2_1786188573587.png';
+import client3 from './assets/indian_avatar_3_1786188585960.png';
+import client4 from './assets/indian_avatar_4_1786188598608.png';
+import client5 from './assets/indian_avatar_5_1786188629432.png';
+import client6 from './assets/indian_avatar_6_1786189445311.png';
+import client7 from './assets/indian_avatar_7_1786189457262.png';
+import client8 from './assets/indian_avatar_8_1786189467907.png';
+import client9 from './assets/indian_avatar_9_1786189479716.png';
+import client10 from './assets/indian_avatar_10_1786189495983.png';
+import client11 from './assets/indian_avatar_11_1786189508341.png';
+import client12 from './assets/indian_avatar_12_1786189519450.png';
+import teluguAvatar1 from './assets/telugu_avatar_1_1786189904311.png';
 import Cotation from "./assets/cotation.png";
-import Calling from "./assets/Calling.png";
-import Message from "./assets/Message.png";
-import Instagram from "./assets/Instagram.png";
-import LinkedIn from "./assets/LinkedIn.png";
-import Youtube from "./assets/Youtube.png";
-import Facebook from "./assets/Facebook.png";
-import Heart from "./assets/Heart.png";
 import b1 from './assets/b1.png';
 import b2 from './assets/b2.png';
 import b3 from './assets/b3.png';
@@ -44,6 +41,32 @@ import LoginBackground from './LoginBackground';
 import Footer from './Footer';
 import Navbar from './Navbar';
 
+
+const HistoryGraphic = ({ isSquare, className, avatars }) => (
+  <div className={`flex items-center w-[217px] h-[91px] max-w-none ${className}`}>
+    <div className="flex -space-x-2 z-10">
+      <img className={`w-9 h-9 object-cover border-2 border-[#FAFAFA] shadow-sm ${isSquare ? 'rounded-[8px]' : 'rounded-full'}`} src={avatars[0]} alt="Team" />
+      <img className={`w-9 h-9 object-cover border-2 border-[#FAFAFA] shadow-sm ${isSquare ? 'rounded-[8px]' : 'rounded-full'}`} src={avatars[1]} alt="Team" />
+      <img className={`w-9 h-9 object-cover border-2 border-[#FAFAFA] shadow-sm ${isSquare ? 'rounded-[8px]' : 'rounded-full'}`} src={avatars[2]} alt="Team" />
+    </div>
+    <div className="flex-1 h-[1px] bg-gray-300 relative ml-3">
+      <div className="absolute -right-2 top-1/2 -translate-y-1/2 text-gray-400 text-[18px] font-light leading-none">+</div>
+    </div>
+  </div>
+);
+
+const MobileHistoryGraphic = ({ isSquare, avatars }) => (
+  <div className="flex items-center h-[34px] mt-4">
+    <div className="flex -space-x-2 z-10">
+      <img className={`w-8 h-8 object-cover border-2 border-[#FAFAFA] shadow-sm ${isSquare ? 'rounded-[8px]' : 'rounded-full'}`} src={avatars[0]} alt="Team" />
+      <img className={`w-8 h-8 object-cover border-2 border-[#FAFAFA] shadow-sm ${isSquare ? 'rounded-[8px]' : 'rounded-full'}`} src={avatars[1]} alt="Team" />
+      <img className={`w-8 h-8 object-cover border-2 border-[#FAFAFA] shadow-sm ${isSquare ? 'rounded-[8px]' : 'rounded-full'}`} src={avatars[2]} alt="Team" />
+    </div>
+    <div className="w-[100px] h-[1px] bg-gray-300 relative ml-3">
+      <div className="absolute -right-2 top-1/2 -translate-y-1/2 text-gray-400 text-[18px] font-light leading-none">+</div>
+    </div>
+  </div>
+);
 
 function WhyChooseSection() {
   return (
@@ -83,7 +106,7 @@ function WhyChooseSection() {
             <img src={b2} alt="Diversified Investment Strategy background" className="absolute inset-0 w-full h-full object-contain" />
             <div className="absolute inset-0 p-8 flex flex-col justify-center text-right">
               <h3 className="text-[18px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
-                Diversified Investment Strategy<br />Model
+                Diversified Investment Strategy Model
               </h3>
               <p className="text-[12px] md:text-[13px] text-[#000000] mt-3 leading-relaxed font-['Poppins'] pl-8 font-regular">
                 We allocate investments across different sectors to balance risk and create a structured approach that supports consistent performance <br />over time.
@@ -186,8 +209,24 @@ function WhyChooseSection() {
               </div>
             </div>
             {/* Widget 3 (Pill) */}
-            <div className="lg:absolute lg:top-[220px] lg:left-0 flex items-center justify-start lg:justify-center mix-blend-multiply">
-              <img src={Client} alt="Happy clients" className="h-[48px] w-auto object-contain" />
+            <div className="lg:absolute lg:top-[220px] lg:left-0 flex items-center justify-start lg:justify-center gap-4 bg-[#f8f9fa] rounded-full px-5 py-2.5 shadow-sm border border-gray-100 w-max z-10">
+              <div className="flex -space-x-3">
+                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client1} alt="Client 1" />
+                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client2} alt="Client 2" />
+                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client3} alt="Client 3" />
+                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client4} alt="Client 4" />
+                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client5} alt="Client 5" />
+              </div>
+              <div className="flex flex-col">
+                <div className="flex gap-0.5">
+                  {[1, 2, 3, 4, 5].map((star) => (
+                    <svg key={star} width="12" height="12" viewBox="0 0 24 24" fill="#ff5a36" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                    </svg>
+                  ))}
+                </div>
+                <span className="text-[11px] text-gray-500 font-['Poppins']">115+ happy clients</span>
+              </div>
             </div>
           </div>
         </div>
@@ -336,31 +375,31 @@ function OurInvestmentsSection() {
       name: "Ram Reddy",
       role: "Working Professional",
       text: "What I liked most about SwipeNGrow is the flexibility in plans and the easy onboarding process. It made investing simple for someone like me who is just getting started.",
-      img: testimonials1
+      img: teluguAvatar1
     },
     {
       name: "Kabir Mehta",
       role: "Entrepreneur",
       text: "The dashboard is very user-friendly and gives proper updates on my investments. SwipeNGrow made the entire process simple and easy to understand for beginners.",
-      img: testimonials2
+      img: client8
     },
     {
       name: "Vikram Malhotra",
       role: "Small Business Owner",
-      text: "SwipeNGrow helped me start my investment journey with confidence. The platform is simple to use, and the plans are flexible.",
-      img: testimonials3
+      text: "SwipeNGrow helped me start my investment journey with confidence. The platform is simple to use, and the plans are flexible. As a small business owner, balancing risks is my top priority.",
+      img: client10
     },
     {
       name: "Rahul Sharma",
       role: "Happy Client",
-      text: "SwipeNGrow makes growing savings smooth, clear, and easy to follow step-by-step.",
-      img: testimonials4
+      text: "SwipeNGrow makes growing savings smooth, clear, and easy to follow step-by-step. Before finding this platform, I found traditional investing quite overwhelming. Now, I feel empowered.",
+      img: client12
     },
     {
       name: "Rohan Gupta",
       role: "Digital Marketer",
-      text: "Investing used to be intimidating. SwipeNGrow changed that with their friendly app and clear guidance.",
-      img: testimonials5
+      text: "Investing used to be intimidating. SwipeNGrow changed that with their friendly app and clear guidance. I can't recommend them enough! The intuitive interface, combined with deeply researched.",
+      img: client6
     }
   ];
   return (
@@ -400,9 +439,9 @@ function OurInvestmentsSection() {
               {cards.map((card, idx) => {
                 const isClickable = idx === 0 || idx === 1 || idx === 2 || idx === 3;
                 const CardWrapper = isClickable ? Link : 'div';
-                const targetPath = idx === 0 ? '/portfolio' : (idx === 1 ? '/ev-sector' : (idx === 2 ? '/real-estate' : (idx === 3 ? '/automobile' : undefined)));
+                const targetPath = idx === 0 ? '/it-&-technology' : (idx === 1 ? '/ev-sector' : (idx === 2 ? '/real-estate' : (idx === 3 ? '/automobile' : undefined)));
                 const wrapperProps = isClickable ? { to: targetPath } : {};
-                
+
                 return (
                   <CardWrapper
                     key={idx}
@@ -460,7 +499,7 @@ function OurInvestmentsSection() {
                 <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Optimized internal processes and enhanced <br />system performance to support a growing <br /> number of users and investments.
                 </p>
-                <img src={history1} alt="2023 History" className="w-[217px] h-[91px] object-contain -mt-9 max-w-none" />
+                <HistoryGraphic isSquare={false} className="-mt-4" avatars={[client1, client2, client3]} />
               </div>
               {/* Block 2024 */}
               <div className="absolute left-[280px] top-[140px] w-[240px] flex flex-col items-start z-10">
@@ -469,7 +508,7 @@ function OurInvestmentsSection() {
                 <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Introduced enhanced tracking tools and <br />smoother processes to improve user <br />experience and investment management.
                 </p>
-                <img src={history2} alt="2024 History" className="w-[217px] h-[91px] object-contain -mt-2 max-w-none" />
+                <HistoryGraphic isSquare={true} className="-mt-3" avatars={[client4, client5, client6]} />
               </div>
               {/* Block 2025 */}
               <div className="absolute left-[560px] top-0 w-[240px] flex flex-col items-start z-10">
@@ -478,7 +517,7 @@ function OurInvestmentsSection() {
                 <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Expanded into more sectors and strengthened <br />diversified strategies to support long term <br />growth for users.
                 </p>
-                <img src={history3} alt="2025 History" className="w-[217px] h-[91px] object-contain -mt-9 max-w-none" />
+                <HistoryGraphic isSquare={false} className="-mt-5" avatars={[client7, client8, client9]} />
               </div>
               {/* Block 2026 */}
               <div className="absolute left-[840px] top-[140px] w-[240px] flex flex-col items-start z-10">
@@ -487,7 +526,7 @@ function OurInvestmentsSection() {
                 <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Continuing to evolve with new technologies and investment strategies while focusing on long - term growth.
                 </p>
-                <img src={history4} alt="2026 History" className="w-[217px] h-[91px] object-contain -mt-3 max-w-none" />
+                <HistoryGraphic isSquare={true} className="-mt-3" avatars={[client10, client11, client12]} />
               </div>
             </div>
             {/* Mobile Fallback */}
@@ -496,25 +535,25 @@ function OurInvestmentsSection() {
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2023</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Strengthening Operations</h4>
                 <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Optimized internal processes and enhanced system performance to support a growing number of users and investments.</p>
-                <img src={history1} alt="2023" className="h-[30px] object-contain mt-4" />
+                <MobileHistoryGraphic isSquare={false} avatars={[client1, client2, client3]} />
               </div>
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2024</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Advanced Platform Features</h4>
                 <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Introduced enhanced tracking tools and smoother processes to improve user experience and investment management.</p>
-                <img src={history2} alt="2024" className="h-[30px] object-contain mt-4" />
+                <MobileHistoryGraphic isSquare={true} avatars={[client4, client5, client6]} />
               </div>
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2025</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Scaling Investment Opportunities</h4>
                 <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Expanded into more sectors and strengthened diversified strategies to support long term growth for users.</p>
-                <img src={history3} alt="2025" className="h-[30px] object-contain mt-4" />
+                <MobileHistoryGraphic isSquare={false} avatars={[client7, client8, client9]} />
               </div>
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2026</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Future Focus and Innovation</h4>
                 <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Continuing to evolve with new technologies and investment strategies while focusing on long - term growth.</p>
-                <img src={history4} alt="2026" className="h-[30px] object-contain mt-4" />
+                <MobileHistoryGraphic isSquare={true} avatars={[client10, client11, client12]} />
               </div>
             </div>
           </div>
@@ -535,9 +574,9 @@ function OurInvestmentsSection() {
             </h2>
             {/* Cards Row Container */}
             <div className="w-full overflow-hidden">
-              <div className="flex gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-10 " style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
+              <div className="flex items-stretch gap-8 overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-10 " style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
                 {testimonialsData.map((testimonial, idx) => (
-                  <div key={idx} className="relative w-[240px] shrink-0 snap-center bg-white rounded-3xl p-5 border border-gray-200 shadow-[0_8px_30px_rgba(0,0,0,0.04)] mt-6">
+                  <div key={idx} className="relative w-[240px] shrink-0 snap-center bg-white rounded-3xl p-5 border border-gray-200 shadow-[0_8px_30px_rgba(0,0,0,0.04)] mt-6 flex flex-col">
                     {/* Quote Icon */}
                     <div className="absolute -top-6 left-5 w-10 h-10 bg-[#120F0F] rounded-full flex items-center justify-center shadow-lg">
                       <img src={Cotation} alt="Quote" className="w-4 h-4 object-contain" />
@@ -551,7 +590,7 @@ function OurInvestmentsSection() {
                       ))}
                     </div>
                     {/* Text */}
-                    <p className="text-[13px] text-[#797979] font-['Manrope'] leading-relaxed mb-3 min-h-[80px]">
+                    <p className="flex-1 text-[13px] text-[#797979] font-['Manrope'] leading-relaxed mb-3 min-h-[80px]">
                       {testimonial.text}
                     </p>
                     {/* Divider */}
@@ -607,7 +646,7 @@ export default function HomePage() {
 
             {/* Subtitle */}
             <p className="text-[14px] text-[#00000099] text-center max-w-[600px] mt-6 leading-relaxed font-['Manrope']">
-              We provide structured investment solutions designed to help individuals achieve <br className="hidden md:block"/>
+              We provide structured investment solutions designed to help individuals achieve <br className="hidden md:block" />
               their goals, whether you're starting small.
             </p>
 
@@ -864,7 +903,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      
+
     </>
   );
 }

@@ -8,6 +8,7 @@ import GreenShield from './assets/greenshield.png';
 import GraduationCap from './assets/Graduate.png';
 import ChartIcon from './assets/Charts.png';
 import LinkedInIcon from './assets/LinkedIn-1.png';
+import Container from './Container';
 
 export default function TeamPage() {
    return (
@@ -262,36 +263,10 @@ export default function TeamPage() {
          </div>
 
          {/* CTA Banner */}
-         <div className="w-full px-6 md:px-16 max-w-[1400px] mx-auto relative z-10 mb-20">
-            <div className="w-full bg-[#0044FF] rounded-[24px] p-8 md:p-12 flex flex-col lg:flex-row items-center justify-between relative overflow-hidden">
+         <div className="w-full px-6 md:px-8 max-w-[1400px] mx-auto relative z-10 mb-20">
 
-               {/* Background S shapes (simulated with large text/svgs for effect, but we can just use SVG paths) */}
-               <svg className="absolute right-0 top-0 h-full w-auto opacity-20 pointer-events-none" viewBox="0 0 200 200" fill="none">
-                  <path d="M 150 20 C 150 20, 180 20, 180 50 C 180 80, 120 100, 120 130 C 120 160, 150 180, 150 180" stroke="white" strokeWidth="20" strokeLinecap="round" />
-                  <path d="M 50 100 C 50 100, 80 100, 80 130 C 80 160, 20 180, 20 210 C 20 240, 50 260, 50 260" stroke="white" strokeWidth="20" strokeLinecap="round" />
-               </svg>
-
-               <div className="flex flex-col text-white relative z-10 w-full lg:w-1/2 mb-8 lg:mb-0 text-center lg:text-left">
-                  <span className="text-[10px] font-semibold tracking-wider mb-2 uppercase opacity-80">Join Our Journey</span>
-                  <h3 className="text-[32px] md:text-[38px] font-semibold leading-tight mb-4">
-                     Ready to Grow With<br />Experts You Can Trust?
-                  </h3>
-                  <p className="text-[13px] opacity-90 max-w-[400px] mx-auto lg:mx-0">
-                     Let our team of experts guide you towards smarter investment decisions.
-                  </p>
-               </div>
-
-               <div className="flex flex-col sm:flex-row gap-4 relative z-10">
-                  <button className="bg-white text-[#0044FF] px-8 py-3 rounded-full text-[13px] font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
-                     Contact Our Team
-                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                  </button>
-                  <button className="bg-transparent border border-white text-white px-8 py-3 rounded-full text-[13px] font-semibold hover:bg-white/10 transition-colors flex items-center justify-center gap-2">
-                     Join SwipeNGrow
-                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                  </button>
-               </div>
-            </div>
+            <Container />
+            
          </div>
 
          {/* Bottom Features */}
