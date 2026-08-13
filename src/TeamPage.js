@@ -2,7 +2,6 @@ import React from 'react';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import LoginBackground from './LoginBackground';
-import { Link } from 'react-router-dom';
 import Shield from './assets/shield.png';
 import GreenShield from './assets/greenshield.png';
 import GraduationCap from './assets/Graduate.png';
@@ -100,18 +99,18 @@ export default function TeamPage() {
                </div>
 
                {/* Card 1 */}
-               <div className="relative z-10 top-[10%] right-[25%] bg-white rounded-[24px] p-3 flex items-center gap-4 shadow-[0_8px_30px_rgba(0,0,0,0.06)] w-full max-w-[230px] lg:-translate-x-12 transform lg:rotate-3 transition-transform hover:rotate-0">
+               <div className="relative z-10 lg:top-[10%] lg:right-[25%] bg-white rounded-[24px] p-3 flex items-center gap-4 shadow-[0_8px_30px_rgba(0,0,0,0.06)] w-full max-w-[230px] lg:-translate-x-12 transform lg:rotate-3 transition-transform hover:rotate-0">
                   <div className="w-10 h-10 rounded-full border-2 border-[#88D8B7] bg-[#D9F4E7] flex items-center justify-center shrink-0">
                      <img src={GraduationCap} alt="Graduation Cap" className="w-6 h-6 object-contain" />
                   </div>
                   <div className="flex flex-col text-left">
-                     <h4 className="text-[14px] font-semibold text-black leading`-tight">Expertise</h4>
+                     <h4 className="text-[14px] font-semibold text-black leading-tight">Expertise</h4>
                      <p className="text-[11px] text-gray-600 leading-snug mt-1">Deep Domain Knowledge<br />in Investments and<br />Finance</p>
                   </div>
                </div>
 
                {/* Card 2 */}
-               <div className="relative z-10 top-[10%] right-[15%] bg-white rounded-[24px] p-3 flex items-center gap-4 shadow-[0_8px_30px_rgba(0,0,0,0.06)] w-full max-w-[230px] lg:translate-x-8 transform lg:rotate-2 transition-transform hover:rotate-0">
+               <div className="relative z-10 lg:top-[10%] lg:right-[15%] bg-white rounded-[24px] p-3 flex items-center gap-4 shadow-[0_8px_30px_rgba(0,0,0,0.06)] w-full max-w-[230px] lg:translate-x-8 transform lg:rotate-2 transition-transform hover:rotate-0">
                   <div className="w-10 h-10 rounded-full border-2 border-[#88D8B7] bg-[#D9F4E7] flex items-center justify-center shrink-0">
                      <img src={GreenShield} alt="Green Shield" className="w-6 h-6 object-contain" />
                   </div>
@@ -122,7 +121,7 @@ export default function TeamPage() {
                </div>
 
                {/* Card 3 */}
-               <div className="relative z-10 top-[10%] right-[15%] bg-white rounded-[24px] p-3 flex items-center gap-4 shadow-[0_8px_30px_rgba(0,0,0,0.06)] w-full max-w-[230px] lg:-translate-x-12 transform lg:-rotate-2 transition-transform hover:rotate-0">
+               <div className="relative z-10 lg:top-[10%] lg:right-[15%] bg-white rounded-[24px] p-3 flex items-center gap-4 shadow-[0_8px_30px_rgba(0,0,0,0.06)] w-full max-w-[230px] lg:-translate-x-12 transform lg:-rotate-2 transition-transform hover:rotate-0">
                   <div className="w-10 h-10 rounded-full border-2 border-[#88D8B7] bg-[#D9F4E7] flex items-center justify-center shrink-0">
                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10B759" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
                   </div>
@@ -266,7 +265,7 @@ export default function TeamPage() {
          <div className="w-full px-6 md:px-8 max-w-[1400px] mx-auto relative z-10 mb-20">
 
             <Container />
-            
+
          </div>
 
          {/* Bottom Features */}

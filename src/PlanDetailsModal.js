@@ -32,7 +32,7 @@ export default function PlanDetailsModal({ plan, onClose }) {
     // Disable scroll on both body and html to guarantee background doesn't scroll
     document.body.style.overflow = 'hidden';
     document.documentElement.style.overflow = 'hidden';
-    
+
     return () => {
       document.body.style.overflow = '';
       document.documentElement.style.overflow = '';
@@ -196,7 +196,7 @@ export default function PlanDetailsModal({ plan, onClose }) {
             </div>
 
             {/* Calculator Output Boxes */}
-            <div className="grid grid-cols-3 gap-3 mb-4">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
               <div className="bg-[#F9F9F9] rounded-xl p-3 border border-gray-100 flex items-center gap-3 shadow-sm">
                 <div className="w-8 h-8 rounded-full bg-[#E6F6ED] flex items-center justify-center shrink-0">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00A651" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
@@ -256,32 +256,32 @@ export default function PlanDetailsModal({ plan, onClose }) {
           <ul className="flex flex-col gap-2">
             <li className="flex items-start gap-2">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
-              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
-                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Returns are indicative.</span> Daily yields shown are average. Final returns may vary, nothing absolute for future is guaranteed.
+              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Returns are indicative.</span> Daily yields shown are average. Final returns may vary, nothing absolute for future is guaranteed.
               </p>
             </li>
             <li className="flex items-start gap-2">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
-              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
-                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Lock-in is firm.</span> Funds are committed for the lock-in days. Early withdrawal is not supported on this plan.
+              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Lock-in is firm.</span> Funds are committed for the lock-in days. Early withdrawal is not supported on this plan.
               </p>
             </li>
             <li className="flex items-start gap-2">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
-              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
-                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Withdrawal at maturity</span> is processed within 1 working day. You can roll over or withdraw to your bank.
+              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Withdrawal at maturity</span> is processed within 1 working day. You can roll over or withdraw to your bank.
               </p>
             </li>
             <li className="flex items-start gap-2">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
-              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
-                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '1００%', letterSpacing: '０%', verticalAlign: 'middle', color: '#００００００', fontStyle: 'Regular' }}>No fees.</span> Zero entry, exit, or management fees on this plan.
+              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '15px', letterSpacing: '０%', verticalAlign: 'middle', color: '#００００００', fontStyle: 'Regular' }}>No fees.</span> Zero entry, exit, or management fees on this plan.
               </p>
             </li>
             <li className="flex items-start gap-2">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
-              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
-                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Tax.</span> Returns are treated as income and taxed at your slab rate. We Provide an annual statement.
+              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }}>Tax.</span> Returns are treated as income and taxed at your slab rate. We Provide an annual statement.
               </p>
             </li>
             <li className="flex items-start gap-2 mt-1">
@@ -301,7 +301,7 @@ export default function PlanDetailsModal({ plan, onClose }) {
           >
             Close
           </button>
-          <button 
+          <button
             onClick={() => navigate('/calculator', { state: { plan } })}
             className="px-6 py-2 rounded-xl bg-[#068F33] text-white text-[12px] font-medium hover:bg-[#008c44] transition-colors flex items-center gap-1"
           >

@@ -1,12 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import swipeLogo from './assets/Logo.png';
-import stormImg from './assets/storm.png';
-import swipe1Img from './assets/swipe1.jpeg';
-import swipe2Img from './assets/swipe2.jpeg';
-import shieldImg from './assets/shield.png';
 import Logo from "./assets/SwipeLogo1.png";
-import Client from "./assets/Clients.png";
 import ShieldIcon from "./assets/greenshield.png";
 import shield from "./assets/shield.png";
 import investment1 from './assets/investment1.png';
@@ -87,53 +81,52 @@ function WhyChooseSection() {
       </h2>
       {/* Main Content Area */}
       <div className="w-full flex flex-col lg:flex-row items-center justify-between mt-12 gap-10 lg:gap-0 relative">
-        {/* Left Grid (Cards) */}
-        <div className="w-full lg:w-[700px] grid grid-cols-1 sm:grid-cols-2 gap-1 relative shrink-0">
+        <div className="w-full lg:w-[700px] grid grid-cols-2 gap-1 relative shrink-0">
           {/* Card 1: Top Left */}
-          <div className="relative h-[220px]">
-            <img src={b1} alt="Low Investment Entry background" className="absolute inset-0 w-full h-full object-contain" />
-            <div className="absolute inset-0 p-8 flex flex-col justify-center">
-              <h3 className="text-[18px] md:text-[20px] font-medium font-['Poppins'] leading-snug text-white">
+          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-tl-xl sm:rounded-none overflow-hidden">
+            <img src={b1} alt="Low Investment Entry background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium font-['Poppins'] leading-snug text-white">
                 Low Investment Entry for<br />Everyone
               </h3>
-              <p className="text-[12px] md:text-[13px] text-[#C6C6C6] mt-3 leading-relaxed font-['Poppins'] font-light pr-8">
-                Start your investment journey with a minimal amount, making it accessible for beginners and suitable for users looking to grow gradually over time.
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#C6C6C6] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] font-light pr-4 sm:pr-6 md:pr-8">
+                Start your investment journey with a minimal amount, making it accessible for beginners.
               </p>
             </div>
           </div>
           {/* Card 2: Top Right */}
-          <div className="relative h-[220px]">
-            <img src={b2} alt="Diversified Investment Strategy background" className="absolute inset-0 w-full h-full object-contain" />
-            <div className="absolute inset-0 p-8 flex flex-col justify-center text-right">
-              <h3 className="text-[18px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
+          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-tr-xl sm:rounded-none overflow-hidden">
+            <img src={b2} alt="Diversified Investment Strategy background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center text-right">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
                 Diversified Investment Strategy Model
               </h3>
-              <p className="text-[12px] md:text-[13px] text-[#000000] mt-3 leading-relaxed font-['Poppins'] pl-8 font-regular">
-                We allocate investments across different sectors to balance risk and create a structured approach that supports consistent performance <br />over time.
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] pl-4 sm:pl-6 md:pl-8 font-regular">
+                We allocate investments across different sectors to balance risk and create a structured approach.
               </p>
             </div>
           </div>
           {/* Card 3: Bottom Left */}
-          <div className="relative h-[220px]">
-            <img src={b3} alt="Flexible Investment Plans background" className="absolute inset-0 w-full h-full object-contain" />
-            <div className="absolute inset-0 p-8 flex flex-col justify-center">
-              <h3 className="text-[18px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
-                Flexible Investment Plans<br />Options
+          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-bl-xl sm:rounded-none overflow-hidden">
+            <img src={b3} alt="Flexible Investment Plans background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
+                Flexible Investment Plans<br /> Options
               </h3>
-              <p className="text-[12px] md:text-[13px] text-[#000000] mt-3 leading-relaxed font-['Poppins'] font-regular pr-8">
-                Choose from multiple plans designed to match different goals, allowing users to invest comfortably based on their capacity and preferences.
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] font-regular pr-4 sm:pr-6 md:pr-8">
+                Choose from multiple plans designed to match different goals, allowing users to invest comfortably.
               </p>
             </div>
           </div>
           {/* Card 4: Bottom Right */}
-          <div className="relative h-[220px]">
-            <img src={b4} alt="Easy Withdrawal background" className="absolute inset-0 w-full h-full object-contain" />
-            <div className="absolute inset-0 p-8 flex flex-col justify-center text-right">
-              <h3 className="text-[18px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
-                Easy Withdrawal and<br />Smooth Process
+          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-br-xl sm:rounded-none overflow-hidden">
+            <img src={b4} alt="Easy Withdrawal background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center text-right">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
+                Easy Withdrawal and<br /> Smooth Process
               </h3>
-              <p className="text-[12px] md:text-[13px] text-[#000000] mt-3 leading-relaxed font-['Poppins'] font-regular pl-8">
-                Withdraw your funds after completion with a simple process designed to ensure a smooth and hassle-free experience for all users.
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] font-regular pl-4 sm:pl-6 md:pl-8">
+                Withdraw your funds after completion with a simple process designed to ensure a smooth experience.
               </p>
             </div>
           </div>
@@ -142,7 +135,7 @@ function WhyChooseSection() {
             <img
               src={Logo}
               alt="SwipeNGrow Logo"
-              className="w-[100px] h-auto object-contain relative z-10"
+              className="w-[50px] sm:w-[70px] md:w-[100px] h-auto object-contain relative z-10"
             />
           </div>
         </div>
@@ -237,7 +230,7 @@ function WhyChooseSection() {
 
 function HowItWorksSection() {
   return (
-    <section className="w-full px-6 md:px-16 py-10 flex flex-col items-center font-['Poppins'] relative z-10">
+    <section id="how-it-works" className="w-full px-6 md:px-16 py-10 flex flex-col items-center font-['Poppins'] relative z-10">
       {/* Left Side Blue Glow */}
       <div
         className="absolute top-[90%] left-[-20%] w-[400px] h-[300px] bg-[#23489F] rounded-full blur-[140px] opacity-30 pointer-events-none z-0"
@@ -254,10 +247,10 @@ function HowItWorksSection() {
           HOW ITS WORKS
         </div>
         {/* Steps Container — full-width staggered layout */}
-        <div className="relative w-full flex flex-col lg:block gap-8 lg:gap-0" style={{ minHeight: '340px' }}>
+        <div className="relative w-full flex flex-col gap-8 lg:gap-0 lg:min-h-[340px]">
           {/* Step 1 */}
-          <div className="lg:absolute top-0 left-0">
-            <div className="relative bg-white rounded-l-full rounded-r-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)]">
+          <div className="relative lg:absolute lg:top-0 lg:left-0 flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
+            <div className="relative bg-white rounded-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -269,22 +262,22 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">01</span>
-              <h3 className="text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Register and Get Started</h3>
-              <img src={shield} alt="Shield" className="w-6 h-6" />
+              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">01</span>
+              <h3 className="text-[16px] md:text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Register and Get Started</h3>
+              <img src={shield} alt="Shield" className="w-5 h-5 md:w-6 md:h-6" />
             </div>
             <p
-              className="text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] ml-4 bg-clip-text text-transparent"
+              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-transparent"
               style={{
                 backgroundImage: 'linear-gradient(120deg, #131313 0%, #FFFFFF 100%)',
               }}
             >
-              This process ensures that every user can <br /> begin easily and start their journey with<br />simple steps and guided onboarding <br />support.
+              This process ensures that every user can <br className="hidden lg:block" /> begin easily and start their journey with<br className="hidden lg:block" /> simple steps and guided onboarding <br className="hidden lg:block" />support.
             </p>
           </div>
           {/* Step 2 */}
-          <div className="lg:absolute" style={{ top: '80px', left: '320px' }}>
-            <div className="relative bg-white rounded-l-full rounded-r-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max">
+          <div className="relative lg:absolute lg:top-[80px] lg:left-[320px] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
+            <div className="relative bg-white rounded-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -296,21 +289,21 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">02</span>
-              <h3 className="text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Choose Your Investment Plan</h3>
-              <div className="w-6 h-6 bg-[#22C55E] rounded-full flex items-center justify-center shrink-0 relative z-10">
+              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">02</span>
+              <h3 className="text-[16px] md:text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Choose Your Investment Plan</h3>
+              <div className="w-5 h-5 md:w-6 md:h-6 bg-[#22C55E] rounded-full flex items-center justify-center shrink-0 relative z-10">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M7 17L17 7M17 7H10M17 7V14" />
                 </svg>
               </div>
             </div>
-            <p className="text-[14px] text-gray-800 font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] ml-4">
+            <p className="text-[13px] md:text-[14px] text-gray-800 font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4">
               We provide multiple options designed for different goals, allowing users to select plans based on their investment capacity and preferences.
             </p>
           </div>
           {/* Step 3 */}
-          <div className="lg:absolute" style={{ top: '160px', left: '680px' }}>
-            <div className="relative bg-white rounded-l-full rounded-r-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max">
+          <div className="relative lg:absolute lg:top-[160px] lg:left-[680px] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
+            <div className="relative bg-white rounded-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -322,9 +315,9 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">03</span>
-              <h3 className="text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Track and Grow Your Returns</h3>
-              <div className="w-8 h-8 shrink-0 relative z-10">
+              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">03</span>
+              <h3 className="text-[16px] md:text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Track and Grow Your Returns</h3>
+              <div className="w-6 h-6 md:w-8 md:h-8 shrink-0 relative z-10">
                 <svg viewBox="0 0 100 100" className="w-full h-full">
                   <circle cx="50" cy="50" r="45" fill="#E4F0D0" />
                   <path d="M40 30 C40 25, 60 25, 60 30 L65 70 C65 80, 35 80, 35 70 Z" fill="#84CC16" />
@@ -333,12 +326,12 @@ function HowItWorksSection() {
               </div>
             </div>
             <p
-              className="text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] ml-4 bg-clip-text text-transparent"
+              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-transparent"
               style={{
                 backgroundImage: 'linear-gradient(120deg, #131313 0%, #FFFFFF 100%)',
               }}
             >
-              This process ensures that every user can begin <br />easily and start their journey with simple steps <br />and guided onboarding support.
+              This process ensures that every user can begin <br className="hidden lg:block" /> easily and start their journey with simple steps <br className="hidden lg:block" /> and guided onboarding support.
             </p>
           </div>
         </div>
@@ -421,7 +414,7 @@ function OurInvestmentsSection() {
                 </span>
               </div>
               <h2 className="text-[34px] md:text-[44px] font-medium text-black leading-[1.2] tracking-tight font-['Poppins']">
-                Diverse Investment Options<br />
+                Diverse Investment Options
                 for <span className="text-[#234897] font-['Poppins'] text-[44px] md:text-[44px] font-medium">Consistent Growth</span>
               </h2>
             </div>
@@ -434,19 +427,19 @@ function OurInvestmentsSection() {
             </div>
           </div>
           {/* Cards Row Container */}
-          <div className="w-full overflow-hidden">
-            <div className="flex gap-6 overflow-x-auto snap-x snap-mandatory scrollbar-hide" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
+          <div className="w-[calc(100%+3rem)] md:w-[calc(100%+8rem)] -ml-6 md:-ml-16 overflow-hidden">
+            <div className="flex gap-4 md:gap-6 px-6 md:px-16 overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-8" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
               {cards.map((card, idx) => {
                 const isClickable = idx === 0 || idx === 1 || idx === 2 || idx === 3;
                 const CardWrapper = isClickable ? Link : 'div';
                 const targetPath = idx === 0 ? '/it-&-technology' : (idx === 1 ? '/ev-sector' : (idx === 2 ? '/real-estate' : (idx === 3 ? '/automobile' : undefined)));
-                const wrapperProps = isClickable ? { to: targetPath } : {};
+                const wrapperProps = isClickable ? { to: targetPath, onClick: () => window.scrollTo(0, 0) } : {};
 
                 return (
                   <CardWrapper
                     key={idx}
                     {...wrapperProps}
-                    className="relative w-[260px] h-[280px] shrink-0 rounded-[12px] overflow-hidden group snap-center cursor-pointer shadow-[0_8px_30px_rgba(0,0,0,0.12)] block"
+                    className="relative w-[75vw] sm:w-[260px] h-[320px] sm:h-[280px] shrink-0 rounded-[16px] sm:rounded-[12px] overflow-hidden group snap-center cursor-pointer shadow-[0_8px_30px_rgba(0,0,0,0.12)] block"
                   >
                     {/* Background Image */}
                     <img
@@ -654,6 +647,7 @@ export default function HomePage() {
             <div className="flex flex-col sm:flex-row items-center gap-4 mt-10 w-full sm:w-auto">
               <Link
                 to="/plans"
+                onClick={() => window.scrollTo(0, 0)}
                 className="flex items-center justify-center w-full sm:w-auto gap-2 bg-[#043573]/90 text-white px-6 py-3 rounded-full text-[13px] font-semibold hover:bg-[#043573] transition-colors font-['Google Sans Flex']"
               >
                 Explore Investment Plans
@@ -665,6 +659,7 @@ export default function HomePage() {
               </Link>
               <Link
                 to="/signup"
+                onClick={() => window.scrollTo(0, 0)}
                 className="w-full sm:w-auto flex items-center justify-center bg-black text-white px-8 py-3 rounded-full text-[13px] font-semibold hover:bg-gray-800 transition-colors font-['Google Sans Flex']"
               >
                 Join Us Today

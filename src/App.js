@@ -5,9 +5,7 @@ import HomePage from './HomePage';
 import LoginPage from './LoginPage';
 import SignUpPage from './SignUpPage';
 
-import Footer from './Footer';
 import CalculatorPage from './CalculatorPage';
-import Container from "./Container";
 
 
 import PlansPage from './PlansPage';
@@ -37,11 +35,12 @@ function App() {
           <Route path="/team" element={<TeamPage />} />
 
         </Routes>
-        
-       
+
+
       </div>
     </Router>
-  
 
-)}
+
+  )
+}
 export default App;

@@ -5,9 +5,6 @@ import ITSectorImg from './assets/Auto-Mobile-1.png';
 import ITSector2Img from './assets/Auto-Mobile-2.png';
 import ITSector3Img from './assets/Auto-Mobile-3.png';
 import LoginBackground from './LoginBackground';
-import Icon1 from './assets/b2.png';
-import Icon2 from './assets/b3.png';
-import Icon3 from './assets/b4.png';
 import Charts from './assets/Charts.png';
 import Footer from './Footer';
 

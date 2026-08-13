@@ -1,3 +1,4 @@
+/* eslint-disable jsx-a11y/anchor-is-valid */
 import React from 'react';
 // 1. Import your logo image here
 import SwipeLogo from './assets/SwipeLogo.png'; // Make sure the extension matches (.png, .jpg, etc.)

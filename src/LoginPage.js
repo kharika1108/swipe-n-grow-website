@@ -1,36 +1,31 @@
+/* eslint-disable jsx-a11y/anchor-is-valid */
 import React from 'react';
 import { Link } from 'react-router-dom';
 import clientsImg from './assets/Clients.png';
 import LoginBackground from './LoginBackground';
 import Navbar from './Navbar';
-import Graph from './assets/Graph.png';
 import SliceGraph from './assets/SliceGraph.png';
 
 
 export default function LoginPage() {
   return (
-    <div className="relative min-h-screen w-full bg-white font-sans overflow-hidden flex flex-col items-center justify-center">
+    <div className="relative min-h-screen w-full bg-white font-sans overflow-hidden flex flex-col items-center justify-center px-4">
 
       <LoginBackground />
 
       <Navbar />
 
       {/* ── Main Layout Wrapper ── */}
-      <div className="relative w-full max-w-[1000px] flex justify-center items-center h-full z-10">
+      <div className="relative w-full max-w-[1000px] flex justify-center items-center h-full z-10 mt-5">
 
         {/* Center Content Wrapper (Form + Clients Image) */}
-        <div className="flex flex-col items-center z-20">
+        <div className="flex flex-col items-center z-20 w-full">
 
           {/* ── Center: Form Card ── */}
           <div
-            className="backdrop-blur-md flex flex-col items-center relative mt-5"
+            className="backdrop-blur-md flex flex-col items-center relative w-full max-w-[400px] rounded-[24px] gap-6 box-border px-6 py-10 sm:px-12 sm:py-12"
             style={{
-              width: '400px',
-              borderRadius: '24px',
               boxShadow: '0px 0px 0px rgba(0,0,0,0.04)',
-              padding: '48px 48px',
-              gap: '24px',
-              boxSizing: 'border-box',
             }}
           >
             {/* Gradient Border */}
@@ -46,15 +41,15 @@ export default function LoginPage() {
               }}
             />
             {/* Heading */}
-            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px' }}>
+            <div className="flex flex-col items-center gap-1.5 text-center">
               <h2
-                className="text-[28px] font-medium leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F]"
+                className="text-2xl sm:text-[28px] font-medium leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F]"
                 style={{ fontFamily: "'Google Sans Flex'" }}
               >
                 Welcome Back !
               </h2>
               <p
-                className="text-[14px] font-semibold text-[#0F172A] font-['Google Sans Flex']"
+                className="text-[13px] sm:text-[14px] font-semibold text-[#0F172A] font-['Google Sans Flex']"
                 style={{ color: '#0F172A', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
               >
                 Login to your account
@@ -62,48 +57,28 @@ export default function LoginPage() {
             </div>
 
             {/* Form */}
-            <form className="flex flex-col w-full" style={{ gap: '16px' }}>
+            <form className="flex flex-col w-full gap-4">
               {/* Email */}
-              <div className="flex flex-col w-full" style={{ gap: '6px' }}>
+              <div className="flex flex-col w-full gap-1.5">
                 <label className="text-[11px] font-regular text-[#344054] font-['Poppins']">Email</label>
                 <input
                   type="email"
                   placeholder="Enter your email"
-                  style={{
-                    width: '100%',
-                    padding: '10px 14px',
-                    borderRadius: '10px',
-                    border: '1.5px solid #60A5FA',
-                    fontSize: '12px',
-                    color: '#1F2937',
-                    background: '#fff',
-                    outline: 'none',
-                    boxSizing: 'border-box',
-                  }}
+                  className="w-full box-border rounded-[10px] border-[1.5px] border-[#60A5FA] px-3.5 py-2.5 text-xs text-[#1F2937] bg-white outline-none"
                 />
               </div>
 
               {/* Password */}
-              <div className="flex flex-col w-full" style={{ gap: '6px' }}>
-                <div className="flex justify-between items-center">
+              <div className="flex flex-col w-full gap-1.5">
+                <div className="flex justify-between items-center gap-2">
                   <label className="text-[11px] font-regular text-[#344054] font-['Poppins']">Password</label>
-                  <a href="#" className="text-[11px] text-[#1570EF] font-medium hover:underline font-['Poppins']">Forgot ?</a>
+                  <a href="#" className="text-[11px] text-[#1570EF] font-medium hover:underline font-['Poppins'] shrink-0">Forgot ?</a>
                 </div>
                 <div className="relative">
                   <input
                     type="password"
                     placeholder="Enter your password"
-                    style={{
-                      width: '100%',
-                      padding: '10px 40px 10px 14px',
-                      borderRadius: '10px',
-                      border: '1px solid #D1D5DB',
-                      fontSize: '12px',
-                      color: '#98A2B3',
-                      background: '#fff',
-                      outline: 'none',
-                      boxSizing: 'border-box',
-                    }}
+                    className="w-full box-border rounded-[10px] border border-[#D1D5DB] pl-3.5 pr-10 py-2.5 text-xs text-[#98A2B3] bg-white outline-none"
                   />
                   <button type="button" className="absolute right-3 top-[8px] text-gray-400 hover:text-gray-600">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -117,19 +92,12 @@ export default function LoginPage() {
               {/* Login Button */}
               <button
                 type="submit"
+                className="w-full h-10 rounded-[10px] border-none cursor-pointer mt-2 text-white"
                 style={{
-                  width: '100%',
-                  height: '40px',
                   background: '#1570EF',
-                  color: '#fff',
                   fontWeight: '600',
                   fontSize: '13px',
-                  borderRadius: '10px',
-                  border: 'none',
-                  cursor: 'pointer',
-                  marginTop: '8px',
                   fontFamily: 'Poppins',
-                  font: 'Semibold',
                 }}
               >
                 Log in now
@@ -145,13 +113,14 @@ export default function LoginPage() {
 
           {/* Happy Clients (Outside Form) */}
           <div className="flex items-center justify-center mix-blend-multiply mt-4">
-            <img src={clientsImg} alt="Happy clients" className="h-[48px] w-auto object-contain" />
+            <img src={clientsImg} alt="Happy clients" className="h-10 sm:h-12 w-auto object-contain" />
           </div>
 
         </div>
 
         {/* ── Floating Badge: Complete Control (Left) ── */}
-        <div className="absolute top-[35%] -translate-y-1/2 left-[70px] flex items-center gap-4 w-max">
+        {/* Hidden below lg — fixed offsets only have room once the container is near its 1000px cap */}
+        <div className="hidden lg:flex absolute top-[35%] -translate-y-1/2 left-[70px] xl:left-[70px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div
@@ -183,7 +152,7 @@ export default function LoginPage() {
         </div>
 
         {/* ── Floating Badge: Smart Automation (Right) ── */}
-        <div className="absolute top-[55%] -translate-y-1/2 right-[90px] flex items-center gap-4 w-max">
+        <div className="hidden lg:flex absolute top-[55%] -translate-y-1/2 right-[90px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div
@@ -198,7 +167,7 @@ export default function LoginPage() {
               }}
             />
             <img src={SliceGraph} alt="Smart Automation" className="relative z-10 w-[20px] h-[20px] object-contain" />
-            
+
           </div>
           <div className="flex flex-col gap-1">
             <p className="text-[13px] font-regular text-black font-['Poppins'] leading-none">Smart Automation</p>
@@ -213,16 +182,16 @@ export default function LoginPage() {
       </div>
 
       {/* ── Footer Elements ── */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 z-10 w-full">
+      <div className="absolute bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 sm:gap-4 z-10 w-full px-4">
         {/* Legal Links */}
-        <div className="text-[11px] font-light text-[#000000] flex gap-3 mt-2 font=['Roboto']">
+        <div className="text-[11px] font-light text-[#000000] flex flex-wrap justify-center gap-3 mt-2">
           <a href="#" className="hover:text-gray-800 transition-colors">Privacy Policy</a>
           <span>|</span>
-          <a href="#" className="hover:text-gray-800 transition-colors">Terms & Conditions</a>
+          <a href="#" className="hover:text-gray-800 transition-colors">Terms &amp; Conditions</a>
         </div>
 
         {/* Copyright */}
-        <p className="text-[8.5px] text-[#020202] font-['Roboto'] font-light">
+        <p className="text-center" style={{ fontFamily: 'Roboto', fontSize: '9px', color: '#000000' }}>
           © Copyright 2026 - SwipeNGrow Private Limited. All Right Reserved.
         </p>
       </div>
@@ -230,4 +199,3 @@ export default function LoginPage() {
     </div>
   );
 }
-

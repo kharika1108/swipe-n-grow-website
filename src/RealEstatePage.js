@@ -1,13 +1,10 @@
-import React from 'react';
+import React from 'react'; // trigger rebuild
 import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import ITSectorImg from './assets/Real-Estate-1.png';
 import ITSector2Img from './assets/Real-Estate-2.png';
 import ITSector3Img from './assets/Real-Estate-3.png';
 import LoginBackground from './LoginBackground';
-import Icon1 from './assets/b2.png';
-import Icon2 from './assets/b3.png';
-import Icon3 from './assets/b4.png';
 import Charts from './assets/Charts.png';
 import Footer from './Footer';
 
@@ -195,7 +192,7 @@ export default function RealEstatePage() {
                     <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
-                  
+
                 </div>
               </div>
             </div>

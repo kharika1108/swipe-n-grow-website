@@ -50,14 +50,14 @@ export default function PlansPage() {
 
       {/* Background Blurs (Ellipse 45, etc.) spanning down to the cards */}
       <div
-        className="absolute w-[450px] h-[250px] bg-[#00A651] rounded-full pointer-events-none z-0"
-        style={{ top: '55%', right: '-35%', filter: 'blur(250px)', opacity: 0.95 }}
+        className="absolute w-[200px] h-[150px] md:w-[450px] md:h-[250px] bg-[#00A651] rounded-full pointer-events-none z-0"
+        style={{ top: '55%', right: '-10%', mdRight: '-35%', filter: 'blur(150px)', opacity: 0.95 }}
       />
 
       {/* Ellipse 49: Blue blur between cards and footer */}
       <div
-        className="absolute w-[150px] h-[214px] bg-[#23489F] rounded-full pointer-events-none z-0"
-        style={{ bottom: '15%', left: '-10%', filter: 'blur(170px)', opacity: 0.95 }}
+        className="absolute w-[100px] h-[150px] md:w-[150px] md:h-[214px] bg-[#23489F] rounded-full pointer-events-none z-0"
+        style={{ bottom: '15%', left: '-10%', mdLeft: '-10%', filter: 'blur(100px)', opacity: 0.75 }}
       />
 
 
@@ -74,9 +74,9 @@ export default function PlansPage() {
       </div>
 
       {/* Main Container with Blue Border */}
-      <div className="w-full max-w-[1300px] px-6 mb-24 relative z-10">
+      <div className="w-full max-w-[1300px] px-2 md:px-6 mb-24 relative z-10">
         {/* Shorter Glassmorphism Background (Stops after 2 rows) */}
-        <div className="absolute top-0 left-6 right-6 h-[95%] md:h-[65%] rounded-[30px] bg-[#FFFFFFB3] backdrop-blur -z-10 shadow-sm"></div>
+        <div className="absolute top-0 left-2 right-2 md:left-6 md:right-6 h-full rounded-[30px] bg-[#FFFFFFB3] backdrop-blur -z-10 shadow-sm"></div>
 
         <div className="w-full p-8 relative">
 
@@ -124,9 +124,9 @@ export default function PlansPage() {
                     Flexible investment plan for your financial goals
                   </p>
 
-                  <div className="flex items-end gap-1 mb-6">
-                    <span className="text-[20px] font-semibold text-[#23489F] font-['Poppins'] leading-none">
-                      {plan.minAmount} - {plan.maxAmount} <span className="text-[25px] text-[#D1D5DB] font-['Poppins'] font-semibold">/ month</span>
+                  <div className="flex items-end gap-1 mb-6 flex-wrap">
+                    <span className="text-[16px] sm:text-[20px] font-semibold text-[#23489F] font-['Poppins'] leading-none">
+                      {plan.minAmount} - {plan.maxAmount} <span className="text-[18px] sm:text-[25px] text-[#D1D5DB] font-['Poppins'] font-semibold">/ month</span>
                     </span>
 
                   </div>
@@ -148,16 +148,16 @@ export default function PlansPage() {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-3 mt-auto">
+                  <div className="flex flex-col xl:flex-row items-center gap-3 mt-auto w-full">
                     <button 
                       onClick={() => setSelectedPlan(plan)}
-                      className="flex-1 py-2 px-4 rounded-2xl border border-[#23489F] text-[13px] font-medium text-[#000000] hover:bg-blue-50 transition-colors font-['Poppins'] bg-[#F5F5F5]"
+                      className="w-full xl:w-auto flex-1 py-2 px-4 rounded-2xl border border-[#23489F] text-[13px] font-medium text-[#000000] hover:bg-blue-50 transition-colors font-['Poppins'] bg-[#F5F5F5]"
                     >
                       Details
                     </button>
                     <button 
                       onClick={() => navigate('/calculator', { state: { plan } })}
-                      className="flex-1 py-2 px-4 rounded-2xl bg-[#23489F] text-white text-[13px] font-medium flex items-center justify-center gap-1 hover:bg-[#1E3A8A] transition-colors font-['Poppins']"
+                      className="w-full xl:w-auto flex-1 py-2 px-4 rounded-2xl bg-[#23489F] text-white text-[13px] font-medium flex items-center justify-center gap-1 hover:bg-[#1E3A8A] transition-colors font-['Poppins']"
                     >
                       Get Started
                       <img src={Arrow} alt="Arrow" className=" w-4 h-4 object-contain" />

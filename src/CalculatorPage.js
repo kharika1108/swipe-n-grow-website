@@ -1,6 +1,5 @@
 import React, { useState, useMemo, useRef, useEffect } from 'react';
-import { FiTrendingUp, FiBarChart2, FiArrowRight, FiInfo } from 'react-icons/fi';
-import { BsWallet2, BsShieldCheck } from 'react-icons/bs';
+import { FiArrowRight, FiInfo } from 'react-icons/fi';
 import Navbar from './Navbar';
 import LoginBackground from './LoginBackground';
 import investGraph from './assets/Graph.png';
@@ -17,10 +16,6 @@ import face1 from './assets/face1.png';
 import face2 from './assets/face2.png';
 import face3 from './assets/face3.png';
 import halfLogo from './assets/Halflogo.png';
-import greenShield from './assets/greenshield.png';
-import fastIcon from './assets/storm.png';
-import sliceGraphIcon from './assets/SliceGraph.png';
-import hoursdays from './assets/days.png';
 import Footer from './Footer';
 import { useLocation } from 'react-router-dom';
 
@@ -37,8 +32,6 @@ const TERMS = {
 };
 
 const PRESETS = [1050, 1100, 2000];
-const MIN_AMOUNT = 100;
-const MAX_AMOUNT = 2000;
 
 const PLAN_RATE = 0.0195;
 const PLAN_DAYS = 30;
@@ -95,7 +88,7 @@ export default function CalculatorPage() {
       setAmount(currentMaxAmount);
       setBudgetAmount(currentMaxAmount);
     }
-  }, [term, currentMinAmount, currentMaxAmount]);
+  }, [term, currentMinAmount, currentMaxAmount, amount]);
 
   const { totalReturns, totalMaturity, dailyReturn, days } = useMemo(() => {
     const { rate, days } = TERMS[term];
@@ -226,10 +219,10 @@ export default function CalculatorPage() {
               />
 
               <div className="relative flex flex-col h-full">
-                <h3 style={{ fontFamily: "'Poppins'", fontWeight: 600, fontStyle: 'SemiBold', fontSize: '24px', lineHeight: '100%', color: '#ffffff' }}>Investment amount</h3>
-                <p className="text-xs mt-4" style={{ color: '#E3E3E3', fontFamily: "'Poppins'", fontWeight: 400, fontStyle: 'Regular', fontSize: '14px', lineHeight: '100%', letterSpacing: '0%', color: '#ffffff' }}>Choose any amount between ₹{currentMinAmount} and ₹{currentMaxAmount >= 1000 ? `${currentMaxAmount / 1000}k` : currentMaxAmount}.</p>
+                <h3 className="text-[20px] sm:text-[24px] font-semibold text-white font-['Poppins'] leading-none">Investment amount</h3>
+                <p className="text-[12px] sm:text-[14px] mt-2 sm:mt-4 text-[#E3E3E3] font-['Poppins'] leading-tight">Choose any amount between ₹{currentMinAmount} and ₹{currentMaxAmount >= 1000 ? `${currentMaxAmount / 1000}k` : currentMaxAmount}.</p>
 
-                <div className="mt-3 sm:mt-4 mb-8 sm:mb-10" style={{ color: '#FFFFFF', fontFamily: 'Gilroy-SemiBold', fontWeight: 400, fontSize: '62px' }}>
+                <div className="mt-3 sm:mt-4 mb-8 sm:mb-10 text-[42px] sm:text-[62px] text-white" style={{ fontFamily: 'Gilroy-SemiBold' }}>
                   {fmt(amount)}
                 </div>
 
@@ -500,7 +493,7 @@ function StatCard({ label, value, icon }) {
     <div className="p-4 sm:p-5 flex flex-col h-full bg-white rounded-2xl justify-between min-h-[110px]">
       <p className="text-[#8E9BAE] font-medium text-xs sm:text-[13px] font-['Poppins']">{label}</p>
       <div className="flex items-center justify-between mt-1">
-        <p style={{ fontFamily: 'Gilroy-SemiBold', fontWeight: 400, fontSize: '28px', color: '#000000' }}>{value}</p>
+        <p className="text-[22px] sm:text-[28px] text-black" style={{ fontFamily: 'Gilroy-SemiBold' }}>{value}</p>
         <div className="shrink-0 flex items-center justify-center">
           {icon}
         </div>
@@ -557,12 +550,12 @@ function SelectedPlanCard({ planTitle = 'Foundation Plan' }) {
       <div className="px-5 sm:px-6 pt-5 sm:pt-6">
         <div className="flex items-start justify-between flex-wrap gap-2">
           <div>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '15px', color: '#000000' }}>Selected Plan</p>
-            <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '25px', color: '#000000' }}>{planTitle}</h3>
+            <p className="text-[13px] sm:text-[15px] text-black font-['Poppins']">Selected Plan</p>
+            <h3 className="text-[20px] sm:text-[25px] font-semibold text-black font-['Poppins']">{planTitle}</h3>
           </div>
           <div className="text-right">
-            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#00A651' }}>{PLAN_APR}% p.a. · {PLAN_DAYS}-day lock-in</p>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '25px', color: '#00A651' }}>{PLAN_APR}%</p>
+            <p className="text-[10px] sm:text-[12px] text-[#00A651] font-['Poppins']">{PLAN_APR}% p.a. · {PLAN_DAYS}-day lock-in</p>
+            <p className="text-[20px] sm:text-[25px] font-semibold text-[#00A651] font-['Poppins']">{PLAN_APR}%</p>
           </div>
         </div>
       </div>
@@ -634,8 +627,8 @@ function SelectedPlanCard({ planTitle = 'Foundation Plan' }) {
 function SelectBudgetCard({ budgetAmount, setBudgetAmount, fmt, planTitle = 'Foundation Plan' }) {
   return (
     <div className="rounded-[28px] bg-white p-5 sm:p-6 flex flex-col h-full">
-      <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '15px', color: '#000000' }}>Select budget</p>
-      <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '25px', color: '#000000' }}>If you bumped this ....</h3>
+      <p className="text-[13px] sm:text-[15px] text-black font-['Poppins']">Select budget</p>
+      <h3 className="text-[20px] sm:text-[25px] font-semibold text-black font-['Poppins']">If you bumped this ....</h3>
 
       <div className="flex flex-col gap-3 mt-6 flex-1">
         {PRESETS.map((p) => {
@@ -679,20 +672,6 @@ function SelectBudgetCard({ budgetAmount, setBudgetAmount, fmt, planTitle = 'Fou
         <button className="shrink-0 bg-[#00A651] text-white font-semibold px-6 py-3 rounded-[20px] hover:opacity-90 transition-opacity text-sm whitespace-nowrap">
           Start with {fmt(budgetAmount)}
         </button>
-      </div>
-    </div>
-  );
-}
-
-function FeatureItem({ icon, badge, title, desc }) {
-  return (
-    <div className="flex items-start gap-3">
-      <span className="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gray-200 flex items-center justify-center shrink-0 bg-white">
-        {badge ?? icon}
-      </span>
-      <div className="min-w-0">
-        <p className="font-semibold text-gray-900 text-sm">{title}</p>
-        <p className="text-xs text-gray-400 mt-0.5">{desc}</p>
       </div>
     </div>
   );
