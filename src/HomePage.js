@@ -250,7 +250,7 @@ function HowItWorksSection() {
         <div className="relative w-full flex flex-col gap-8 lg:gap-0 lg:min-h-[340px]">
           {/* Step 1 */}
           <div className="relative lg:absolute lg:top-0 lg:left-0 flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
-            <div className="relative bg-white rounded-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max mx-auto lg:mx-0">
+            <div className="relative bg-white rounded-[40px] px-4 sm:pl-6 sm:pr-10 py-2 flex items-center justify-center gap-3 sm:gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-[95%] sm:w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -262,9 +262,9 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">01</span>
-              <h3 className="text-[16px] md:text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Register and Get Started</h3>
-              <img src={shield} alt="Shield" className="w-5 h-5 md:w-6 md:h-6" />
+              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">01</span>
+              <h3 className="text-[14px] sm:text-[16px] md:text-[20px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Register and Get Started</h3>
+              <img src={shield} alt="Shield" className="w-5 h-5 md:w-6 md:h-6 shrink-0" />
             </div>
             <p
               className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-transparent"
@@ -277,7 +277,7 @@ function HowItWorksSection() {
           </div>
           {/* Step 2 */}
           <div className="relative lg:absolute lg:top-[80px] lg:left-[320px] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
-            <div className="relative bg-white rounded-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max mx-auto lg:mx-0">
+            <div className="relative bg-white rounded-[40px] px-4 sm:pl-6 sm:pr-10 py-2 flex items-center justify-center gap-3 sm:gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-[95%] sm:w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -289,8 +289,8 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">02</span>
-              <h3 className="text-[16px] md:text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Choose Your Investment Plan</h3>
+              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">02</span>
+              <h3 className="text-[14px] sm:text-[16px] md:text-[20px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Choose Your Investment Plan</h3>
               <div className="w-5 h-5 md:w-6 md:h-6 bg-[#22C55E] rounded-full flex items-center justify-center shrink-0 relative z-10">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M7 17L17 7M17 7H10M17 7V14" />
@@ -303,7 +303,7 @@ function HowItWorksSection() {
           </div>
           {/* Step 3 */}
           <div className="relative lg:absolute lg:top-[160px] lg:left-[680px] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
-            <div className="relative bg-white rounded-full pl-6 pr-10 py-2 flex items-center gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-max mx-auto lg:mx-0">
+            <div className="relative bg-white rounded-[40px] px-4 sm:pl-6 sm:pr-10 py-2 flex items-center justify-center gap-3 sm:gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-[95%] sm:w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{
@@ -315,8 +315,8 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10">03</span>
-              <h3 className="text-[16px] md:text-[20px] font-medium text-black whitespace-nowrap relative z-10 font-['Poppins']">Track and Grow Your Returns</h3>
+              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">03</span>
+              <h3 className="text-[14px] sm:text-[16px] md:text-[20px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Track and Grow Your Returns</h3>
               <div className="w-6 h-6 md:w-8 md:h-8 shrink-0 relative z-10">
                 <svg viewBox="0 0 100 100" className="w-full h-full">
                   <circle cx="50" cy="50" r="45" fill="#E4F0D0" />
@@ -343,16 +343,6 @@ function HowItWorksSection() {
 function OurInvestmentsSection() {
   const cards = [
     {
-      title: "IT Sector\nInvestments",
-      desc: "Capturing long-term value across IT services, SaaS, fintech, and deep-tech startups in the digital economy.",
-      img: investment1
-    },
-    {
-      title: "EV Sector\nGrowth",
-      desc: "Capturing transformational opportunities in India's booming EV industry across infrastructure.",
-      img: investment2
-    },
-    {
       title: "Real Estate\nInvestments",
       desc: "Strategically curated portfolio delivering consistent long-term returns premium property investments.",
       img: investment3
@@ -361,6 +351,16 @@ function OurInvestmentsSection() {
       title: "Automobile\nIndustry Growth",
       desc: "Capturing transformational opportunities in India's booming automobile industry across ancillaries.",
       img: investment4
+    },
+    {
+      title: "IT Sector\nInvestments",
+      desc: "Capturing long-term value across IT services, SaaS, fintech, and deep-tech startups in the digital economy.",
+      img: investment1
+    },
+    {
+      title: "EV Sector\nGrowth",
+      desc: "Capturing transformational opportunities in India's booming EV industry across infrastructure.",
+      img: investment2
     }
   ];
   const testimonialsData = [
@@ -432,7 +432,7 @@ function OurInvestmentsSection() {
               {cards.map((card, idx) => {
                 const isClickable = idx === 0 || idx === 1 || idx === 2 || idx === 3;
                 const CardWrapper = isClickable ? Link : 'div';
-                const targetPath = idx === 0 ? '/it-&-technology' : (idx === 1 ? '/ev-sector' : (idx === 2 ? '/real-estate' : (idx === 3 ? '/automobile' : undefined)));
+                const targetPath = idx === 2 ? '/it-&-technology' : (idx === 3 ? '/ev-sector' : (idx === 0 ? '/real-estate' : (idx === 1 ? '/automobile' : undefined)));
                 const wrapperProps = isClickable ? { to: targetPath, onClick: () => window.scrollTo(0, 0) } : {};
 
                 return (

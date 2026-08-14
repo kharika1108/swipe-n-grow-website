@@ -27,14 +27,14 @@ export default function Footer() {
                 Ready to build a smarter financial future? Get started with <br className="hidden md:block" />SwipeNGrow today and watch your savings work harder <br className="hidden md:block" />for you.
               </p>
               <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-8 text-[13px] text-[#404040] font-regular font-['inter'] mb-8 md:ml-5">
-                <div className="flex items-center gap-2">
+                <a href="tel:+919000012146" className="flex items-center gap-2 hover:text-[#234897] transition-colors">
                   <img src={Calling} alt="Calling" className='w-4 h-4' />
                   +91 9000012146
-                </div>
-                <div className="flex items-center gap-2">
+                </a>
+                <a href="mailto:info@swipengrow.com" className="flex items-center gap-2 hover:text-[#234897] transition-colors">
                   <img src={Message} alt="Message" className='w-4 h-4' />
                   info@swipengrow.com
-                </div>
+                </a>
               </div>
               <div className="flex items-center gap-2 text-[12.5px] text-[#8987A1] font-['inter'] md:mt-6 md:ml-5">
                 <img src={Heart} alt="Heart" className='w-3 h-3' />
@@ -102,36 +102,36 @@ export default function Footer() {
               </div>
               {/* Social Icons */}
               <div className="flex gap-4 mb-5">
-                <div className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
-                    <path d="M7.75 2h8.5C19.42 2 22 4.58 22 7.75v8.5c0 3.17-2.58 5.75-5.75 5.75h-8.5C4.58 22 2 19.42 2 16.25v-8.5C2 4.58 4.58 2 7.75 2zM12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8.2c-1.76 0-3.2-1.44-3.2-3.2s1.44-3.2 3.2-3.2 3.2 1.44 3.2 3.2-1.44 3.2-3.2 3.2zm4.5-9.45c-.49 0-.89.4-.89.89 0 .49.4.89.89.89.49 0 .89-.4.89-.89 0-.49-.4-.89-.89-.89z" />
-                  </svg>
-                </div>
-                <div className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
-                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                  </svg>
-                </div>
-                <div className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
-                    <path d="M21.582 6.186c-.23-.86-.908-1.538-1.768-1.768C18.254 4 12 4 12 4s-6.254 0-7.814.418c-.86.23-1.538.908-1.768 1.768C2 7.746 2 12 2 12s0 4.254.418 5.814c.23.86.908 1.538 1.768 1.768C5.746 20 12 20 12 20s6.254 0 7.814-.418c.86-.23 1.538-.908 1.768-1.768C22 16.254 22 12 22 12s0-4.254-.418-5.814zM9.996 15.005V8.995L15.26 12l-5.264 3.005z" />
-                  </svg>
-                </div>
-                <div className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm">
+                {/* Facebook */}
+                <a href="https://www.facebook.com/swipengrow/" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm hover:opacity-80">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
                     <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
                   </svg>
-                </div>
-                <div className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center shadow-sm cursor-pointer">
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 24 24"
-                    fill="white"
-                  >
+                </a>
+                {/* Twitter (X) */}
+                <a href="https://x.com/swipengrow88364" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm hover:opacity-80">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="white">
+                    <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                  </svg>
+                </a>
+                {/* LinkedIn */}
+                <a href="https://www.linkedin.com/company/swipengrow/" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm hover:opacity-80">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg>
+                </a>
+                {/* Instagram */}
+                <a href="https://www.instagram.com/swipe_n_grow/" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm hover:opacity-80">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
+                    <path d="M7.75 2h8.5C19.42 2 22 4.58 22 7.75v8.5c0 3.17-2.58 5.75-5.75 5.75h-8.5C4.58 22 2 19.42 2 16.25v-8.5C2 4.58 4.58 2 7.75 2zM12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8.2c-1.76 0-3.2-1.44-3.2-3.2s1.44-3.2 3.2-3.2 3.2 1.44 3.2 3.2-1.44 3.2-3.2 3.2zm4.5-9.45c-.49 0-.89.4-.89.89 0 .49.4.89.89.89.49 0 .89-.4.89-.89 0-.49-.4-.89-.89-.89z" />
+                  </svg>
+                </a>
+                {/* Telegram */}
+                <a href="https://t.me/swipe_n_grow" target="_blank" rel="noopener noreferrer" className="w-9 h-9 bg-[#234897] rounded-full flex items-center justify-center text-white cursor-pointer transition-colors shadow-sm hover:opacity-80">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
                     <path d="M22 2L2.8 9.4c-1.3.5-1.3 1.3-.2 1.7l4.9 1.5 1.9 6c.2.7.1 1 .9 1l2.7-2.6 5.5 4.1c1 .6 1.7.3 2-.9L24 3.9C24.4 2.4 23.5 1.7 22 2z" />
                   </svg>
-                </div>
+                </a>
               </div>
               {/* Links */}
               <div className="flex gap-3 text-[12px] text-[#000000] font-['Roboto'] font-medium">

@@ -101,7 +101,7 @@ const Container = () => {
           <button
             className="bg-white
                        text-[#1E4CC8]
-                       rounded-full
+                       rounded-xl
                        px-4
                        py-4
                        text-sm
@@ -120,7 +120,7 @@ const Container = () => {
           <button
             className="border border-white
                        text-white
-                       rounded-full
+                       rounded-xl
                        px-4
                        py-4
                        text-sm

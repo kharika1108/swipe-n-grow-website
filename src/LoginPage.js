@@ -1,13 +1,22 @@
 /* eslint-disable jsx-a11y/anchor-is-valid */
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import clientsImg from './assets/Clients.png';
 import LoginBackground from './LoginBackground';
 import Navbar from './Navbar';
 import SliceGraph from './assets/SliceGraph.png';
+import { FiEye, FiEyeOff } from 'react-icons/fi';
 
 
 export default function LoginPage() {
+  const navigate = useNavigate();
+  const [showPassword, setShowPassword] = useState(false);
+
+  const handleLoginSubmit = (e) => {
+    e.preventDefault();
+    navigate('/otp');
+  };
+
   return (
     <div className="relative min-h-screen w-full bg-white font-sans overflow-hidden flex flex-col items-center justify-center px-4">
 
@@ -57,7 +66,7 @@ export default function LoginPage() {
             </div>
 
             {/* Form */}
-            <form className="flex flex-col w-full gap-4">
+            <form onSubmit={handleLoginSubmit} className="flex flex-col w-full gap-4">
               {/* Email */}
               <div className="flex flex-col w-full gap-1.5">
                 <label className="text-[11px] font-regular text-[#344054] font-['Poppins']">Email</label>
@@ -76,15 +85,20 @@ export default function LoginPage() {
                 </div>
                 <div className="relative">
                   <input
-                    type="password"
+                    type={showPassword ? "text" : "password"}
                     placeholder="Enter your password"
-                    className="w-full box-border rounded-[10px] border border-[#D1D5DB] pl-3.5 pr-10 py-2.5 text-xs text-[#98A2B3] bg-white outline-none"
+                    className="w-full box-border rounded-[10px] border border-[#D1D5DB] pl-3.5 pr-10 py-2.5 text-xs text-[#1F2937] placeholder-[#98A2B3] bg-white outline-none"
                   />
-                  <button type="button" className="absolute right-3 top-[8px] text-gray-400 hover:text-gray-600">
-                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                    </svg>
+                  <button 
+                    type="button" 
+                    onClick={() => setShowPassword(!showPassword)}
+                    className="absolute right-3 top-[8px] text-gray-400 hover:text-gray-600 focus:outline-none"
+                  >
+                    {showPassword ? (
+                      <FiEyeOff className="w-[17px] h-[17px]" />
+                    ) : (
+                      <FiEye className="w-[17px] h-[17px]" />
+                    )}
                   </button>
                 </div>
               </div>
