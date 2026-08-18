@@ -17,7 +17,7 @@ export default function PortfolioPage() {
       <div className="absolute top-0 left-0 w-full h-[100vh] z-0 pointer-events-none">
         <LoginBackground />
       </div>
-      <div className="absolute top-[140px] right-0 w-[50%] h-[400px] z-0 pointer-events-none">
+      <div className="hidden lg:block absolute top-[140px] right-0 w-[50%] h-[400px] z-0 pointer-events-none">
         <img src={ITSectorImg} alt="City Background" className="w-full h-full object-contain object-right-top opacity-100" />
       </div>
 
@@ -101,19 +101,24 @@ export default function PortfolioPage() {
               </div>
             </div>
 
+            <div className="w-full lg:max-w-[420px] xl:max-w-[560px]">
+
             {/* Text Content */}
             <h2 className="text-[24px] font-semibold text-black mb-4">Technology & IT Investment Strategy</h2>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              Capturing long-term value across IT services, SaaS, fintech, and deep-tech <br />startups in the digital economy.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              Capturing long-term value across IT services, SaaS, fintech, and deep-tech startups in the digital economy.
             </p>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              India's IT sector - home to global giants like TCS, Infosys, and Wipro - as <br />well as a thriving startup ecosystem, <br />presents unmatched investment opportunities. Our approach blends <br />fundamental analysis with sector intelligence <br />to identify winners across market caps.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              India's IT sector - home to global giants like TCS, Infosys, and Wipro - as well as a thriving startup ecosystem, presents unmatched investment opportunities. Our approach blends fundamental analysis with sector intelligence to identify winners across market caps.
             </p>
+            </div>
+
+            <div className="w-full lg:max-w-[420px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Why Invest in Technology & IT</h3>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
               The global digital economy is expanding at an unprecedented
-              <br />pace. India's IT sector contributes over $250 billion in exports and <br />continues to attract global investment. Our investment thesis <br />focuses on secular growth trends that transcend economic cycles.
+              pace. India's IT sector contributes over $250 billion in exports and continues to attract global investment. Our investment thesis focuses on secular growth trends that transcend economic cycles.
             </p>
 
             <ul className="flex flex-col gap-3 mb-10">
@@ -140,11 +145,15 @@ export default function PortfolioPage() {
                 <span style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '14px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>Rupee depreciation benefits IT exporters</span>
               </li>
             </ul>
+            </div>
+
+            <div className="w-full lg:max-w-[420px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Fintech & Digital Finance Investments</h3>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
               Fintech is disrupting traditional banking and financial services with payments, lending, insurance, and wealth management solutions. We identify high-quality fintech companies with scalable business models and strong regulatory standing for your investment portfolio.
             </p>
+            </div>
           </div>
 
           {/* Right Column */}
@@ -179,14 +188,6 @@ export default function PortfolioPage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
-                  <Link to="/portfolio" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
-                    <span className="text-[13px] font-semibold text-white">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
                   <Link to="/real-estate" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
                     <span className="text-[13px] font-semibold text-black">
                       Real Estate
@@ -197,6 +198,14 @@ export default function PortfolioPage() {
                   </Link>
                   <Link to="/automobile" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
                     <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/portfolio" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
+                    <span className="text-[13px] font-semibold text-white">IT & Technology</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">EV</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
 
@@ -251,13 +260,13 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Complete Control
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Withdraw or adjust your savings
-                  <br />
+                 
                   anytime seamlessly
                 </span>
               </div>
@@ -280,13 +289,13 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Secure & Trusted
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Bank-level security for peace
-                  <br />
+                 
                   of mind
                 </span>
               </div>
@@ -310,13 +319,13 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Fast & Easy
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Invest, track & grow
-                  <br />
+                  
                   effortlessly
                 </span>
               </div>
@@ -341,13 +350,13 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Smart Automation
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Save & invest your spare
-                  <br />
+                  
                   change automatically
                 </span>
               </div>

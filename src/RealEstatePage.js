@@ -17,7 +17,7 @@ export default function RealEstatePage() {
       <div className="absolute top-0 left-0 w-full h-[100vh] z-0 pointer-events-none">
         <LoginBackground />
       </div>
-      <div className="absolute top-[140px] right-0 w-[50%] h-[400px] z-0 pointer-events-none">
+      <div className="hidden lg:block absolute top-[140px] right-0 w-[50%] h-[400px] z-0 pointer-events-none">
         <img src={ITSectorImg} alt="City Background" className="w-full h-full object-contain object-right-top opacity-100" />
       </div>
 
@@ -102,17 +102,21 @@ export default function RealEstatePage() {
             </div>
 
             {/* Text Content */}
+            <div className="w-full lg:max-w-[460px] xl:max-w-[560px]">
             <h2 className="text-[24px] font-semibold text-black mb-4">Real Estate Investment Portfolio</h2>
             <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              Strategically curated portfolio delivering consistent long-term returns <br />premium property investments.
+              Strategically curated portfolio delivering consistent long-term returns premium property investments.
             </p>
             <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              Whether you are looking to invest in premium residential developments, <br />commercial office spaces, or industrial logistics hubs, our team of real <br />estate analysts provides end-to-end advisory, due diligence, and portfolio <br />management support tailored to your investment appetite.
+              Whether you are looking to invest in premium residential developments, commercial office spaces, or industrial logistics hubs, our team of real estate analysts provides end-to-end advisory, due diligence, and portfolio management support tailored to your investment appetite.
             </p>
+            </div>
+
+            <div className="w-full lg:max-w-[460px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Why Invest in Real Estate With Us</h3>
             <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              Real estate remains one of the most resilient asset classes. Our <br />approach blends market intelligence with on-ground <br />expertise to ensure that every investment decision is backed by <br />data, trends, and long-term viability assessments.
+              Real estate remains one of the most resilient asset classes. Our approach blends market intelligence with on-ground expertise to ensure that every investment decision is backed by data, trends, and long-term viability assessments.
             </p>
 
             <ul className="flex flex-col gap-3 mb-10">
@@ -137,11 +141,15 @@ export default function RealEstatePage() {
                 <span style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '14px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>Long-term capital appreciation planning</span>
               </li>
             </ul>
+            </div>
+
+            <div className="w-full lg:max-w-[460px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Industrial & Logistics Real Estate</h3>
             <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              The industrial real estate segment — including warehousing, cold <br />storage, and logistics parks — has seen tremendous growth driven <br />by e-commerce and supply chain modernisation. We help you <br />capitalise on this high-demand, low-volatility asset class.
+              The industrial real estate segment — including warehousing, cold storage, and logistics parks — has seen tremendous growth driven by e-commerce and supply chain modernisation. We help you capitalise on this high-demand, low-volatility asset class.
             </p>
+          </div>
           </div>
 
           {/* Right Column */}
@@ -176,20 +184,20 @@ export default function RealEstatePage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
-                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
                   <Link to="/real-estate" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
                     <span className="text-[13px] font-semibold text-white">Real Estate</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
                   <Link to="/automobile" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
                     <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">EV</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
 
@@ -243,13 +251,13 @@ export default function RealEstatePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Complete Control
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Withdraw or adjust your savings
-                  <br />
+                
                   anytime seamlessly
                 </span>
               </div>
@@ -272,13 +280,13 @@ export default function RealEstatePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Secure & Trusted
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Bank-level security for peace
-                  <br />
+                  
                   of mind
                 </span>
               </div>
@@ -302,13 +310,13 @@ export default function RealEstatePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Fast & Easy
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Invest, track & grow
-                  <br />
+                 
                   effortlessly
                 </span>
               </div>
@@ -333,13 +341,13 @@ export default function RealEstatePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Smart Automation
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Save & invest your spare
-                  <br />
+                  
                   change automatically
                 </span>
               </div>

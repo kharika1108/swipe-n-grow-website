@@ -44,7 +44,7 @@ export default function TeamPage() {
                   A passionate team of financial experts, technologists, and strategists committed to helping you invest smarter and achieve your financial goals.
                </p>
 
-               <div className="flex flex-col sm:flex-row gap-4 mb-12">
+               <div className="flex flex-row sm:flex-row gap-4 mb-12">
                   <button className="bg-[#23489F] text-white px-4 py-3 rounded-xl text-[14px] font-semibold hover:bg-blue-800 transition-colors font-['Poppins']">
                      Meet our Experts
                   </button>
@@ -301,13 +301,13 @@ export default function TeamPage() {
                         </div>
                      </div>
 
-                     <div className="flex flex-col">
+                     <div className="flex flex-col lg:max-w-[150px]">
                         <span className="text-[12px] font-semibold text-black">
                            Complete Control
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Withdraw or adjust your savings
-                           <br />
+                           
                            anytime seamlessly
                         </span>
                      </div>
@@ -330,13 +330,13 @@ export default function TeamPage() {
                         </div>
                      </div>
 
-                     <div className="flex flex-col">
+                     <div className="flex flex-col lg:max-w-[150px]">
                         <span className="text-[12px] font-semibold text-black">
                            Secure & Trusted
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Bank-level security for peace
-                           <br />
+                           
                            of mind
                         </span>
                      </div>
@@ -360,13 +360,13 @@ export default function TeamPage() {
                         </div>
                      </div>
 
-                     <div className="flex flex-col">
+                     <div className="flex flex-col lg:max-w-[150px]">
                         <span className="text-[12px] font-semibold text-black">
                            Fast & Easy
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Invest, track & grow
-                           <br />
+                           
                            effortlessly
                         </span>
                      </div>
@@ -391,13 +391,13 @@ export default function TeamPage() {
                         </div>
                      </div>
 
-                     <div className="flex flex-col">
+                     <div className="flex flex-col lg:max-w-[150px]">
                         <span className="text-[12px] font-semibold text-black">
                            Smart Automation
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Save & invest your spare
-                           <br />
+                           
                            change automatically
                         </span>
                      </div>

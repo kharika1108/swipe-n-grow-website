@@ -104,9 +104,9 @@ const FaqPage = () => {
             <span className="text-[10px] font-semibold text-green-600 tracking-wider">FAQ's</span>
           </div>
 
-          <h1 style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: 'Medium', fontSize: '46px', color: '#000000', lineHeight: '50px', letterSpacing: '5px' }}>
+          <h1 style={{ fontFamily: 'Poppins', fontWeight: '500', fontSize: '46px', lineHeight: '44px', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Medium' }}>
             Frequently Asked<br />
-            <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: 'Medium', fontSize: '46px', color: '#1D57F4', lineHeight: '50px', letterSpacing: '5px' }}>Questions</span>
+            <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: 'Medium', fontSize: '46px', color: '#23489F', lineHeight: '50px', letterSpacing: '-1%' }}>Questions</span>
           </h1>
 
           <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#000000', lineHeight: '20px', letterSpacing: '1px' }} className='max-w-[500px] mb-8 mt-4'>

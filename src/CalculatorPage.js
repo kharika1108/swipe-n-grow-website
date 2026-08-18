@@ -11,7 +11,6 @@ import walletIcon from './assets/wallet.png';
 import lineImg from './assets/Line.png';
 import verify from './assets/shield.png';
 
-// Selected Plan / Select Budget section assets
 import face1 from './assets/face1.png';
 import face2 from './assets/face2.png';
 import face3 from './assets/face3.png';
@@ -19,16 +18,11 @@ import halfLogo from './assets/Halflogo.png';
 import Footer from './Footer';
 import { useLocation } from 'react-router-dom';
 
-/* Add this in your index.html <head> if Poppins isn't already loaded:
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-*/
 
-const TERMS = {
-  short: { label: 'Short Term (4)', rate: 0.0195, days: 30 },
-  mid: { label: 'Mid Term (4)', rate: 0.045, days: 90 },
-  long: { label: 'Long Term (4)', rate: 0.11, days: 365 },
+export const TERMS = {
+  short: { label: 'Short Term', rate: 0.0195, days: 30 },
+  mid: { label: 'Mid Term', rate: 0.045, days: 90 },
+  long: { label: 'Long Term', rate: 0.11, days: 365 },
 };
 
 const PRESETS = [1050, 1100, 2000];
@@ -374,13 +368,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col">
+                  <div className="flex flex-col lg:max-w-[150px]">
                     <span className="text-[12px] font-semibold text-black">
                       Complete Control
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                       Withdraw or adjust your savings
-                      <br />
+                      
                       anytime seamlessly
                     </span>
                   </div>
@@ -403,13 +397,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col">
+                  <div className="flex flex-col lg:max-w-[150px]">
                     <span className="text-[12px] font-semibold text-black">
                       Secure & Trusted
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                       Bank-level security for peace
-                      <br />
+                      
                       of mind
                     </span>
                   </div>
@@ -433,13 +427,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col">
+                  <div className="flex flex-col lg:max-w-[150px]">
                     <span className="text-[12px] font-semibold text-black">
                       Fast & Easy
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                       Invest, track & grow
-                      <br />
+                     
                       effortlessly
                     </span>
                   </div>
@@ -464,13 +458,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col">
+                  <div className="flex flex-col lg:max-w-[150px]">
                     <span className="text-[12px] font-semibold text-black">
                       Smart Automation
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '12px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                       Save & invest your spare
-                      <br />
+                      
                       change automatically
                     </span>
                   </div>

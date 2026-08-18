@@ -75,8 +75,8 @@ export default function OtpPage() {
                 Verification
               </h2>
               <p
-                className="text-[13px] sm:text-[14px] font-semibold text-[#0F172A] font-['Google Sans Flex'] mt-2"
-                style={{ color: '#0F172A', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
+                className="text-[13px] sm:text-[14px] font-['Normal'] text-[#0F172A] font-['Google Sans Flex'] mt-2"
+                style={{ color: '#000000', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
               >
                 Enter the OTP sent to your email
               </p>
@@ -96,7 +96,7 @@ export default function OtpPage() {
                     value={digit}
                     onChange={(e) => handleChange(e, index)}
                     onKeyDown={(e) => handleKeyDown(e, index)}
-                    className="w-14 h-14 text-center rounded-[12px] border-[1.5px] border-[#60A5FA] text-xl font-semibold text-[#1F2937] bg-white outline-none focus:border-[#1570EF] transition-colors"
+                    className="w-12 h-12 text-center rounded-[12px] border-[1.5px] border-[#60A5FA] text-xl font-semibold text-[#1F2937] bg-white outline-none focus:border-[#1570EF] transition-colors"
                     maxLength={1}
                   />
                 ))}
@@ -132,7 +132,7 @@ export default function OtpPage() {
         </div>
 
         {/* ── Floating Badge: Complete Control (Left) ── */}
-        <div className="hidden lg:flex absolute top-[35%] -translate-y-1/2 left-[70px] xl:left-[70px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
+        <div className="hidden xl:flex absolute top-[35%] -translate-y-1/2 left-[70px] xl:left-[70px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div
@@ -164,7 +164,7 @@ export default function OtpPage() {
         </div>
 
         {/* ── Floating Badge: Smart Automation (Right) ── */}
-        <div className="hidden lg:flex absolute top-[55%] -translate-y-1/2 right-[90px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
+        <div className="hidden xl:flex absolute top-[55%] -translate-y-1/2 right-[90px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div

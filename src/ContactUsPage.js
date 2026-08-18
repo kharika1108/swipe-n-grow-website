@@ -31,7 +31,7 @@ export default function ContactUsPage() {
             </div>
 
             <h1 className="text-4xl lg:text-[46px] lg:leading-[50px] font-medium text-black mt-2">
-              We're Here to Help<br className="hidden sm:block"/>You <span className="text-[#00A651]">Grow Smarter</span>
+              We're Here to Help<br className="hidden sm:block" />You <span className="text-[#00A651]">Grow Smarter</span>
             </h1>
 
             <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#000000' }} className="text-[12px] lg:text-[13px] leading-relaxed max-w-[450px] mb-10 mt-6 lg:mt-8">
@@ -174,38 +174,48 @@ export default function ContactUsPage() {
             </div>
             <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#68738A', marginBottom: '27px' }}>Fill out the form below and our team will get back to you shortly.</p>
 
-            <form className="flex flex-col gap-5 flex-grow">
+            <form className="flex flex-col gap-5 flex-grow" onSubmit={(e) => {
+              e.preventDefault();
+              const name = e.target.name.value;
+              const email = e.target.email.value;
+              const phone = e.target.phone.value;
+              const subject = e.target.subject.options[e.target.subject.selectedIndex].text;
+              const message = e.target.message.value;
+
+              const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0APhone: ${phone}%0D%0A%0D%0AMessage:%0D%0A${message}`;
+              window.location.href = `mailto:kharika4210@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+            }}>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div className="flex flex-col gap-1.5">
                   <label style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '12px', color: '#07143F' }}>Your Full Name</label>
-                  <input type="text" placeholder="Enter your full name" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter']" />
+                  <input type="text" name="name" required placeholder="Enter your full name" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter']" />
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <label style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '12px', color: '#07143F' }}>Your Email</label>
-                  <input type="email" placeholder="Enter your email" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter']" />
+                  <input type="email" name="email" required placeholder="Enter your email" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter']" />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div className="flex flex-col gap-1.5">
                   <label style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '12px', color: '#07143F' }}>Phone Number</label>
-                  <input type="tel" placeholder="Enter your phone number" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter']" />
+                  <input type="tel" name="phone" placeholder="Enter your phone number" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter']" />
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <label style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '12px', color: '#07143F' }}>Subject</label>
-                  <select defaultValue="" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter'] text-gray-400 appearance-none">
-                    <option value="" disabled>Choose a subject</option>
-                    <option value="investment">Investment Queries</option>
-                    <option value="support">Technical Support</option>
-                    <option value="partnership">Partnership</option>
-                    <option value="other">Other</option>
+                  <select name="subject" required defaultValue="" className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter'] text-black appearance-none">
+                    <option value="" disabled className="text-gray-400">Choose a subject</option>
+                    <option value="investment" className="text-black">Investment Queries</option>
+                    <option value="support" className="text-black">Technical Support</option>
+                    <option value="partnership" className="text-black">Partnership</option>
+                    <option value="other" className="text-black">Other</option>
                   </select>
                 </div>
               </div>
 
               <div className="flex flex-col gap-1.5 h-full">
                 <label style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '12px', color: '#07143F' }}>Message</label>
-                <textarea placeholder="Type your message here..." className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter'] resize-none h-32 md:h-full min-h-[120px]"></textarea>
+                <textarea name="message" required placeholder="Type your message here..." className="px-4 py-3.5 bg-[#FCFCFD] border border-gray-200 rounded-xl text-[13px] outline-none focus:border-blue-300 font-['Inter'] resize-none h-32 md:h-full min-h-[120px]"></textarea>
               </div>
 
               <div className="flex items-center gap-2 mt-2">
@@ -213,7 +223,7 @@ export default function ContactUsPage() {
                 <span style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '11px', color: '#68738A' }}>Your information is secure and confidential.</span>
               </div>
 
-              <button type="button" className="mt-4 w-full bg-gradient-to-r from-[#0757D9] via-[#00A3C7] to-[#08A86B] text-white py-4 rounded-xl flex items-center justify-center gap-2 text-[14px] font-semibold hover:shadow-lg transition-all">
+              <button type="submit" className="mt-4 w-full bg-gradient-to-r from-[#0757D9] via-[#00A3C7] to-[#08A86B] text-white py-4 rounded-xl flex items-center justify-center gap-2 text-[14px] font-semibold hover:shadow-lg transition-all">
                 Send Message
                 <FaChevronRight className="w-3 h-3" />
               </button>
@@ -324,7 +334,7 @@ export default function ContactUsPage() {
               className="bg-white rounded-3xl p-8 flex flex-col items-center text-center shadow-[0_5px_30px_rgba(0,0,0,0.03)] hover:shadow-[0_10px_40px_rgba(0,0,0,0.06)] transition-all relative"
               style={{
                 border: '1px solid transparent',
-               background: 'linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(180deg, #ffffff 0%, #000000 100%) border-box'
+                background: 'linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(180deg, #ffffff 0%, #000000 100%) border-box'
               }}
             >
               <div className="w-14 h-14 rounded-full bg-[#E6F8EF] flex items-center justify-center mb-6">

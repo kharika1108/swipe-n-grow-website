@@ -7,6 +7,7 @@ import ITSector3Img from './assets/EV-Sector-3.png';
 import LoginBackground from './LoginBackground';
 import Charts from './assets/Charts.png';
 import Footer from './Footer';
+import EV from './assets/electric_car_PNG60.png'
 
 export default function EVSectorPage() {
   return (
@@ -17,8 +18,8 @@ export default function EVSectorPage() {
       <div className="absolute top-0 left-0 w-full h-[100vh] z-0 pointer-events-none">
         <LoginBackground />
       </div>
-      <div className="absolute top-[160px] right-0 w-[40%] h-[350px] z-0 pointer-events-none">
-        <img src={ITSector2Img} alt="City Background" className="w-full h-full object-contain object-right-top opacity-100" />
+      <div className="hidden lg:block absolute top-[160px] right-0 w-[50%] h-[350px] z-0 pointer-events-none">
+        <img src={EV} alt="City Background" className="w-full h-full object-contain object-right-top opacity-100" />
       </div>
 
       <div className="pt-[100px] md:pt-[140px] px-6 md:px-16 max-w-[1400px] mx-auto relative z-10">
@@ -80,7 +81,7 @@ export default function EVSectorPage() {
         <div className="flex flex-col lg:flex-row gap-12 pb-14 w-full">
 
           {/* Left Column */}
-          <div className="flex-1 w-full lg:max-w-[800px]">
+          <div className="flex-1 w-full lg:max-w-[550px] xl:max-w-[800px]">
             <div className="bg-white shadow-sm border border-gray-100 rounded-xl p-4 flex flex-col gap-6 mb-8 w-full">
               {/* Featured Image */}
               <div className="relative w-full h-[250px] md:h-[400px] rounded-xl overflow-hidden shadow-lg">
@@ -102,17 +103,21 @@ export default function EVSectorPage() {
             </div>
 
             {/* Text Content */}
+            <div className="w-full lg:max-w-[540px] xl:max-w-[560px]">
             <h2 className="text-[24px] font-semibold text-black mb-4">EV Sector Growth Fund</h2>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              Capturing transformational opportunities in India's booming EV industry <br />across infrastructure.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              Capturing transformational opportunities in India's booming EV industry across infrastructure.
             </p>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              The EV sector is undergoing its biggest transformation in a century. Our <br />investment strategy is <br />positioned to benefit from both legacy companies adapting to change <br />and new-age players <br />leading disruption.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              The EV sector is undergoing its biggest transformation in a century. Our investment strategy is positioned to benefit from both legacy companies adapting to change and new-age players leading disruption.
             </p>
+            </div>
+
+            <div className="w-full lg:max-w-[540px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Why Invest in the EV Sector</h3>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              India is rapidly adopting electric vehicles. With rising middle-class <br />incomes, government incentives for EVs, and strong infrastructure <br />growth, the sector offers compelling returns for informed investors <br />with a medium-to-long-term horizon.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              India is rapidly adopting electric vehicles. With rising middle-class incomes, government incentives for EVs, and strong infrastructure growth, the sector offers compelling returns for informed investors with a medium-to-long-term horizon.
             </p>
 
             <ul className="flex flex-col gap-3 mb-10">
@@ -138,10 +143,15 @@ export default function EVSectorPage() {
               </li>
             </ul>
 
+            </div>
+
+            <div className="w-full lg:max-w-[540px] xl:max-w-[560px]">
+
             <h3 className="text-[24px] font-semibold text-black mb-4">Electric Vehicle Investment Thesis</h3>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              India's EV adoption is accelerating with strong policy support and <br />declining battery costs. We help <br />investors build targeted positions in EV OEMs, battery <br />manufacturers, charging infrastructure <br />players, and component suppliers set to benefit from this structural <br />shift.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              India's EV adoption is accelerating with strong policy support and declining battery costs. We help investors build targeted positions in EV OEMs, battery manufacturers, charging infrastructure players, and component suppliers set to benefit from this structural shift.
             </p>
+            </div>
           </div>
 
           {/* Right Column */}
@@ -176,14 +186,6 @@ export default function EVSectorPage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
-                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
-                    <span className="text-[13px] font-semibold text-white">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
                   <Link to="/real-estate" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
                     <span className="text-[13px] font-semibold text-black">
                       Real Estate
@@ -196,6 +198,14 @@ export default function EVSectorPage() {
                     <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
+                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/ev-sector" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
+                    <span className="text-[13px] font-semibold text-white">EV</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
 
                 </div>
               </div>
@@ -207,7 +217,7 @@ export default function EVSectorPage() {
             />
 
             {/* Small Image Placeholder (if necessary) */}
-            <div className="mt-10 lg:mt-24 w-full lg:w-[500px] h-[200px] lg:h-[300px] lg:-ml-[200px] rounded-xl shadow-lg bg-gradient-to-r from-[#FFFFFF] to-[#00A651]/15 p-4 z-10 relative" >
+            <div className="mt-10 lg:mt-24 w-full lg:w-[500px] h-[200px] lg:h-[300px] lg:-ml-[50px] xl:-ml-[200px] rounded-xl shadow-lg bg-gradient-to-r from-[#FFFFFF] to-[#00A651]/15 p-4 z-10 relative" >
               <img src={ITSector3Img} alt="Secondary View" className="w-full h-full object-cover rounded-xl" />
             </div>
           </div>
@@ -247,13 +257,13 @@ export default function EVSectorPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Complete Control
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Withdraw or adjust your savings
-                  <br />
+                 
                   anytime seamlessly
                 </span>
               </div>
@@ -276,13 +286,13 @@ export default function EVSectorPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Secure & Trusted
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Bank-level security for peace
-                  <br />
+                  
                   of mind
                 </span>
               </div>
@@ -306,13 +316,13 @@ export default function EVSectorPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Fast & Easy
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Invest, track & grow
-                  <br />
+                 
                   effortlessly
                 </span>
               </div>
@@ -337,13 +347,13 @@ export default function EVSectorPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Smart Automation
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Save & invest your spare
-                  <br />
+                  
                   change automatically
                 </span>
               </div>

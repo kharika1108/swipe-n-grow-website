@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import ITSectorImg from './assets/Auto-Mobile-1.png';
 import ITSector2Img from './assets/Auto-Mobile-2.png';
-import ITSector3Img from './assets/Auto-Mobile-3.png';
+import ITSector3Img from './assets/automobile_hero.jpg';
 import LoginBackground from './LoginBackground';
 import Charts from './assets/Charts.png';
 import Footer from './Footer';
@@ -17,7 +17,7 @@ export default function AutomobilePage() {
       <div className="absolute top-0 left-0 w-full h-[100vh] z-0 pointer-events-none">
         <LoginBackground />
       </div>
-      <div className="absolute top-[140px] right-0 w-[50%] h-[400px] z-0 pointer-events-none">
+      <div className="hidden lg:block absolute top-[140px] right-0 w-[50%] h-[400px] z-0 pointer-events-none">
         <img src={ITSectorImg} alt="City Background" className="w-full h-full object-contain object-right-top opacity-100" />
       </div>
 
@@ -80,7 +80,7 @@ export default function AutomobilePage() {
         <div className="flex flex-col lg:flex-row gap-12 pb-14 w-full">
 
           {/* Left Column */}
-          <div className="flex-1 w-full lg:max-w-[800px]">
+          <div className="flex-1 w-full lg:max-w-[550px] xl:max-w-[800px]">
             <div className="bg-white shadow-sm border border-gray-100 rounded-xl p-4 flex flex-col gap-6 mb-8 w-full">
               {/* Featured Image */}
               <div className="relative w-full h-[250px] md:h-[400px] rounded-xl overflow-hidden shadow-lg">
@@ -102,17 +102,21 @@ export default function AutomobilePage() {
             </div>
 
             {/* Text Content */}
+            <div className="w-full lg:max-w-[520px] xl:max-w-[560px]">
             <h2 className="text-[24px] font-semibold text-black mb-4">Automobile Sector Growth Fund</h2>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              Capturing transformational opportunities in India's booming automobile <br />industry across ancillaries.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              Capturing transformational opportunities in India's booming automobile industry across ancillaries.
             </p>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '143%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              The automobile sector is undergoing its biggest transformation in a <br />century — driven by electrification, digitalisation, and changing consumer <br />behaviour. Our investment strategy is positioned to benefit from both <br />legacy companies adapting to change and new-age players leading <br />disruption.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              The automobile sector is undergoing its biggest transformation in a century — driven by electrification, digitalisation, and changing consumer behaviour. Our investment strategy is positioned to benefit from both legacy companies adapting to change and new-age players leading disruption.
             </p>
+            </div>
+
+            <div className="w-full lg:max-w-[520px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Why invest in the Automobile sector</h3>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '135%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
-              With rising middle-class incomes, government incentives for EVs, <br />and strong export growth, the sector offers compelling returns for <br />informed investors with a medium-to-long-term horizon.
+            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              With rising middle-class incomes, government incentives for EVs, and strong export growth, the sector offers compelling returns for informed investors with a medium-to-long-term horizon.
             </p>
 
             <ul className="flex flex-col gap-3 mb-10">
@@ -126,7 +130,7 @@ export default function AutomobilePage() {
               </li>
               <li className="flex items-start gap-3">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '12px', lineHeight: '120%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}><span className="font-bold">Withdrawal at maturity</span> is processed within 1 working day. You can roll over or withdraw to your bank.</span>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '12px', lineHeight: '150%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}><span className="font-bold">Withdrawal at maturity</span> is processed within 1 working day. You can roll over or withdraw <br/>to your bank.</span>
               </li>
               <li className="flex items-start gap-3">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
@@ -137,6 +141,7 @@ export default function AutomobilePage() {
                 <span style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '12px', lineHeight: '120%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}><span className="font-bold">Tax. </span>Returns are treated as income and taxed at your slab rate. We Provide an annual statement.</span>
               </li>
             </ul>
+            </div>
 
           </div>
 
@@ -172,14 +177,6 @@ export default function AutomobilePage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
-                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
                   <Link to="/real-estate" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
                     <span className="text-[13px] font-semibold text-black">
                       Real Estate
@@ -191,6 +188,14 @@ export default function AutomobilePage() {
                   <Link to="/automobile" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
                     <span className="text-[13px] font-semibold text-white">Auto Mobile</span>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                  </Link>
+                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
+                    <span className="text-[13px] font-semibold text-black">EV</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
                   </Link>
 
 
@@ -204,7 +209,7 @@ export default function AutomobilePage() {
             />
 
             {/* Small Image Placeholder (if necessary) */}
-            <div className="mt-10 lg:mt-24 w-full lg:w-[500px] h-[200px] lg:h-[300px] lg:-ml-[200px] rounded-xl shadow-lg bg-gradient-to-r from-[#FFFFFF] to-[#00A651]/15 p-4 z-10 relative" >
+            <div className="mt-10 lg:mt-24 w-full lg:w-[500px] h-[200px] lg:h-[300px] lg:-ml-[50px] xl:-ml-[200px] rounded-xl shadow-lg bg-gradient-to-r from-[#FFFFFF] to-[#00A651]/15 p-4 z-10 relative" >
               <img src={ITSector3Img} alt="Secondary View" className="w-full h-full object-cover rounded-xl" />
             </div>
           </div>
@@ -244,13 +249,13 @@ export default function AutomobilePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Complete Control
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Withdraw or adjust your savings
-                  <br />
+                  
                   anytime seamlessly
                 </span>
               </div>
@@ -273,13 +278,13 @@ export default function AutomobilePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Secure & Trusted
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Bank-level security for peace
-                  <br />
+                  
                   of mind
                 </span>
               </div>
@@ -303,13 +308,13 @@ export default function AutomobilePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Fast & Easy
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Invest, track & grow
-                  <br />
+                 
                   effortlessly
                 </span>
               </div>
@@ -334,13 +339,13 @@ export default function AutomobilePage() {
                 </div>
               </div>
 
-              <div className="flex flex-col">
+              <div className="flex flex-col lg:max-w-[150px]">
                 <span className="text-[12px] font-semibold text-black">
                   Smart Automation
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Save & invest your spare
-                  <br />
+                  
                   change automatically
                 </span>
               </div>

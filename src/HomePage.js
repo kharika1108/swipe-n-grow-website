@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 import Logo from "./assets/SwipeLogo1.png";
 import ShieldIcon from "./assets/greenshield.png";
 import shield from "./assets/shield.png";
-import investment1 from './assets/investment1.png';
-import investment2 from './assets/investment2.png';
-import investment3 from './assets/investment3.png';
-import investment4 from './assets/investment4.png';
+import investment1 from './assets/portfolio-1.png';
+import investment2 from './assets/portfolio-2.png';
+import investment3 from './assets/portfolio-3.png';
+import investment4 from './assets/portfolio-4.png';
 import vector from './assets/Vector.png';
 import vector1 from './assets/Vector 1.png';
 import vector2 from './assets/Vector 2.png';
@@ -80,52 +80,52 @@ function WhyChooseSection() {
         For Investors Seeking Secure, Transparent, And <span className="text-[#00A651]">Consistent Growth.</span>
       </h2>
       {/* Main Content Area */}
-      <div className="w-full flex flex-col lg:flex-row items-center justify-between mt-12 gap-10 lg:gap-0 relative">
-        <div className="w-full lg:w-[700px] grid grid-cols-2 gap-1 relative shrink-0">
+      <div className="w-full flex flex-col lg:flex-row items-center justify-between mt-12 gap-10 lg:gap-4 xl:gap-0 relative">
+        <div className="w-full max-w-[700px] grid grid-cols-2 gap-1 relative shrink-0 lg:flex-1">
           {/* Card 1: Top Left */}
-          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-tl-xl sm:rounded-none overflow-hidden">
-            <img src={b1} alt="Low Investment Entry background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
-            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center">
-              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium font-['Poppins'] leading-snug text-white">
+          <div className="relative h-[160px] sm:h-auto sm:aspect-[350/220] rounded-tl-xl sm:rounded-none overflow-hidden">
+            <img src={b1} alt="Low Investment Entry background" className="absolute inset-0 w-full h-full object-fill" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 lg:p-4 xl:p-8 flex flex-col justify-center">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] lg:text-[15px] xl:text-[20px] font-medium font-['Poppins'] leading-snug text-white">
                 Low Investment Entry for<br />Everyone
               </h3>
-              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#C6C6C6] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] font-light pr-4 sm:pr-6 md:pr-8">
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] lg:text-[10px] xl:text-[13px] text-[#C6C6C6] mt-1 sm:mt-2 md:mt-3 lg:mt-1 xl:mt-3 leading-relaxed font-['Poppins'] font-light pr-4 sm:pr-6 md:pr-8 lg:pr-4 xl:pr-8">
                 Start your investment journey with a minimal amount, making it accessible for beginners.
               </p>
             </div>
           </div>
           {/* Card 2: Top Right */}
-          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-tr-xl sm:rounded-none overflow-hidden">
-            <img src={b2} alt="Diversified Investment Strategy background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
-            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center text-right">
-              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
+          <div className="relative h-[160px] sm:h-auto sm:aspect-[350/220] rounded-tr-xl sm:rounded-none overflow-hidden">
+            <img src={b2} alt="Diversified Investment Strategy background" className="absolute inset-0 w-full h-full object-fill" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 lg:p-4 xl:p-8 flex flex-col justify-center text-right">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] lg:text-[15px] xl:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
                 Diversified Investment Strategy Model
               </h3>
-              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] pl-4 sm:pl-6 md:pl-8 font-regular">
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] lg:text-[10px] xl:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 lg:mt-1 xl:mt-3 leading-relaxed font-['Poppins'] pl-4 sm:pl-6 md:pl-8 lg:pl-4 xl:pl-8 font-regular">
                 We allocate investments across different sectors to balance risk and create a structured approach.
               </p>
             </div>
           </div>
           {/* Card 3: Bottom Left */}
-          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-bl-xl sm:rounded-none overflow-hidden">
-            <img src={b3} alt="Flexible Investment Plans background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
-            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center">
-              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
-                Flexible Investment Plans<br /> Options
+          <div className="relative h-[160px] sm:h-auto sm:aspect-[350/220] rounded-bl-xl sm:rounded-none overflow-hidden">
+            <img src={b3} alt="Flexible Investment Plans background" className="absolute inset-0 w-full h-full object-fill" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 lg:p-4 xl:p-8 flex flex-col justify-center">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] lg:text-[15px] xl:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug lg:pr-8 xl:pr-0">
+                Flexible Investment<br />Plans Options
               </h3>
-              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] font-regular pr-4 sm:pr-6 md:pr-8">
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] lg:text-[10px] xl:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 lg:mt-1 xl:mt-3 leading-relaxed font-['Poppins'] font-regular pr-4 sm:pr-6 md:pr-8 lg:pr-4 xl:pr-8">
                 Choose from multiple plans designed to match different goals, allowing users to invest comfortably.
               </p>
             </div>
           </div>
           {/* Card 4: Bottom Right */}
-          <div className="relative h-[160px] sm:h-[180px] md:h-[220px] rounded-br-xl sm:rounded-none overflow-hidden">
-            <img src={b4} alt="Easy Withdrawal background" className="absolute inset-0 w-full h-full object-fill sm:object-contain" />
-            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 flex flex-col justify-center text-right">
-              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
+          <div className="relative h-[160px] sm:h-auto sm:aspect-[350/220] rounded-br-xl sm:rounded-none overflow-hidden">
+            <img src={b4} alt="Easy Withdrawal background" className="absolute inset-0 w-full h-full object-fill" />
+            <div className="absolute inset-0 p-3 sm:p-5 md:p-8 lg:p-4 xl:p-8 flex flex-col justify-center text-right">
+              <h3 className="text-[11px] sm:text-[14px] md:text-[20px] lg:text-[15px] xl:text-[20px] font-medium text-transparent bg-clip-text bg-gradient-to-br from-[#00A651] to-[#00401F]  font-['Poppins'] leading-snug">
                 Easy Withdrawal and<br /> Smooth Process
               </h3>
-              <p className="text-[8px] sm:text-[10px] md:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 leading-relaxed font-['Poppins'] font-regular pl-4 sm:pl-6 md:pl-8">
+              <p className="text-[8px] sm:text-[10px] md:text-[13px] lg:text-[10px] xl:text-[13px] text-[#000000] mt-1 sm:mt-2 md:mt-3 lg:mt-1 xl:mt-3 leading-relaxed font-['Poppins'] font-regular pl-4 sm:pl-6 md:pl-8 lg:pl-4 xl:pl-8">
                 Withdraw your funds after completion with a simple process designed to ensure a smooth experience.
               </p>
             </div>
@@ -135,15 +135,15 @@ function WhyChooseSection() {
             <img
               src={Logo}
               alt="SwipeNGrow Logo"
-              className="w-[50px] sm:w-[70px] md:w-[100px] h-auto object-contain relative z-10"
+              className="w-[50px] sm:w-[70px] md:w-[100px] lg:w-[80px] xl:w-[100px] h-auto object-contain relative z-10"
             />
           </div>
         </div>
         {/* Right Section (SVG and Widgets grouped so they always touch) */}
         <div className="flex flex-col lg:flex-row items-center gap-2 shrink-0">
           {/* Connecting Dotted Lines */}
-          <div className="hidden lg:block w-[180px] h-[300px] shrink-0 relative">
-            <svg className="absolute inset-0 w-full h-full" viewBox="0 0 180 300" fill="none">
+          <div className="hidden lg:block w-[120px] xl:w-[180px] h-[300px] shrink-0 relative">
+            <svg className="absolute inset-0 w-full h-full" viewBox="0 0 180 300" fill="none" preserveAspectRatio="none">
               {/* Multiple origin points on the LEFT, all converging to a single point on the RIGHT */}
               <path d="M 0 40  C 60 40,  120 130, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
               <path d="M 0 90  C 60 90,  120 130, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
@@ -267,10 +267,7 @@ function HowItWorksSection() {
               <img src={shield} alt="Shield" className="w-5 h-5 md:w-6 md:h-6 shrink-0" />
             </div>
             <p
-              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-transparent"
-              style={{
-                backgroundImage: 'linear-gradient(120deg, #131313 0%, #FFFFFF 100%)',
-              }}
+              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-[#000000]"
             >
               This process ensures that every user can <br className="hidden lg:block" /> begin easily and start their journey with<br className="hidden lg:block" /> simple steps and guided onboarding <br className="hidden lg:block" />support.
             </p>
@@ -326,12 +323,9 @@ function HowItWorksSection() {
               </div>
             </div>
             <p
-              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-transparent"
-              style={{
-                backgroundImage: 'linear-gradient(120deg, #131313 0%, #FFFFFF 100%)',
-              }}
+              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[400px] lg:ml-4 bg-clip-text text-[#000000]"
             >
-              This process ensures that every user can begin <br className="hidden lg:block" /> easily and start their journey with simple steps <br className="hidden lg:block" /> and guided onboarding support.
+              This process ensures that every user can begin easily and start their journey with simple steps and guided onboarding support.
             </p>
           </div>
         </div>
@@ -445,8 +439,28 @@ function OurInvestmentsSection() {
                     <img
                       src={card.img}
                       alt={card.title}
-                      className="absolute inset-0 w-full h-full object-cover"
+                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
+
+                    {/* Gradient Overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent" />
+
+                    {/* Content */}
+                    <div className="absolute inset-0 p-5 flex flex-col justify-end pointer-events-none">
+                      <h3 className="text-white text-[19px] sm:text-[19px] font-semibold leading-[1.2] mb-1.5 font-['Poppins'] whitespace-pre-line pr-10">
+                        {card.title}
+                      </h3>
+                      <p className="text-gray-300 text-[11px] sm:text-[11px] font-light leading-[1.4] font-['Poppins'] pr-12">
+                        {card.desc}
+                      </p>
+                    </div>
+
+                    {/* Arrow Button */}
+                    <div className="absolute bottom-5 right-5 w-7 h-7 sm:w-8 sm:h-8 bg-white rounded-full flex items-center justify-center shadow-lg transform transition-transform duration-300 group-hover:translate-x-1">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                      </svg>
+                    </div>
                   </CardWrapper>
                 );
               })}
@@ -489,7 +503,7 @@ function OurInvestmentsSection() {
               <div className="absolute left-0 top-0 w-[240px] flex flex-col items-start z-10">
                 <h3 className="text-[64px] font-black text-black leading-none tracking-tighter font-['Gilroy-SemiBold']">2023</h3>
                 <h4 className="text-[17px] font-normal text-gray-800 mt-2 font-['Gilroy-Light']">Strengthening Operations</h4>
-                <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
+                <p className="text-[11px] text-gray-500 font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Optimized internal processes and enhanced <br />system performance to support a growing <br /> number of users and investments.
                 </p>
                 <HistoryGraphic isSquare={false} className="-mt-4" avatars={[client1, client2, client3]} />
@@ -498,7 +512,7 @@ function OurInvestmentsSection() {
               <div className="absolute left-[280px] top-[140px] w-[240px] flex flex-col items-start z-10">
                 <h3 className="text-[64px] font-black text-black leading-none tracking-tighter font-['Gilroy-SemiBold']">2024</h3>
                 <h4 className="text-[17px] font-normal text-gray-800 mt-2 font-['Gilroy-Light']">Advanced Platform Features</h4>
-                <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
+                <p className="text-[11px] text-gray-500 font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Introduced enhanced tracking tools and <br />smoother processes to improve user <br />experience and investment management.
                 </p>
                 <HistoryGraphic isSquare={true} className="-mt-3" avatars={[client4, client5, client6]} />
@@ -507,7 +521,7 @@ function OurInvestmentsSection() {
               <div className="absolute left-[560px] top-0 w-[240px] flex flex-col items-start z-10">
                 <h3 className="text-[64px] font-black text-black leading-none tracking-tighter font-['Gilroy-SemiBold']">2025</h3>
                 <h4 className="text-[17px] font-normal text-gray-800 mt-2 font-['Gilroy-Light']">Scaling Investment Opportunities</h4>
-                <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
+                <p className="text-[11px] text-gray-500 font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Expanded into more sectors and strengthened <br />diversified strategies to support long term <br />growth for users.
                 </p>
                 <HistoryGraphic isSquare={false} className="-mt-5" avatars={[client7, client8, client9]} />
@@ -516,7 +530,7 @@ function OurInvestmentsSection() {
               <div className="absolute left-[840px] top-[140px] w-[240px] flex flex-col items-start z-10">
                 <h3 className="text-[64px] font-black text-black leading-none tracking-tighter font-['Gilroy-SemiBold']">2026</h3>
                 <h4 className="text-[17px] font-normal text-gray-800 mt-2 font-['Gilroy-Light']">Future Focus and Innovation</h4>
-                <p className="text-[11px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2 leading-[1.3]">
+                <p className="text-[11px] text-gray-500 font-['Gilroy-Light'] mt-2 leading-[1.3]">
                   Continuing to evolve with new technologies and investment strategies while focusing on long - term growth.
                 </p>
                 <HistoryGraphic isSquare={true} className="-mt-3" avatars={[client10, client11, client12]} />
@@ -527,25 +541,25 @@ function OurInvestmentsSection() {
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2023</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Strengthening Operations</h4>
-                <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Optimized internal processes and enhanced system performance to support a growing number of users and investments.</p>
+                <p className="text-[13px] text-gray-500 font-['Gilroy-Light'] mt-2">Optimized internal processes and enhanced system performance to support a growing number of users and investments.</p>
                 <MobileHistoryGraphic isSquare={false} avatars={[client1, client2, client3]} />
               </div>
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2024</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Advanced Platform Features</h4>
-                <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Introduced enhanced tracking tools and smoother processes to improve user experience and investment management.</p>
+                <p className="text-[13px] text-gray-500 font-['Gilroy-Light'] mt-2">Introduced enhanced tracking tools and smoother processes to improve user experience and investment management.</p>
                 <MobileHistoryGraphic isSquare={true} avatars={[client4, client5, client6]} />
               </div>
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2025</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Scaling Investment Opportunities</h4>
-                <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Expanded into more sectors and strengthened diversified strategies to support long term growth for users.</p>
+                <p className="text-[13px] text-gray-500 font-['Gilroy-Light'] mt-2">Expanded into more sectors and strengthened diversified strategies to support long term growth for users.</p>
                 <MobileHistoryGraphic isSquare={false} avatars={[client7, client8, client9]} />
               </div>
               <div className="flex flex-col items-start text-left">
                 <h3 className="text-[48px] font-black text-black leading-none font-['Gilroy-SemiBold']">2026</h3>
                 <h4 className="text-[16px] font-normal text-gray-800 mt-1 font-['Gilroy-Light']">Future Focus and Innovation</h4>
-                <p className="text-[13px] text-[#A0ABC0] font-['Gilroy-Light'] mt-2">Continuing to evolve with new technologies and investment strategies while focusing on long - term growth.</p>
+                <p className="text-[13px] text-gray-500 font-['Gilroy-Light'] mt-2">Continuing to evolve with new technologies and investment strategies while focusing on long - term growth.</p>
                 <MobileHistoryGraphic isSquare={true} avatars={[client10, client11, client12]} />
               </div>
             </div>
@@ -638,7 +652,7 @@ export default function HomePage() {
             </h1>
 
             {/* Subtitle */}
-            <p className="text-[14px] text-[#00000099] text-center max-w-[600px] mt-6 leading-relaxed font-['Manrope']">
+            <p className="text-[16px] text-[#00000099] text-center max-w-[600px] mt-6 leading-relaxed font-['Manrope']">
               We provide structured investment solutions designed to help individuals achieve <br className="hidden md:block" />
               their goals, whether you're starting small.
             </p>
@@ -716,7 +730,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="flex flex-col gap-1">
-                  <span className="text-[13px] font-medium text-black font-['Poppins']">Portfolio Tracking</span>
+                  <span className="text-[13px] font-medium text-[#043573] font-['Poppins']">Portfolio Tracking</span>
                   <span className="text-[32px] font-medium font-['Poppins'] text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F] leading-none tracking-tight mt-2">
                     24/7
                   </span>
@@ -772,7 +786,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="flex flex-col gap-1">
-                  <span className="text-[13px] font-medium text-black font-['Poppins']">Active Plans</span>
+                  <span className="text-[13px] font-medium text-[#043573] font-['Poppins']">Active Plans</span>
                   <span className="text-[32px] font-medium font-['Poppins'] text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F] leading-none tracking-tight mt-2">
                     12 Plans
                   </span>
@@ -829,7 +843,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="flex flex-col gap-1">
-                  <span className="text-[13px] font-medium text-black font-['Poppins']">Average Return</span>
+                  <span className="text-[13px] font-medium text-[#043573] font-['Poppins']">Average Return</span>
                   <span className="text-[32px] font-medium font-['Poppins'] text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F] leading-none tracking-tight mt-2">
                     9.2%
                   </span>
@@ -878,7 +892,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="flex flex-col gap-1">
-                  <span className="text-[13px] font-medium text-black font-['Poppins']">Maintenance Fees</span>
+                  <span className="text-[13px] font-medium text-[#043573] font-['Poppins']">Maintenance Fees</span>
                   <span className="text-[32px] font-medium font-['Poppins'] text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F] leading-none tracking-tight mt-2">
                     ₹0
                   </span>

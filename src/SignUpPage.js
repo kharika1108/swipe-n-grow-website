@@ -160,7 +160,7 @@ export default function SignUpPage() {
                 </div>
 
                 {/* ── Floating Badge: Secure & Trusted (Left) ── */}
-                <div className="hidden lg:flex absolute top-[45%] -translate-y-1/2 left-[40px] xl:left-[60px] items-center gap-4 w-max max-w-[210px] xl:max-w-none">
+                <div className="hidden xl:flex absolute top-[45%] -translate-y-1/2 left-[40px] xl:left-[60px] items-center gap-4 w-max max-w-[210px] xl:max-w-none">
                     <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
                         <div
                             className="absolute inset-0 pointer-events-none"
@@ -202,7 +202,7 @@ export default function SignUpPage() {
                 </div>
 
                 {/* ── Floating Badge & Text (Right) ── */}
-                <div className="hidden lg:flex absolute top-[35%] -translate-y-1/2 right-[40px] xl:right-[60px] flex-col gap-6 w-max max-w-[240px] xl:max-w-none">
+                <div className="hidden xl:flex absolute top-[35%] -translate-y-1/2 right-[40px] xl:right-[60px] flex-col gap-6 w-max max-w-[240px] xl:max-w-none">
                     {/* Fast & Easy Badge */}
                     <div className="flex items-center gap-4">
                         <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">

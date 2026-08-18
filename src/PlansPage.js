@@ -7,28 +7,48 @@ import Lock from './assets/Lock.png';
 import Arrow from './assets/Arrow - Right.png';
 import PlanDetailsModal from './PlanDetailsModal';
 
+import { TERMS } from './CalculatorPage';
+
+const parseAmt = (str) => {
+  let val = str.replace('₹', '').replace(',', '');
+  if (val.endsWith('K')) return parseFloat(val) * 1000;
+  return parseFloat(val);
+};
+
 export default function PlansPage() {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('ALL');
   const [selectedPlan, setSelectedPlan] = useState(null);
 
-  // Define tabs later so we can dynamically calculate their counts
-
-  const plans = [
-    // --- SHORT TERM (Less amount) ---
-    { title: 'Foundation Plan', isTrending: true, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K', dailyInterest: '₹1.32', lockIn: '30 days', totalInterest: '₹39.45' },
-    { title: 'Basic Plan', isTrending: true, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K', dailyInterest: '₹6.30', lockIn: '3 Months', totalInterest: '₹542.47' },
-    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K', dailyInterest: '₹15.07', lockIn: '3 Months', totalInterest: '₹1,356.16' },
-    { title: 'Foundation Plan', isTrending: false, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K', dailyInterest: '₹1.32', lockIn: '30 days', totalInterest: '₹39.45' },
-    { title: 'Basic Plan', isTrending: false, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K', dailyInterest: '₹6.30', lockIn: '3 Months', totalInterest: '₹542.47' },
-    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K', dailyInterest: '₹15.07', lockIn: '3 Months', totalInterest: '₹1,356.16' },
-    { title: 'Foundation Plan', isTrending: true, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K', dailyInterest: '₹1.32', lockIn: '30 days', totalInterest: '₹39.45' },
-    { title: 'Basic Plan', isTrending: false, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K', dailyInterest: '₹6.30', lockIn: '3 Months', totalInterest: '₹542.47' },
-    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K', dailyInterest: '₹15.07', lockIn: '3 Months', totalInterest: '₹1,356.16' },
-    { title: 'Foundation Plan', isTrending: false, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K', dailyInterest: '₹1.32', lockIn: '30 days', totalInterest: '₹39.45' },
-    { title: 'Basic Plan', isTrending: false, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K', dailyInterest: '₹6.30', lockIn: '3 Months', totalInterest: '₹542.47' },
-    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K', dailyInterest: '₹15.07', lockIn: '3 Months', totalInterest: '₹1,356.16' },
+  const basePlans = [
+    { title: 'Foundation Plan', isTrending: true, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K' },
+    { title: 'Basic Plan', isTrending: true, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K' },
+    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K' },
+    { title: 'Foundation Plan', isTrending: false, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K' },
+    { title: 'Basic Plan', isTrending: false, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K' },
+    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K' },
+    { title: 'Foundation Plan', isTrending: true, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K' },
+    { title: 'Basic Plan', isTrending: false, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K' },
+    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K' },
+    { title: 'Foundation Plan', isTrending: false, term: 'SHORT', minAmount: '₹100', maxAmount: '₹2.0K' },
+    { title: 'Basic Plan', isTrending: false, term: 'MID', minAmount: '₹2.0K', maxAmount: '₹10.0K' },
+    { title: 'Starter Plan', isTrending: true, term: 'LONG', minAmount: '₹10.0K', maxAmount: '₹25.0K' },
   ];
+
+  const plans = basePlans.map(p => {
+    const termKey = p.term.toLowerCase();
+    const { rate, days } = TERMS[termKey];
+    const maxAmt = parseAmt(p.maxAmount);
+    const returns = Math.round(maxAmt * rate);
+    const dailyReturn = Math.max(1, Math.round(returns / days));
+    
+    return {
+      ...p,
+      lockIn: `${days} Days`,
+      dailyInterest: `₹${dailyReturn.toLocaleString('en-IN')}`,
+      totalInterest: `₹${returns.toLocaleString('en-IN')}`,
+    };
+  });
 
   const filteredPlans = activeTab === 'ALL' ? plans : plans.filter(p => p.term === activeTab);
 

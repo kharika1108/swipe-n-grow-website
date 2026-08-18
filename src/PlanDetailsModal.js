@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import MinIcon from "./assets/Min-amount.png";
 import MaxIcon from "./assets/Charts.png";
 import ShieldIcon from "./assets/shield.png";
+import { TERMS } from './CalculatorPage';
 
 export default function PlanDetailsModal({ plan, onClose }) {
   const navigate = useNavigate();
@@ -41,16 +42,13 @@ export default function PlanDetailsModal({ plan, onClose }) {
 
   if (!plan) return null;
 
-  // Derive some placeholder calculations based on the slider value
-  // These are roughly estimated to make the UI look alive
-  const parseDailyInterest = (str) => parseFloat((str || '').replace('₹', '')) || 1.32;
-  const baseDailyInterest = parseDailyInterest(plan.dailyInterest);
-
-  // Assuming the daily interest scales linearly with the investment amount (just for demo purposes)
-  const scale = investmentAmount / minAmt;
-  const estimatedReturn = Math.round((baseDailyInterest * 30 * scale));
+  // Use the exact unified calculation formula from TERMS
+  const termKey = plan?.term?.toLowerCase() || 'short';
+  const { rate, days } = TERMS[termKey] || TERMS['short'];
+  
+  const estimatedReturn = Math.round(investmentAmount * rate);
   const totalMaturity = investmentAmount + estimatedReturn;
-  const dailyReturnAvg = (baseDailyInterest * scale).toFixed(2);
+  const dailyReturnAvg = Math.max(1, Math.round(estimatedReturn / days)).toLocaleString('en-IN');
 
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center">

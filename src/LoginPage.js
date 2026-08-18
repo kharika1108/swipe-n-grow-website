@@ -134,7 +134,7 @@ export default function LoginPage() {
 
         {/* ── Floating Badge: Complete Control (Left) ── */}
         {/* Hidden below lg — fixed offsets only have room once the container is near its 1000px cap */}
-        <div className="hidden lg:flex absolute top-[35%] -translate-y-1/2 left-[70px] xl:left-[70px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
+        <div className="hidden xl:flex absolute top-[35%] -translate-y-1/2 left-[70px] xl:left-[70px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div
@@ -166,7 +166,7 @@ export default function LoginPage() {
         </div>
 
         {/* ── Floating Badge: Smart Automation (Right) ── */}
-        <div className="hidden lg:flex absolute top-[55%] -translate-y-1/2 right-[90px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
+        <div className="hidden xl:flex absolute top-[55%] -translate-y-1/2 right-[90px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div
