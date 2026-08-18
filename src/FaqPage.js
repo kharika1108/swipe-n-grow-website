@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import LoginBackground from './LoginBackground';
@@ -14,7 +15,8 @@ import correctImg from './assets/correct.png';
 import Container from './Container';
 
 const FaqPage = () => {
-  const [openFaq, setOpenFaq] = useState(0);
+  const [openFaq, setOpenFaq] = useState("");
+  const [searchQuery, setSearchQuery] = useState("");
 
   const leftFaqs = [
     {
@@ -36,10 +38,6 @@ const FaqPage = () => {
     {
       question: "Can I track my investments in real-time?",
       answer: "Absolutely. Our dashboard provides real-time updates and detailed analytics on your portfolio performance."
-    },
-    {
-      question: "What types of investment plans do you offer?",
-      answer: "We offer a wide range of plans including mutual funds, ETFs, digital gold, and high-yield structured corporate bonds."
     }
   ];
 
@@ -74,8 +72,19 @@ const FaqPage = () => {
     }
   ];
 
-  const handleToggleFaq = (index) => {
-    setOpenFaq(openFaq === index ? -1 : index);
+  const allFaqs = [...leftFaqs, ...rightFaqs];
+
+  const filteredFaqs = allFaqs.filter(faq =>
+    faq.question.toLowerCase().includes(searchQuery.toLowerCase()) ||
+    faq.answer.toLowerCase().includes(searchQuery.toLowerCase())
+  );
+
+  const midpoint = Math.ceil(filteredFaqs.length / 2);
+  const displayLeftFaqs = filteredFaqs.slice(0, midpoint);
+  const displayRightFaqs = filteredFaqs.slice(midpoint);
+
+  const handleToggleFaq = (question) => {
+    setOpenFaq(openFaq === question ? "" : question);
   };
 
   return (
@@ -117,6 +126,8 @@ const FaqPage = () => {
             <FiSearch className="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5" />
             <input
               type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search your question..."
               className="w-full bg-white border border-gray-200 rounded-2xl py-4 pl-14 pr-6 outline-none focus:border-blue-300 shadow-[0_5px_15px_rgba(0,0,0,0.02)] text-[14px]"
             />
@@ -176,13 +187,12 @@ const FaqPage = () => {
 
             {/* Left Column */}
             <div className="flex flex-col gap-4">
-              {leftFaqs.map((faq, index) => {
-                const globalIndex = index;
-                const isOpen = openFaq === globalIndex;
+              {displayLeftFaqs.map((faq, index) => {
+                const isOpen = openFaq === faq.question;
                 return (
                   <div
                     key={index}
-                    onClick={() => handleToggleFaq(globalIndex)}
+                    onClick={() => handleToggleFaq(faq.question)}
                     className={`cursor-pointer rounded-[20px] transition-all duration-300 border ${isOpen
                       ? 'bg-gradient-to-r from-[#1C5DE1] to-[#1666DF] border-transparent shadow-lg text-white p-7'
                       : 'bg-white border-gray-100 shadow-[0_2px_10px_rgba(0,0,0,0.02)] p-6 hover:border-[#DFDFDF] border-[#DFDFDF] hover:shadow-[0_5px_15px_rgba(0,0,0,0.04)] text-[#07143F]'
@@ -210,13 +220,12 @@ const FaqPage = () => {
 
             {/* Right Column */}
             <div className="flex flex-col gap-4">
-              {rightFaqs.map((faq, index) => {
-                const globalIndex = index + leftFaqs.length;
-                const isOpen = openFaq === globalIndex;
+              {displayRightFaqs.map((faq, index) => {
+                const isOpen = openFaq === faq.question;
                 return (
                   <div
                     key={index}
-                    onClick={() => handleToggleFaq(globalIndex)}
+                    onClick={() => handleToggleFaq(faq.question)}
                     className={`cursor-pointer rounded-[20px] transition-all duration-300 border ${isOpen
                       ? 'bg-gradient-to-r from-[#1C5DE1] to-[#1666DF] border-transparent shadow-lg text-white p-7'
                       : 'bg-white border-gray-100 shadow-[0_2px_10px_rgba(0,0,0,0.02)] p-6 hover:border-[#DFDFDF] border-[#DFDFDF] hover:shadow-[0_5px_15px_rgba(0,0,0,0.04)] text-[#07143F]'
@@ -260,9 +269,9 @@ const FaqPage = () => {
               <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#68758C', marginBottom: '15px' }}>
                 Our support team is always ready to assist you with any questions or concerns.
               </p>
-              <button className="bg-[#00A651] text-white px-6 py-3 rounded-xl text-[13px] font-medium flex items-center justify-center gap-2 hover:bg-green-600 transition-colors shadow-md">
+              <Link to="/contact" className="bg-[#00A651] text-white px-6 py-3 rounded-xl text-[13px] font-medium inline-flex items-center justify-center gap-2 hover:bg-green-600 transition-colors shadow-md">
                 Contact Support <FaChevronRight className="w-3 h-3" />
-              </button>
+              </Link>
             </div>
 
             {/* Right Cards */}

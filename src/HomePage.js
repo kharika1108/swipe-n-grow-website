@@ -337,14 +337,14 @@ function HowItWorksSection() {
 function OurInvestmentsSection() {
   const cards = [
     {
-      title: "Real Estate\nInvestments",
-      desc: "Strategically curated portfolio delivering consistent long-term returns premium property investments.",
-      img: investment3
-    },
-    {
       title: "Automobile\nIndustry Growth",
       desc: "Capturing transformational opportunities in India's booming automobile industry across ancillaries.",
       img: investment4
+    },
+    {
+      title: "Real Estate\nInvestments",
+      desc: "Strategically curated portfolio delivering consistent long-term returns premium property investments.",
+      img: investment3
     },
     {
       title: "IT Sector\nInvestments",
@@ -426,7 +426,7 @@ function OurInvestmentsSection() {
               {cards.map((card, idx) => {
                 const isClickable = idx === 0 || idx === 1 || idx === 2 || idx === 3;
                 const CardWrapper = isClickable ? Link : 'div';
-                const targetPath = idx === 2 ? '/it-&-technology' : (idx === 3 ? '/ev-sector' : (idx === 0 ? '/real-estate' : (idx === 1 ? '/automobile' : undefined)));
+                const targetPath = idx === 2 ? '/it-&-technology' : (idx === 3 ? '/ev-sector' : (idx === 1 ? '/real-estate' : (idx === 0 ? '/automobile' : undefined)));
                 const wrapperProps = isClickable ? { to: targetPath, onClick: () => window.scrollTo(0, 0) } : {};
 
                 return (

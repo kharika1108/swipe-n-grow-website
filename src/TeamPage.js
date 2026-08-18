@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import LoginBackground from './LoginBackground';
@@ -45,12 +46,14 @@ export default function TeamPage() {
                </p>
 
                <div className="flex flex-row sm:flex-row gap-4 mb-12">
-                  <button className="bg-[#23489F] text-white px-4 py-3 rounded-xl text-[14px] font-semibold hover:bg-blue-800 transition-colors font-['Poppins']">
+                  <button 
+                     onClick={() => document.getElementById('experts')?.scrollIntoView({ behavior: 'smooth' })}
+                     className="bg-[#23489F] text-white px-4 py-3 rounded-xl text-[14px] font-semibold hover:bg-blue-800 transition-colors font-['Poppins']">
                      Meet our Experts
                   </button>
-                  <button className="bg-white text-[#23489F] px-4 py-3 rounded-xl text-[14px] font-semibold border border-[#23489F] hover:bg-gray-50 transition-colors font-['Poppins']">
+                  <Link to="/contact" className="bg-white text-[#23489F] px-4 py-3 rounded-xl text-[14px] font-semibold border border-[#23489F] hover:bg-gray-50 transition-colors font-['Poppins'] inline-block text-center">
                      Join Our Team
-                  </button>
+                  </Link>
                </div>
 
                {/* Small Feature Badges */}
@@ -158,7 +161,7 @@ export default function TeamPage() {
          </div>
 
          {/* Leadership Team Section */}
-         <div className="w-full mt-20 px-6 md:px-16 max-w-[1400px] mx-auto relative z-10 flex flex-col items-center mb-24">
+         <div id="experts" className="w-full mt-20 px-6 md:px-16 max-w-[1400px] mx-auto relative z-10 flex flex-col items-center mb-24">
             <div className="inline-flex items-center gap-2 bg-[#D9D9D95E] px-3 py-2 rounded-full mb-6 shadow-sm">
                <div className="w-5 h-5 flex items-center justify-center bg-white rounded-full overflow-hidden p-0.5">
                   <img src={GreenShield} alt="Green Shield" className="w-full h-full object-contain" />

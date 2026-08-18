@@ -9,7 +9,7 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
   const isActive = (path) => location.pathname === path;
 
   const isPortfolioActive = () => {
-    return ['/real-estate', '/automobile', '/portfolio', '/ev-sector', '/it-&-technology'].includes(location.pathname);
+    return ['/real-estate', '/automobile', '/ev-sector', '/it-&-technology'].includes(location.pathname);
   };
 
   const [isPortfolioOpen, setIsPortfolioOpen] = useState(isPortfolioActive());
@@ -53,8 +53,8 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-[1px]"><path d="m6 9 6 6 6-6" /></svg>
             </button>
             <div className="absolute top-full left-0 mt-2 w-48 bg-white border border-gray-100 rounded-xl shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 flex flex-col py-2">
-              <Link to="/real-estate" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Real Estate</Link>
               <Link to="/automobile" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/automobile') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Auto Mobile</Link>
+              <Link to="/real-estate" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>Real Estate</Link>
               <Link to="/it-&-technology" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/it-&-technology') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>IT & Technology</Link>
               <Link to="/ev-sector" className={`px-4 py-2 hover:bg-gray-50 transition-colors ${isActive('/ev-sector') ? 'text-[#23489F] font-semibold' : 'text-black hover:text-[#23489F]'}`}>EV</Link>
             </div>
@@ -63,9 +63,9 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
       )}
 
       {/* Center Area (Logo) */}
-      <div className={`absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 ${isSignUp ? 'hidden lg:block' : ''}`}>
+      <div className={`absolute left-[50%] xl:left-[49%] top-1/2 -translate-x-1/2 -translate-y-1/2 ${isSignUp ? 'hidden lg:block' : ''}`}>
         {(!isSignUp && showLogo) && (
-          <img src={swipeLogo} alt="SwipeNGrow" className="w-[200px] lg:w-[180px] xl:w-[230px] h-auto object-contain" />
+          <img src={swipeLogo} alt="SwipeNGrow" className="w-[200px] lg:w-[180px] xl:w-[260px] h-auto object-contain" />
         )}
       </div>
 
@@ -96,8 +96,8 @@ export default function Navbar({ isSignUp = false, showLogo = true }) {
               </button>
               <div className={`overflow-hidden transition-all duration-300 ease-in-out w-full ${isPortfolioOpen ? 'max-h-[300px] opacity-100 mt-4' : 'max-h-0 opacity-0 mt-0'}`}>
                 <div className="flex flex-col items-center gap-4 text-[15px] text-gray-500 bg-gray-50 w-full rounded-2xl py-4">
-                  <Link to="/real-estate" onClick={() => setIsMenuOpen(false)} className={`transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'hover:text-[#23489F]'}`}>Real Estate</Link>
                   <Link to="/automobile" onClick={() => setIsMenuOpen(false)} className={`transition-colors ${isActive('/automobile') ? 'text-[#23489F] font-semibold' : 'hover:text-[#23489F]'}`}>Auto Mobile</Link>
+                  <Link to="/real-estate" onClick={() => setIsMenuOpen(false)} className={`transition-colors ${isActive('/real-estate') ? 'text-[#23489F] font-semibold' : 'hover:text-[#23489F]'}`}>Real Estate</Link>
                   <Link to="/it-&-technology" onClick={() => setIsMenuOpen(false)} className={`transition-colors ${isActive('/it-&-technology') ? 'text-[#23489F] font-semibold' : 'hover:text-[#23489F]'}`}>IT & Technology</Link>
                   <Link to="/ev-sector" onClick={() => setIsMenuOpen(false)} className={`transition-colors ${isActive('/ev-sector') ? 'text-[#23489F] font-semibold' : 'hover:text-[#23489F]'}`}>EV</Link>
                 </div>

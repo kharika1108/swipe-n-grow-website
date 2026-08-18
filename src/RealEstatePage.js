@@ -1,4 +1,4 @@
-import React from 'react'; // trigger rebuild
+import React, { useState } from 'react'; // trigger rebuild
 import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import ITSectorImg from './assets/Real-Estate-1.png';
@@ -9,6 +9,19 @@ import Charts from './assets/Charts.png';
 import Footer from './Footer';
 
 export default function RealEstatePage() {
+  const [searchQuery, setSearchQuery] = useState('');
+
+  const portfolioItems = [
+    { name: 'Auto Mobile', path: '/automobile' },
+    { name: 'Real Estate', path: '/real-estate' },
+    { name: 'IT & Technology', path: '/it-&-technology' },
+    { name: 'EV', path: '/ev-sector' }
+  ];
+
+  const filteredItems = portfolioItems.filter(item => 
+    item.name.toLowerCase().includes(searchQuery.toLowerCase())
+  );
+
   return (
     <div className="min-h-screen bg-[#FDFDFD] font-['Poppins'] overflow-x-hidden relative">
       <Navbar />
@@ -43,25 +56,25 @@ export default function RealEstatePage() {
 
           {/* Top Badges */}
           <div className="flex flex-col sm:flex-row gap-4 w-full md:w-auto overflow-x-auto pb-4 md:pb-0 scrollbar-hide">
-            <div className="bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
+            <div className="bg-white/70 hover:bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
               <div className="w-8 h-8 rounded-full bg-[#E7F7E8] flex items-center justify-center shrink-0">
                 <img src={Charts} alt="High Growth" className="w-4 h-4 rounded-full object-contain" />
               </div>
               <div className="flex flex-col shrink-0">
-                <span style={{ fontSize: '11px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>High Growth</span>
-                <span style={{ fontSize: '9px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Sector Potential</span>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>High Growth</span>
+                <span style={{ fontSize: '10px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Sector Potential</span>
               </div>
             </div>
-            <div className="bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
+            <div className="bg-white/70 hover:bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
               <div className="w-8 h-8 rounded-full bg-[#E7F7E8] flex items-center justify-center shrink-0">
                 <img src={Charts} alt="Diversified" className="w-4 h-4 rounded-full object-contain" />
               </div>
               <div className="flex flex-col shrink-0">
-                <span style={{ fontSize: '11px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Diversified</span>
-                <span style={{ fontSize: '9px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Across Segments</span>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Diversified</span>
+                <span style={{ fontSize: '10px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Across Segments</span>
               </div>
             </div>
-            <div className="bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
+            <div className="bg-white/70 hover:bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
               <div className="w-8 h-8 rounded-full bg-[#E7F7E8] flex items-center justify-center shrink-0">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00A651" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                   <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
@@ -69,8 +82,8 @@ export default function RealEstatePage() {
                 </svg>
               </div>
               <div className="flex flex-col shrink-0">
-                <span style={{ fontSize: '11px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Long Term</span>
-                <span style={{ fontSize: '9px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Wealth Creation</span>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Long Term</span>
+                <span style={{ fontSize: '10px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Wealth Creation</span>
               </div>
             </div>
           </div>
@@ -163,6 +176,8 @@ export default function RealEstatePage() {
                 <div className="relative">
                   <input
                     type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search Keyword, Name, ID..."
                     className="w-full bg-[#F5F5F5] rounded-xl pl-4 pr-12 py-3 text-[12px] outline-none font-['Poppins'] placeholder-[#A3A3A3]"
                   />
@@ -184,23 +199,18 @@ export default function RealEstatePage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
-                  <Link to="/real-estate" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
-                    <span className="text-[13px] font-semibold text-white">Real Estate</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/automobile" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-
+                  {filteredItems.map((item) => {
+                    const isActive = item.name === 'Real Estate';
+                    return (
+                      <Link key={item.name} to={item.path} className={`${isActive ? 'bg-[#00A651] shadow-md' : 'bg-[#F5F5F5] hover:bg-gray-200'} rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer transition-colors block`}>
+                        <span className={`text-[13px] font-semibold ${isActive ? 'text-white' : 'text-black'}`}>{item.name}</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={isActive ? 'white' : 'black'} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                      </Link>
+                    );
+                  })}
+                  {filteredItems.length === 0 && (
+                    <div className="text-center text-sm text-gray-500 py-4">No funds found</div>
+                  )}
                 </div>
               </div>
             </div>

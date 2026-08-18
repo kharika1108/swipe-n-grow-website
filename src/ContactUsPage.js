@@ -152,10 +152,10 @@ export default function ContactUsPage() {
 
             </div>
 
-            <button className="mt-8 w-full border border-[#00A651] bg-white text-[#00A651] hover:bg-green-50 transition-colors py-3.5 rounded-xl flex items-center justify-center gap-2 text-[14px] font-semibold">
+            <a href="tel:+919000012146" className="mt-8 w-full border border-[#00A651] bg-white text-[#00A651] hover:bg-green-50 transition-colors py-3.5 rounded-xl flex items-center justify-center gap-2 text-[14px] font-semibold">
               <FiCalendar className="w-4 h-4" />
               Schedule a Call
-            </button>
+            </a>
           </div>
 
           {/* Right: Send Us a Message */}

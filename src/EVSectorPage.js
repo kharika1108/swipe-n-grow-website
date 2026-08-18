@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import ITSectorImg from './assets/EV-Sector.png';
@@ -7,9 +7,23 @@ import ITSector3Img from './assets/EV-Sector-3.png';
 import LoginBackground from './LoginBackground';
 import Charts from './assets/Charts.png';
 import Footer from './Footer';
-import EV from './assets/electric_car_PNG60.png'
+import EV from './assets/EV.png';
+import EV2 from './assets/EV-2.png'
 
 export default function EVSectorPage() {
+  const [searchQuery, setSearchQuery] = useState('');
+
+  const portfolioItems = [
+    { name: 'Auto Mobile', path: '/automobile' },
+    { name: 'Real Estate', path: '/real-estate' },
+    { name: 'IT & Technology', path: '/it-&-technology' },
+    { name: 'EV', path: '/ev-sector' }
+  ];
+
+  const filteredItems = portfolioItems.filter(item => 
+    item.name.toLowerCase().includes(searchQuery.toLowerCase())
+  );
+
   return (
     <div className="min-h-screen bg-[#FDFDFD] font-['Poppins'] overflow-x-hidden relative">
       <Navbar />
@@ -18,7 +32,7 @@ export default function EVSectorPage() {
       <div className="absolute top-0 left-0 w-full h-[100vh] z-0 pointer-events-none">
         <LoginBackground />
       </div>
-      <div className="hidden lg:block absolute top-[160px] right-0 w-[50%] h-[350px] z-0 pointer-events-none">
+      <div className="hidden lg:block absolute top-[180px] right-0 w-[45%] h-[350px] z-0 pointer-events-none">
         <img src={EV} alt="City Background" className="w-full h-full object-contain object-right-top opacity-100" />
       </div>
 
@@ -44,25 +58,25 @@ export default function EVSectorPage() {
 
           {/* Top Badges */}
           <div className="flex flex-col sm:flex-row gap-4 w-full md:w-auto overflow-x-auto pb-4 md:pb-0 scrollbar-hide">
-            <div className="bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
+            <div className="bg-white/70 hover:bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
               <div className="w-8 h-8 rounded-full bg-[#E7F7E8] flex items-center justify-center shrink-0">
                 <img src={Charts} alt="High Growth" className="w-4 h-4 rounded-full object-contain" />
               </div>
               <div className="flex flex-col shrink-0">
-                <span style={{ fontSize: '11px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>High Growth</span>
-                <span style={{ fontSize: '9px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Sector Potential</span>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>High Growth</span>
+                <span style={{ fontSize: '10px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Sector Potential</span>
               </div>
             </div>
-            <div className="bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
+            <div className="bg-white/70 hover:bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
               <div className="w-8 h-8 rounded-full bg-[#E7F7E8] flex items-center justify-center shrink-0">
                 <img src={Charts} alt="Diversified" className="w-4 h-4 rounded-full object-contain" />
               </div>
               <div className="flex flex-col shrink-0">
-                <span style={{ fontSize: '11px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Diversified</span>
-                <span style={{ fontSize: '9px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Across Segments</span>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Diversified</span>
+                <span style={{ fontSize: '10px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Across Segments</span>
               </div>
             </div>
-            <div className="bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
+            <div className="bg-white/70 hover:bg-white shadow-sm border border-gray-100 rounded-xl px-4 py-2 flex items-center gap-3 shrink-0">
               <div className="w-8 h-8 rounded-full bg-[#E7F7E8] flex items-center justify-center shrink-0">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00A651" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                   <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
@@ -70,8 +84,8 @@ export default function EVSectorPage() {
                 </svg>
               </div>
               <div className="flex flex-col shrink-0">
-                <span style={{ fontSize: '11px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Long Term</span>
-                <span style={{ fontSize: '9px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Wealth Creation</span>
+                <span style={{ fontSize: '12px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Long Term</span>
+                <span style={{ fontSize: '10px', fontWeight: 400, color: '#000000', fontStyle: "Regular" }}>Wealth Creation</span>
               </div>
             </div>
           </div>
@@ -85,7 +99,7 @@ export default function EVSectorPage() {
             <div className="bg-white shadow-sm border border-gray-100 rounded-xl p-4 flex flex-col gap-6 mb-8 w-full">
               {/* Featured Image */}
               <div className="relative w-full h-[250px] md:h-[400px] rounded-xl overflow-hidden shadow-lg">
-                <img src={ITSectorImg} alt="IT Sector Chart" className="w-full h-full object-cover" />
+                <img src={EV2} alt="IT Sector Chart" className="w-full h-full object-cover" />
                 {/* Play Button Overlay */}
                 <div className="absolute inset-0 flex items-center justify-center bg-black/10">
                   <button className="w-10 h-10 rounded-full flex items-center justify-center shadow-xl hover:scale-105 transition-transform bg-gradient-to-br from-[#00A651] to-[#E0E0E0]">
@@ -165,6 +179,8 @@ export default function EVSectorPage() {
                 <div className="relative">
                   <input
                     type="text"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search Keyword, Name, ID..."
                     className="w-full bg-[#F5F5F5] rounded-xl pl-4 pr-12 py-3 text-[12px] outline-none font-['Poppins'] placeholder-[#A3A3A3]"
                   />
@@ -186,27 +202,18 @@ export default function EVSectorPage() {
                 </h3>
 
                 <div className="flex flex-col gap-3">
-                  <Link to="/real-estate" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">
-                      Real Estate
-                    </span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2">
-                      <polyline points="9 18 15 12 9 6" />
-                    </svg>
-                  </Link>
-                  <Link to="/automobile" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">Auto Mobile</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/it-&-technology" className="bg-[#F5F5F5] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer hover:bg-gray-200 transition-colors block">
-                    <span className="text-[13px] font-semibold text-black">IT & Technology</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-                  <Link to="/ev-sector" className="bg-[#00A651] rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer shadow-md block">
-                    <span className="text-[13px] font-semibold text-white">EV</span>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
-                  </Link>
-
+                  {filteredItems.map((item) => {
+                    const isActive = item.name === 'EV';
+                    return (
+                      <Link key={item.name} to={item.path} className={`${isActive ? 'bg-[#00A651] shadow-md' : 'bg-[#F5F5F5] hover:bg-gray-200'} rounded-xl px-5 py-4 flex justify-between items-center cursor-pointer transition-colors block`}>
+                        <span className={`text-[13px] font-semibold ${isActive ? 'text-white' : 'text-black'}`}>{item.name}</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke={isActive ? 'white' : 'black'} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                      </Link>
+                    );
+                  })}
+                  {filteredItems.length === 0 && (
+                    <div className="text-center text-sm text-gray-500 py-4">No funds found</div>
+                  )}
                 </div>
               </div>
             </div>

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 import containerBg from "./assets/ContainerRectangle.png";
 import middleLogo from "./assets/ContainerMiddleLogo.png";
@@ -98,7 +99,8 @@ const Container = () => {
                      lg:mt-0
                      lg:mr-40"
         >
-          <button
+          <Link
+            to="/contact"
             className="bg-white
                        text-[#1E4CC8]
                        rounded-xl
@@ -115,9 +117,10 @@ const Container = () => {
           >
             Contact Our Team
             <ArrowRight size={16} />
-          </button>
+          </Link>
 
-          <button
+          <Link
+            to="/signup"
             className="border border-white
                        text-white
                        rounded-xl
@@ -135,7 +138,7 @@ const Container = () => {
           >
             Join SwipeNGrow
             <ArrowRight size={16} />
-          </button>
+          </Link>
         </div>
       </div>
     </section>
