@@ -34,7 +34,7 @@ export default function ContactUsPage() {
               We're Here to Help<br className="hidden sm:block" />You <span className="text-[#00A651]">Grow Smarter</span>
             </h1>
 
-            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#000000' }} className="text-[12px] lg:text-[13px] leading-relaxed max-w-[450px] mb-10 mt-6 lg:mt-8">
+            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#000000' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] leading-relaxed max-w-[450px] mb-10 mt-6 lg:mt-8">
               Have questions or need guidance? Our team is ready to help you with the best investment solutions for your goals.
             </p>
 
@@ -44,8 +44,8 @@ export default function ContactUsPage() {
                   <FiHeadphones className="text-[#00A651] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#07143F' }}>Quick Support</h4>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '10px', color: '#69748A' }}>Dedicated and reliable assistance.</p>
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#07143F' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">Quick Support</h4>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px]">Dedicated and reliable assistance.</p>
                 </div>
               </div>
 
@@ -54,8 +54,8 @@ export default function ContactUsPage() {
                   <BsShieldCheck className="text-[#23489F] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#07143F' }}>Secure & Trusted</h4>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '10px', color: '#69748A' }}>Your information is safe with us.</p>
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#07143F' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">Secure & Trusted</h4>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px]">Your information is safe with us.</p>
                 </div>
               </div>
 
@@ -64,8 +64,8 @@ export default function ContactUsPage() {
                   <FiUsers className="text-[#00A651] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#07143F' }}>Expert Guidance</h4>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '10px', color: '#69748A' }}>Talk to our investment specialists.</p>
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#07143F' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">Expert Guidance</h4>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px]">Talk to our investment specialists.</p>
                 </div>
               </div>
             </div>
@@ -97,7 +97,7 @@ export default function ContactUsPage() {
               </div>
               <h2 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '20px', color: '#07143F' }}>Get in Touch</h2>
             </div>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#69748A', marginBottom: '13px' }}>Reach out to us through any of the following channels.</p>
+            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A', marginBottom: '13px' }} className="text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[15px] 2xl:text-[16px]">Reach out to us through any of the following channels.</p>
 
             <div className="flex flex-col gap-6 flex-grow mt-10">
 
@@ -107,9 +107,9 @@ export default function ContactUsPage() {
                   <FiPhone className="text-[#1854CF] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '13px', color: '#07143F' }}>Phone</h4>
-                  <a href="tel:+919000012146" style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '12px', color: '#1854CF', marginTop: '5px', display: 'block' }} className="hover:underline">+91 9000012146</a>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '11px', color: '#69748A', marginTop: '5px' }}>Available 24/7</p>
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#07143F' }} className="text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">Phone</h4>
+                  <a href="tel:+919000012146" style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#1854CF', marginTop: '5px', display: 'block' }} className="hover:underline text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">+91 9000012146</a>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#69748A', marginTop: '5px' }} className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">Available 24/7</p>
                 </div>
               </div>
 
@@ -119,9 +119,9 @@ export default function ContactUsPage() {
                   <FiMail className="text-[#23489F] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '13px', color: '#07143F' }}>Email</h4>
-                  <a href="mailto:info@swipengrow.com" style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#1854CF', marginTop: '5px', display: 'block' }} className="hover:underline">info@swipengrow.com</a>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '11px', color: '#69748A', marginTop: '5px' }}>We reply within 24 hours</p>
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#07143F' }} className="text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">Email</h4>
+                  <a href="mailto:info@swipengrow.com" style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#1854CF', marginTop: '5px', display: 'block' }} className="hover:underline text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">info@swipengrow.com</a>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A', marginTop: '5px' }} className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">We reply within 24 hours</p>
                 </div>
               </div>
 
@@ -131,9 +131,9 @@ export default function ContactUsPage() {
                   <FiMapPin className="text-[#23489F] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '13px', color: '#07143F' }}>Office Address</h4>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#69748A', marginTop: '5px' }}>
-                    SwipeNGrow Private Limited, First Floor, Lakshmi Nilayam, Plot no: 47, H.no: 1, 98/9/3/30, Silicon Valley, Madhapur, Telangana 500081
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#07143F' }} className="text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">Office Address</h4>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A', marginTop: '5px' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">
+                    SwipeNGrow Private Limited Mumbai, Maharashtra, India
                   </p>
                 </div>
               </div>
@@ -144,9 +144,9 @@ export default function ContactUsPage() {
                   <FiBriefcase className="text-[#23489F] w-4 h-4" />
                 </div>
                 <div>
-                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '13px', color: '#07143F' }}>Business Inquiries</h4>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#69748A', marginTop: '5px' }}>partner@swipengrow.com</p>
-                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '12px', color: '#69748A', marginTop: '5px' }}>For partnerships and corporate enquiries.</p>
+                  <h4 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#07143F' }} className="text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">Business Inquiries</h4>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A', marginTop: '5px' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">partner@swipengrow.com</p>
+                  <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#69748A', marginTop: '5px' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">For partnerships and corporate enquiries.</p>
                 </div>
               </div>
 
@@ -172,7 +172,7 @@ export default function ContactUsPage() {
               </div>
               <h2 style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '20px', color: '#07143F' }}>Send Us a Message</h2>
             </div>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#68738A', marginBottom: '27px' }}>Fill out the form below and our team will get back to you shortly.</p>
+            <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', color: '#68738A', marginBottom: '27px' }} className="text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">Fill out the form below and our team will get back to you shortly.</p>
 
             <form className="flex flex-col gap-5 flex-grow" onSubmit={(e) => {
               e.preventDefault();
@@ -234,14 +234,14 @@ export default function ContactUsPage() {
         {/* Map Section */}
         <div className="mt-12 relative w-full h-[320px] rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.05)] border border-gray-100 z-20">
           <iframe
-            src="https://maps.google.com/maps?q=17.4502671,78.3863881&hl=en&z=17&output=embed"
+            src="https://maps.google.com/maps?q=Mumbai&hl=en&z=12&output=embed"
             width="100%"
             height="100%"
             style={{ border: 0 }}
             allowFullScreen=""
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Navi Mumbai Map"
+            title="Mumbai Map"
           ></iframe>
 
           <div className="absolute top-4 left-4 right-4 md:right-auto md:top-8 md:left-8 bg-white/95 backdrop-blur rounded-2xl p-6 shadow-xl border border-white md:max-w-[280px]">
@@ -250,10 +250,10 @@ export default function ContactUsPage() {
 
             <h4 className="text-[13px] font-semibold text-black">SwipeNGrow Private Limited</h4>
             <p className="text-[11px] text-gray-600 mt-1 font-['Inter'] leading-relaxed mb-5">
-              First Floor, Lakshmi Nilayam, Plot no: 47, H.no: 1, 98/9/3/30, Silicon Valley, Madhapur, Telangana 500081
+              Mumbai, Maharashtra, India
             </p>
 
-            <a href="https://www.google.com/maps/place/17%C2%B027'01.0%22N+78%C2%B023'11.0%22E/@17.4502671,78.3838132,17z/data=!3m1!4b1!4m4!3m3!8m2!3d17.4502671!4d78.3863881?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer" className="w-full md:w-auto bg-[#23489F] text-white py-3 md:py-2 px-5 rounded-lg text-[12px] md:text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-[#1a387e] transition-colors">
+            <a href="https://www.google.com/maps?q=Mumbai" target="_blank" rel="noopener noreferrer" className="w-full md:w-auto bg-[#23489F] text-white py-3 md:py-2 px-5 rounded-lg text-[12px] md:text-[11px] font-semibold flex items-center justify-center gap-1.5 hover:bg-[#1a387e] transition-colors">
               Get Directions
               <FaChevronRight className="w-2 h-2" />
             </a>
@@ -264,7 +264,7 @@ export default function ContactUsPage() {
         <div className="mt-24 flex flex-col items-center z-20 relative">
           <div className="inline-flex items-center gap-2 bg-[#F3F4F6] text-[10px] font-medium px-4 py-1.5 rounded-full mb-6 border border-white/50 shadow-sm">
             <img src={GreenShield} alt="Shield icon" className='w-4 h-4' />
-            <span style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', fontSize: '12px', color: '#000000' }}>Why Contact Us</span>
+            <span style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', color: '#000000' }} className="text-[12px] sm:text-[13px] md:text-[14px]">Why Contact Us</span>
           </div>
 
           <h2 className="text-3xl lg:text-[36px] font-medium text-black mb-10 lg:mb-12 text-center">
@@ -285,8 +285,8 @@ export default function ContactUsPage() {
                   <FiUser className="text-white w-4 h-4" />
                 </div>
               </div>
-              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '15px', color: '#000000', marginBottom: '10px' }}>Personalized Guidance</h3>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', fontSize: '12px', color: '#000000' }}>
+              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', color: '#000000', marginBottom: '10px' }} className="text-[15px] sm:text-[16px] md:text-[17px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">Personalized Guidance</h3>
+              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', color: '#000000' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">
                 Get customized investment advice tailored to your goals.
               </p>
             </div>
@@ -304,8 +304,8 @@ export default function ContactUsPage() {
                   <FiPieChart className="text-white w-4 h-4" />
                 </div>
               </div>
-              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '15px', color: '#000000', marginBottom: '10px' }}>Plan Recommendations</h3>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', fontSize: '12px', color: '#000000' }}>
+              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', color: '#000000', marginBottom: '10px' }} className="text-[15px] sm:text-[16px] md:text-[17px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">Plan Recommendations</h3>
+              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', color: '#000000' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">
                 Find the best investment plan that suits your needs.
               </p>
             </div>
@@ -323,8 +323,8 @@ export default function ContactUsPage() {
                   <FiShield className="text-white w-4 h-4" />
                 </div>
               </div>
-              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '15px', color: '#000000', marginBottom: '10px' }}>Account & Support</h3>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', fontSize: '12px', color: '#000000' }}>
+              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', color: '#000000', marginBottom: '10px' }} className="text-[15px] sm:text-[16px] md:text-[17px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">Account & Support</h3>
+              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', color: '#000000' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">
                 Help with your account, plans, or transactions.
               </p>
             </div>
@@ -342,8 +342,8 @@ export default function ContactUsPage() {
                   <FiBookOpen className="text-white w-4 h-4" />
                 </div>
               </div>
-              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', fontSize: '15px', color: '#000000', marginBottom: '10px' }}>Learn & Grow</h3>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', fontSize: '12px', color: '#000000' }}>
+              <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'Semibold', color: '#000000', marginBottom: '10px' }} className="text-[15px] sm:text-[16px] md:text-[17px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">Learn & Grow</h3>
+              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: 'Light', color: '#000000' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">
                 Know more about investing and wealth-building opportunities.
               </p>
             </div>

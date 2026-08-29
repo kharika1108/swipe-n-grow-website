@@ -42,13 +42,13 @@ export default function AutomobilePage() {
             <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: "Medium", lineHeight: '1.2', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', }}>Automobile Sector Growth</span><br />
             <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: "Medium", lineHeight: '1.2', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000' }}>Fund <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: "Medium", lineHeight: '1.2', letterSpacing: '-1%', verticalAlign: 'middle', color: '#23489F' }}>Investment</span> Strategy</span>
           </h1>
-          <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '14px', lineHeight: '1.5', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '30px' }} className="max-w-[600px]">
+          <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '30px' }} className="max-w-[600px] font-normal text-[12px] leading-[1.4] sm:text-[13px] md:text-[14px] md:leading-[1.5] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
             Calculate your returns instantly and plan your investments with precision.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mb-8">
-            <button className="bg-[#00A651] text-white px-8 py-3 rounded-xl text-[14px] font-semibold hover:bg-[#008C44] transition-colors">
+            <Link to="/login" className="bg-[#00A651] text-white px-8 py-3 rounded-xl text-[14px] font-semibold hover:bg-[#008C44] transition-colors text-center">
               Invest Now
-            </button>
+            </Link>
             <button className="bg-white text-[#23489F] px-8 py-3 rounded-xl text-[14px] font-semibold border border-[#00A651] hover:bg-gray-50 transition-colors">
               Download Brochure
             </button>
@@ -117,10 +117,10 @@ export default function AutomobilePage() {
             {/* Text Content */}
             <div className="w-full lg:max-w-[520px] xl:max-w-[560px]">
             <h2 className="text-[24px] font-semibold text-black mb-4">Automobile Sector Growth Fund</h2>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+            <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
               Capturing transformational opportunities in India's booming automobile industry across ancillaries.
             </p>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+            <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
               The automobile sector is undergoing its biggest transformation in a century — driven by electrification, digitalisation, and changing consumer behaviour. Our investment strategy is positioned to benefit from both legacy companies adapting to change and new-age players leading disruption.
             </p>
             </div>
@@ -128,7 +128,7 @@ export default function AutomobilePage() {
             <div className="w-full lg:max-w-[520px] xl:max-w-[560px]">
 
             <h3 className="text-[24px] font-semibold text-black mb-4">Why invest in the Automobile sector</h3>
-            <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+            <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
               With rising middle-class incomes, government incentives for EVs, and strong export growth, the sector offers compelling returns for informed investors with a medium-to-long-term horizon.
             </p>
 
@@ -258,7 +258,7 @@ export default function AutomobilePage() {
                 <span className="text-[12px] font-semibold text-black">
                   Complete Control
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Withdraw or adjust your savings
                   
                   anytime seamlessly
@@ -287,7 +287,7 @@ export default function AutomobilePage() {
                 <span className="text-[12px] font-semibold text-black">
                   Secure & Trusted
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Bank-level security for peace
                   
                   of mind
@@ -317,7 +317,7 @@ export default function AutomobilePage() {
                 <span className="text-[12px] font-semibold text-black">
                   Fast & Easy
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Invest, track & grow
                  
                   effortlessly
@@ -348,7 +348,7 @@ export default function AutomobilePage() {
                 <span className="text-[12px] font-semibold text-black">
                   Smart Automation
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Save & invest your spare
                   
                   change automatically

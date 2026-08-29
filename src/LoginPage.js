@@ -18,17 +18,49 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="relative min-h-screen w-full bg-white font-sans overflow-hidden flex flex-col items-center justify-center px-4">
+    <div className="relative min-h-screen w-full bg-white font-sans overflow-x-hidden flex flex-col items-center pt-28 pb-6 px-4">
 
       <LoginBackground />
 
       <Navbar />
 
       {/* ── Main Layout Wrapper ── */}
-      <div className="relative w-full max-w-[1000px] flex justify-center items-center h-full z-10 mt-5">
+      <div className="relative w-full max-w-[1400px] flex flex-col lg:flex-row justify-center items-center lg:items-start xl:items-center gap-8 lg:gap-16 z-10 my-auto">
+
+        {/* ── Floating Badge: Complete Control (Left) ── */}
+        <div className="hidden lg:flex flex-row items-center text-left gap-4 w-full sm:w-auto max-w-[300px] lg:max-w-[210px] xl:max-w-none order-2 lg:order-1 lg:mt-20 xl:mt-[-20px] justify-center lg:justify-start">
+          <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
+            {/* Gradient Border Mask */}
+            <div
+              className="absolute inset-0 pointer-events-none"
+              style={{
+                borderRadius: 'inherit',
+                padding: '1px',
+                background: 'linear-gradient(135deg, #FFFFFF 10%, #000000 100%)',
+                WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
+                WebkitMaskComposite: 'xor',
+                maskComposite: 'exclude',
+              }}
+            />
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#043573" strokeWidth="1.5" className="relative z-10">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+              <text x="12" y="15.5" fontSize="8" fontWeight="bold" fill="#043573" stroke="none" textAnchor="middle" style={{ fontFamily: 'sans-serif' }}>24</text>
+            </svg>
+          </div>
+          <div className="flex flex-col gap-1">
+            <p className="text-[13px] font-regular text-black font-['Poppins'] leading-none">Complete Control</p>
+            <p
+              style={{
+                font: 'Poppins',
+                fontWeight: 275,
+              }}
+              className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]"
+            >Withdraw or adjust your savings <br />anytime seamlessly</p>
+          </div>
+        </div>
 
         {/* Center Content Wrapper (Form + Clients Image) */}
-        <div className="flex flex-col items-center z-20 w-full">
+        <div className="flex flex-col items-center z-20 w-full max-w-[400px] order-1 lg:order-2">
 
           {/* ── Center: Form Card ── */}
           <div
@@ -52,13 +84,13 @@ export default function LoginPage() {
             {/* Heading */}
             <div className="flex flex-col items-center gap-1.5 text-center">
               <h2
-                className="text-2xl sm:text-[28px] font-medium leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F]"
+                className="text-[28px] font-medium leading-none text-transparent bg-clip-text bg-gradient-to-br from-[#0090A6] to-[#00401F]"
                 style={{ fontFamily: "'Google Sans Flex'" }}
               >
                 Welcome Back !
               </h2>
               <p
-                className="text-[13px] sm:text-[14px] font-semibold text-[#0F172A] font-['Google Sans Flex']"
+                className="text-[14px] font-semibold text-[#0F172A] font-['Google Sans Flex']"
                 style={{ color: '#0F172A', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
               >
                 Login to your account
@@ -106,11 +138,10 @@ export default function LoginPage() {
               {/* Login Button */}
               <button
                 type="submit"
-                className="w-full h-10 rounded-[10px] border-none cursor-pointer mt-2 text-white"
+                className="w-full h-10 rounded-[10px] border-none cursor-pointer mt-2 text-white text-[16px]"
                 style={{
                   background: '#1570EF',
                   fontWeight: '600',
-                  fontSize: '13px',
                   fontFamily: 'Poppins',
                 }}
               >
@@ -132,41 +163,8 @@ export default function LoginPage() {
 
         </div>
 
-        {/* ── Floating Badge: Complete Control (Left) ── */}
-        {/* Hidden below lg — fixed offsets only have room once the container is near its 1000px cap */}
-        <div className="hidden xl:flex absolute top-[35%] -translate-y-1/2 left-[70px] xl:left-[70px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
-          <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
-            {/* Gradient Border Mask */}
-            <div
-              className="absolute inset-0 pointer-events-none"
-              style={{
-                borderRadius: 'inherit',
-                padding: '1px',
-                background: 'linear-gradient(135deg, #FFFFFF 10%, #000000 100%)',
-                WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
-                WebkitMaskComposite: 'xor',
-                maskComposite: 'exclude',
-              }}
-            />
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#043573" strokeWidth="1.5" className="relative z-10">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
-              <text x="12" y="15.5" fontSize="8" fontWeight="bold" fill="#043573" stroke="none" textAnchor="middle" style={{ fontFamily: 'sans-serif' }}>24</text>
-            </svg>
-          </div>
-          <div className="flex flex-col gap-1">
-            <p className="text-[13px] font-regular text-black font-['Poppins'] leading-none">Complete Control</p>
-            <p
-              style={{
-                font: 'Poppins',
-                fontWeight: 275,
-                fontSize: '11px',
-              }}
-            >Withdraw or adjust your savings <br />anytime seamlessly</p>
-          </div>
-        </div>
-
         {/* ── Floating Badge: Smart Automation (Right) ── */}
-        <div className="hidden xl:flex absolute top-[55%] -translate-y-1/2 right-[90px] items-center gap-4 w-max max-w-[220px] xl:max-w-none">
+        <div className="hidden lg:flex flex-row items-center text-left gap-4 w-full sm:w-auto max-w-[300px] lg:max-w-[210px] xl:max-w-none order-3 lg:order-3 lg:mt-32 xl:mt-24 justify-center lg:justify-start">
           <div className="relative w-[40px] h-[40px] rounded-[14px] flex items-center justify-center shrink-0">
             {/* Gradient Border Mask */}
             <div
@@ -188,15 +186,14 @@ export default function LoginPage() {
             <p style={{
               font: 'Poppins',
               fontWeight: 275,
-              fontSize: '11px',
-            }}>Save & invest your spare <br /> change automatically</p>
+            }} className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">Save & invest your spare <br /> change automatically</p>
           </div>
         </div>
 
       </div>
 
       {/* ── Footer Elements ── */}
-      <div className="absolute bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 sm:gap-4 z-10 w-full px-4">
+      <div className="mt-auto pb-4 sm:pb-6 flex flex-col items-center gap-3 sm:gap-4 z-10 w-full px-4">
         {/* Legal Links */}
         <div className="text-[11px] font-light text-[#000000] flex flex-wrap justify-center gap-3 mt-2">
           <a href="#" className="hover:text-gray-800 transition-colors">Privacy Policy</a>
@@ -205,7 +202,7 @@ export default function LoginPage() {
         </div>
 
         {/* Copyright */}
-        <p className="text-center" style={{ fontFamily: 'Roboto', fontSize: '9px', color: '#000000' }}>
+        <p className="text-center text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]" style={{ fontFamily: 'Roboto', color: '#000000' }}>
           © Copyright 2026 - SwipeNGrow Private Limited. All Right Reserved.
         </p>
       </div>

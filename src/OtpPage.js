@@ -75,7 +75,7 @@ export default function OtpPage() {
                 Verification
               </h2>
               <p
-                className="text-[13px] sm:text-[14px] font-['Normal'] text-[#0F172A] font-['Google Sans Flex'] mt-2"
+                className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] font-['Normal'] text-[#0F172A] font-['Google Sans Flex'] mt-2"
                 style={{ color: '#000000', fontFamily: "'Google Sans Flex', 'Inter', sans-serif" }}
               >
                 Enter the OTP sent to your email
@@ -105,11 +105,10 @@ export default function OtpPage() {
               {/* Verify Button */}
               <button
                 type="submit"
-                className="w-full h-12 rounded-[10px] border-none cursor-pointer mt-2 text-white transition-opacity hover:opacity-90 shadow-md"
+                className="w-full h-12 rounded-[10px] border-none cursor-pointer mt-2 text-white transition-opacity hover:opacity-90 shadow-md text-[13px] sm:text-[14px] md:text-[15px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]"
                 style={{
                   background: '#1570EF',
                   fontWeight: '600',
-                  fontSize: '14px',
                   fontFamily: 'Poppins',
                 }}
               >
@@ -157,8 +156,8 @@ export default function OtpPage() {
               style={{
                 font: 'Poppins',
                 fontWeight: 275,
-                fontSize: '11px',
               }}
+              className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]"
             >Withdraw or adjust your savings <br />anytime seamlessly</p>
           </div>
         </div>
@@ -185,8 +184,7 @@ export default function OtpPage() {
             <p style={{
               font: 'Poppins',
               fontWeight: 275,
-              fontSize: '11px',
-            }}>Save & invest your spare <br /> change automatically</p>
+            }} className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">Save & invest your spare <br /> change automatically</p>
           </div>
         </div>
 
@@ -202,7 +200,7 @@ export default function OtpPage() {
         </div>
 
         {/* Copyright */}
-        <p className="text-center" style={{ fontFamily: 'Roboto', fontSize: '9px', color: '#000000' }}>
+        <p className="text-center text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]" style={{ fontFamily: 'Roboto', color: '#000000' }}>
           © Copyright 2026 - SwipeNGrow Private Limited. All Right Reserved.
         </p>
       </div>

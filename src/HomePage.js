@@ -76,12 +76,12 @@ function WhyChooseSection() {
         WHY CHOOSE SWIPENGROW
       </div>
       {/* Heading */}
-      <h2 className="text-[28px] md:text-[34px] font-medium text-black mt-6 leading-[1.2] max-w-[800px] font-['Poppins'] tracking-tight">
+      <h2 className="text-[24px] sm:text-[28px] md:text-[34px] lg:text-[36px] xl:text-[40px] 2xl:text-[40px] font-medium text-black mt-6 leading-[1.2] max-w-[800px] font-['Poppins'] tracking-tight">
         For Investors Seeking Secure, Transparent, And <span className="text-[#00A651]">Consistent Growth.</span>
       </h2>
       {/* Main Content Area */}
-      <div className="w-full flex flex-col lg:flex-row items-center justify-between mt-12 gap-10 lg:gap-4 xl:gap-0 relative">
-        <div className="w-full max-w-[700px] grid grid-cols-2 gap-1 relative shrink-0 lg:flex-1">
+      <div className="w-full flex flex-col lg:flex-row items-center justify-between mt-12 relative">
+        <div className="w-full lg:w-[500px] xl:w-[700px] grid grid-cols-2 gap-1 relative shrink-0">
           {/* Card 1: Top Left */}
           <div className="relative h-[160px] sm:h-auto sm:aspect-[350/220] rounded-tl-xl sm:rounded-none overflow-hidden">
             <img src={b1} alt="Low Investment Entry background" className="absolute inset-0 w-full h-full object-fill" />
@@ -139,87 +139,92 @@ function WhyChooseSection() {
             />
           </div>
         </div>
-        {/* Right Section (SVG and Widgets grouped so they always touch) */}
-        <div className="flex flex-col lg:flex-row items-center gap-2 shrink-0">
-          {/* Connecting Dotted Lines */}
-          <div className="hidden lg:block w-[120px] xl:w-[180px] h-[300px] shrink-0 relative">
-            <svg className="absolute inset-0 w-full h-full" viewBox="0 0 180 300" fill="none" preserveAspectRatio="none">
-              {/* Multiple origin points on the LEFT, all converging to a single point on the RIGHT */}
-              <path d="M 0 40  C 60 40,  120 130, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
-              <path d="M 0 90  C 60 90,  120 130, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
-              <path d="M 0 150 C 80 150, 130 150, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
-              <path d="M 0 210 C 60 210, 120 170, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
-              <path d="M 0 260 C 60 260, 120 170, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
-            </svg>
+
+        {/* Connecting Dotted Lines - Desktop (Stretches with flex-1) */}
+        <div className="hidden lg:block flex-1 h-[300px] min-w-[40px] xl:min-w-[80px] relative z-0">
+          <svg className="absolute inset-0 w-full h-full" viewBox="0 0 180 300" fill="none" preserveAspectRatio="none">
+            <path d="M 0 40  C 60 40,  120 130, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
+            <path d="M 0 90  C 60 90,  120 130, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
+            <path d="M 0 150 C 80 150, 130 150, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
+            <path d="M 0 210 C 60 210, 120 170, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
+            <path d="M 0 260 C 60 260, 120 170, 180 150" stroke="#181717" strokeWidth="1.5" strokeDasharray="1 6" strokeLinecap="round" />
+          </svg>
+        </div>
+
+        {/* Connecting Dotted Lines - Mobile */}
+        <div className="flex lg:hidden w-[2px] h-[60px] shrink-0 relative justify-center items-center">
+          <svg className="w-[100px] h-full" viewBox="0 0 100 60" fill="none" preserveAspectRatio="none">
+            <path d="M 50 0 L 50 60" stroke="#181717" strokeWidth="1.5" strokeDasharray="2 6" strokeLinecap="round" />
+          </svg>
+        </div>
+
+        {/* Right Info Widgets */}
+        <div className="w-full sm:w-[300px] h-auto lg:h-[300px] shrink-0 relative flex flex-col gap-6 lg:gap-0 mt-8 lg:mt-0">
+          {/* Widget 1 */}
+          <div className="lg:absolute lg:top-[30px] lg:left-0 flex items-center gap-4 w-full z-10">
+            <div className="relative w-[42px] h-[42px] bg-white rounded-[16px] flex items-center justify-center shrink-0 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+              <div
+                className="absolute inset-0 pointer-events-none"
+                style={{
+                  borderRadius: 'inherit',
+                  padding: '1px',
+                  background: 'linear-gradient(to bottom, #FFFFFF 0%, #000000 100%)',
+                  WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
+                  WebkitMaskComposite: 'xor',
+                  maskComposite: 'exclude',
+                }}
+              />
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="relative z-10">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#00A651" />
+                <path d="M9 12l2 2 4-4" stroke="#FFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </div>
+            <div className="flex flex-col mt-1">
+              <span className="text-[15px] font-regular text-black font-['Poppins']">Secure & Trusted</span>
+              <span className="text-[12px] text-gray-500 mt-0.5 font-['Poppins']">Bank-level security for <br />peace of mind</span>
+            </div>
           </div>
-          {/* Right Info Widgets */}
-          <div className="w-full sm:w-[300px] h-auto lg:h-[300px] shrink-0 relative flex flex-col gap-6 lg:gap-0 mt-8 lg:mt-0">
-            {/* Widget 1 */}
-            <div className="lg:absolute lg:top-[30px] lg:left-0 flex items-center gap-4 w-full z-10">
-              <div className="relative w-[42px] h-[42px] bg-white rounded-[16px] flex items-center justify-center shrink-0 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
-                <div
-                  className="absolute inset-0 pointer-events-none"
-                  style={{
-                    borderRadius: 'inherit',
-                    padding: '1px',
-                    background: 'linear-gradient(to bottom, #FFFFFF 0%, #000000 100%)',
-                    WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
-                    WebkitMaskComposite: 'xor',
-                    maskComposite: 'exclude',
-                  }}
-                />
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="relative z-10">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#00A651" />
-                  <path d="M9 12l2 2 4-4" stroke="#FFF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </div>
-              <div className="flex flex-col mt-1">
-                <span className="text-[15px] font-regular text-black font-['Poppins']">Secure & Trusted</span>
-                <span className="text-[12px] text-gray-500 mt-0.5 font-['Poppins']">Bank-level security for <br />peace of mind</span>
-              </div>
+          {/* Widget 2 - Exactly centered at Y=150 to meet the SVG arrows */}
+          <div className="lg:absolute lg:top-[129px] lg:left-0 flex items-center gap-4 w-full z-10">
+            <div className="relative w-[42px] h-[42px] bg-white rounded-[16px] flex items-center justify-center shrink-0 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+              <div
+                className="absolute inset-0 pointer-events-none"
+                style={{
+                  borderRadius: 'inherit',
+                  padding: '1px',
+                  background: 'linear-gradient(to bottom, #FFFFFF 0%, #000000 100%)',
+                  WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
+                  WebkitMaskComposite: 'xor',
+                  maskComposite: 'exclude',
+                }}
+              />
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="relative z-10">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#F59E0B" stroke="#F59E0B" strokeWidth="1.5" strokeLinejoin="round" />
+              </svg>
             </div>
-            {/* Widget 2 - Exactly centered at Y=150 to meet the SVG arrows */}
-            <div className="lg:absolute lg:top-[129px] lg:left-0 flex items-center gap-4 w-full z-10">
-              <div className="relative w-[42px] h-[42px] bg-white rounded-[16px] flex items-center justify-center shrink-0 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
-                <div
-                  className="absolute inset-0 pointer-events-none"
-                  style={{
-                    borderRadius: 'inherit',
-                    padding: '1px',
-                    background: 'linear-gradient(to bottom, #FFFFFF 0%, #000000 100%)',
-                    WebkitMask: 'linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)',
-                    WebkitMaskComposite: 'xor',
-                    maskComposite: 'exclude',
-                  }}
-                />
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" className="relative z-10">
-                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="#F59E0B" stroke="#F59E0B" strokeWidth="1.5" strokeLinejoin="round" />
-                </svg>
-              </div>
-              <div className="flex flex-col mt-1">
-                <span className="text-[15px] font-regular text-black font-['Poppins']">Fast & Easy</span>
-                <span className="text-[12px] text-gray-500 mt-0.5 font-['Poppins']">Invest, track & grow effortlessly</span>
-              </div>
+            <div className="flex flex-col mt-1">
+              <span className="text-[15px] font-regular text-black font-['Poppins']">Fast & Easy</span>
+              <span className="text-[12px] text-gray-500 mt-0.5 font-['Poppins']">Invest, track & grow effortlessly</span>
             </div>
-            {/* Widget 3 (Pill) */}
-            <div className="lg:absolute lg:top-[220px] lg:left-0 flex items-center justify-start lg:justify-center gap-4 bg-[#f8f9fa] rounded-full px-5 py-2.5 shadow-sm border border-gray-100 w-max z-10">
-              <div className="flex -space-x-3">
-                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client1} alt="Client 1" />
-                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client2} alt="Client 2" />
-                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client3} alt="Client 3" />
-                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client4} alt="Client 4" />
-                <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client5} alt="Client 5" />
+          </div>
+          {/* Widget 3 (Pill) */}
+          <div className="lg:absolute lg:top-[220px] lg:left-0 flex items-center justify-start lg:justify-center gap-4 bg-[#f8f9fa] rounded-full px-5 py-2.5 shadow-sm border border-gray-100 w-max z-10">
+            <div className="flex -space-x-3">
+              <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client1} alt="Client 1" />
+              <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client2} alt="Client 2" />
+              <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client3} alt="Client 3" />
+              <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client4} alt="Client 4" />
+              <img className="w-8 h-8 rounded-full border-2 border-white object-cover shadow-sm" src={client5} alt="Client 5" />
+            </div>
+            <div className="flex flex-col">
+              <div className="flex gap-0.5">
+                {[1, 2, 3, 4, 5].map((star) => (
+                  <svg key={star} width="12" height="12" viewBox="0 0 24 24" fill="#ff5a36" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
+                  </svg>
+                ))}
               </div>
-              <div className="flex flex-col">
-                <div className="flex gap-0.5">
-                  {[1, 2, 3, 4, 5].map((star) => (
-                    <svg key={star} width="12" height="12" viewBox="0 0 24 24" fill="#ff5a36" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" />
-                    </svg>
-                  ))}
-                </div>
-                <span className="text-[11px] text-gray-500 font-['Poppins']">115+ happy clients</span>
-              </div>
+              <span className="text-[11px] text-gray-500 font-['Poppins']">115+ happy clients</span>
             </div>
           </div>
         </div>
@@ -262,18 +267,18 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">01</span>
-              <h3 className="text-[14px] sm:text-[16px] md:text-[20px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Register and Get Started</h3>
+              <span className="text-[36px] sm:text-[40px] md:text-[46px] lg:text-[52px] xl:text-[60px] 2xl:text-[60px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">01</span>
+              <h3 className="text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[22px] 2xl:text-[22px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Register and Get Started</h3>
               <img src={shield} alt="Shield" className="w-5 h-5 md:w-6 md:h-6 shrink-0" />
             </div>
             <p
-              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-[#000000]"
+              className="text-[12px] sm:text-[13px] md:text-[12px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px] font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4 bg-clip-text text-[#000000]"
             >
-              This process ensures that every user can <br className="hidden lg:block" /> begin easily and start their journey with<br className="hidden lg:block" /> simple steps and guided onboarding <br className="hidden lg:block" />support.
+              This process ensures that every user can begin easily and start their journey with simple steps and guided onboarding support.
             </p>
           </div>
           {/* Step 2 */}
-          <div className="relative lg:absolute lg:top-[80px] lg:left-[320px] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
+          <div className="relative lg:absolute lg:top-[80px] lg:left-[30%] xl:left-[33%] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
             <div className="relative bg-white rounded-[40px] px-4 sm:pl-6 sm:pr-10 py-2 flex items-center justify-center gap-3 sm:gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-[95%] sm:w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
@@ -286,20 +291,20 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">02</span>
-              <h3 className="text-[14px] sm:text-[16px] md:text-[20px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Choose Your Investment Plan</h3>
+              <span className="text-[36px] sm:text-[40px] md:text-[46px] lg:text-[52px] xl:text-[60px] 2xl:text-[60px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">02</span>
+              <h3 className="text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[22px] 2xl:text-[22px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Choose Your Investment Plan</h3>
               <div className="w-5 h-5 md:w-6 md:h-6 bg-[#22C55E] rounded-full flex items-center justify-center shrink-0 relative z-10">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M7 17L17 7M17 7H10M17 7V14" />
                 </svg>
               </div>
             </div>
-            <p className="text-[13px] md:text-[14px] text-gray-800 font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4">
+            <p className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px] text-gray-800 font-['Poppins'] mt-4 leading-[1.6] max-w-[300px] lg:ml-4">
               We provide multiple options designed for different goals, allowing users to select plans based on their investment capacity and preferences.
             </p>
           </div>
           {/* Step 3 */}
-          <div className="relative lg:absolute lg:top-[160px] lg:left-[680px] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
+          <div className="relative lg:absolute lg:top-[160px] lg:left-[55%] xl:left-[66%] flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-auto">
             <div className="relative bg-white rounded-[40px] px-4 sm:pl-6 sm:pr-10 py-2 flex items-center justify-center gap-3 sm:gap-4 shadow-[0_2px_10px_rgba(0,0,0,0.02)] w-[95%] sm:w-max mx-auto lg:mx-0">
               <div
                 className="absolute inset-0 pointer-events-none"
@@ -312,8 +317,8 @@ function HowItWorksSection() {
                   maskComposite: 'exclude',
                 }}
               />
-              <span className="text-[40px] md:text-[52px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">03</span>
-              <h3 className="text-[14px] sm:text-[16px] md:text-[20px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Track and Grow Your Returns</h3>
+              <span className="text-[36px] sm:text-[40px] md:text-[46px] lg:text-[52px] xl:text-[60px] 2xl:text-[60px] font-black bg-gradient-to-b from-[#F4F4F4] to-[#FFFFFF] text-[#23489F] bg-clip-text leading-[0.8] tracking-tighter relative z-10 shrink-0">03</span>
+              <h3 className="text-[14px] sm:text-[16px] md:text-[18px] lg:text-[20px] xl:text-[22px] 2xl:text-[22px] font-medium text-black sm:whitespace-nowrap text-left leading-tight relative z-10 font-['Poppins']">Track and Grow Your Returns</h3>
               <div className="w-6 h-6 md:w-8 md:h-8 shrink-0 relative z-10">
                 <svg viewBox="0 0 100 100" className="w-full h-full">
                   <circle cx="50" cy="50" r="45" fill="#E4F0D0" />
@@ -323,7 +328,7 @@ function HowItWorksSection() {
               </div>
             </div>
             <p
-              className="text-[13px] md:text-[14px] font-['Poppins'] mt-4 leading-[1.6] max-w-[400px] lg:ml-4 bg-clip-text text-[#000000]"
+              className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px] font-['Poppins'] mt-4 leading-[1.6] max-w-[400px] lg:ml-4 bg-clip-text text-[#000000]"
             >
               This process ensures that every user can begin easily and start their journey with simple steps and guided onboarding support.
             </p>
@@ -394,7 +399,7 @@ function OurInvestmentsSection() {
       <section className="w-full flex flex-col items-center font-['Poppins'] relative overflow-hidden py-10">
         {/* Background Soft Glows */}
         <div className="absolute top-[0%] left-[-5%] w-[600px] h-[600px] rounded-full blur-[120px] opacity-70 pointer-events-none" />
-        <div className="max-w-[1400px] w-full px-6 md:px-16 flex flex-col items-start relative z-10">
+        <div className="max-w-[1400px] w-full px-6 lg:px-16 md:px-6 flex flex-col items-start relative z-10">
           {/* Header Section */}
           <div className="w-full flex justify-between items-end mb-10">
             <div className="flex flex-col items-start">
@@ -407,9 +412,9 @@ function OurInvestmentsSection() {
                   Our Investments
                 </span>
               </div>
-              <h2 className="text-[34px] md:text-[44px] font-medium text-black leading-[1.2] tracking-tight font-['Poppins']">
+              <h2 className="text-[28px] sm:text-[34px] md:text-[38px] lg:text-[44px] xl:text-[48px] 2xl:text-[48px] font-medium text-black leading-[1.2] tracking-tight font-['Poppins']">
                 Diverse Investment Options
-                for <span className="text-[#234897] font-['Poppins'] text-[44px] md:text-[44px] font-medium">Consistent Growth</span>
+                for <span className="text-[#234897] font-['Poppins'] text-[28px] sm:text-[34px] md:text-[38px] lg:text-[44px] xl:text-[48px] 2xl:text-[48px] font-medium">Consistent Growth</span>
               </h2>
             </div>
             {/* Decorative Chevrons */}
@@ -421,8 +426,8 @@ function OurInvestmentsSection() {
             </div>
           </div>
           {/* Cards Row Container */}
-          <div className="w-[calc(100%+3rem)] md:w-[calc(100%+8rem)] -ml-6 md:-ml-16 overflow-hidden">
-            <div className="flex gap-4 md:gap-6 px-6 md:px-16 overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-8" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
+          <div className="w-full mt-4 md:mt-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 w-full">
               {cards.map((card, idx) => {
                 const isClickable = idx === 0 || idx === 1 || idx === 2 || idx === 3;
                 const CardWrapper = isClickable ? Link : 'div';
@@ -433,7 +438,7 @@ function OurInvestmentsSection() {
                   <CardWrapper
                     key={idx}
                     {...wrapperProps}
-                    className="relative w-[75vw] sm:w-[260px] h-[320px] sm:h-[280px] shrink-0 rounded-[16px] sm:rounded-[12px] overflow-hidden group snap-center cursor-pointer shadow-[0_8px_30px_rgba(0,0,0,0.12)] block"
+                    className="relative w-full h-[320px] sm:h-[280px] shrink-0 rounded-[16px] sm:rounded-[12px] overflow-hidden group cursor-pointer shadow-[0_8px_30px_rgba(0,0,0,0.12)] block"
                   >
                     {/* Background Image */}
                     <img
@@ -647,12 +652,12 @@ export default function HomePage() {
             </div>
 
             {/* Headline */}
-            <h1 className="text-[36px] md:text-[52px] lg:text-[54px] font-medium text-[#000000] text-center leading-[1.1] max-w-[900px] tracking-tight font-['Poppins']">
+            <h1 className="text-[28px] sm:text-[36px] md:text-[42px] lg:text-[52px] xl:text-[54px] 2xl:text-[54px] font-medium text-[#000000] text-center leading-[1.1] max-w-[900px] tracking-tight font-['Poppins']">
               Navigate Smart Investment Opportunities With Confidence
             </h1>
 
             {/* Subtitle */}
-            <p className="text-[16px] text-[#00000099] text-center max-w-[600px] mt-6 leading-relaxed font-['Manrope']">
+            <p className="text-[12px] sm:text-[14px] md:text-[15px] lg:text-[16px] xl:text-[16px] 2xl:text-[16px] text-[#00000099] text-center max-w-[600px] mt-6 leading-relaxed font-['Manrope']">
               We provide structured investment solutions designed to help individuals achieve <br className="hidden md:block" />
               their goals, whether you're starting small.
             </p>

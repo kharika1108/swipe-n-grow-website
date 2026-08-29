@@ -84,11 +84,11 @@ export default function PlansPage() {
       {/* Hero Section */}
       <div className="relative w-full pt-32 pb-8 flex flex-col items-center justify-center text-center px-4 z-10">
 
-        <h1 className="text-[36px] md:text-[54px] font-medium text-black leading-[1.2] relative z-10 font-['Poppins']">
+        <h1 className="text-[36px] sm:text-[42px] md:text-[46px] lg:text-[50px] xl:text-[54px] 2xl:text-[54px] font-medium text-black leading-[1.2] relative z-10 font-['Poppins']">
           Flexible Plans Designed for <br className="hidden md:block" />
           Your <span className="text-[#23489F]">Investment Goals</span>
         </h1>
-        <p className="text-[14px] md:text-[14px] text-gray-600 mt-2 relative z-10 font-regular font-['Poppins']">
+        <p className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[15px] xl:text-[16px] 2xl:text-[16px] text-gray-600 mt-2 relative z-10 font-regular font-['Poppins']">
           Investment plans for every goal. Conservative to aggressive growth.
         </p>
       </div>
@@ -116,7 +116,7 @@ export default function PlansPage() {
                 </button>
               ))}
             </div>
-            <div className="flex items-center gap-2 text-[12px] text-[#000000] font-['Poppins'] font-ExtraLight mt-4 md:mt-0">
+            <div className="flex items-center gap-2 text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] text-[#000000] font-['Poppins'] font-ExtraLight mt-4 md:mt-0">
               <img src={Lock} alt="Lock" className="w-3 h-3 object-contain" />
               Returns shown are indicative — not guaranteed
             </div>
@@ -137,16 +137,16 @@ export default function PlansPage() {
                     </div>
                   )}
 
-                  <h3 className="text-[20px] font-semibold text-[#1E3A8A] font-['Poppins'] mb-1">
+                  <h3 className="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[20px] xl:text-[22px] 2xl:text-[22px] font-semibold text-[#1E3A8A] font-['Poppins'] mb-1">
                     {plan.title}
                   </h3>
-                  <p className="text-[12px] text-[#000000] font-['Poppins'] mb-6">
+                  <p className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] text-[#000000] font-['Poppins'] mb-6">
                     Flexible investment plan for your financial goals
                   </p>
 
                   <div className="flex items-end gap-1 mb-6 flex-wrap">
-                    <span className="text-[16px] sm:text-[20px] font-semibold text-[#23489F] font-['Poppins'] leading-none">
-                      {plan.minAmount} - {plan.maxAmount} <span className="text-[18px] sm:text-[25px] text-[#D1D5DB] font-['Poppins'] font-semibold">/ month</span>
+                    <span className="text-[16px] sm:text-[18px] md:text-[20px] lg:text-[20px] xl:text-[22px] 2xl:text-[22px] font-semibold text-[#23489F] font-['Poppins'] leading-none">
+                      {plan.minAmount} - {plan.maxAmount} <span className="text-[18px] sm:text-[20px] md:text-[25px] lg:text-[25px] xl:text-[28px] 2xl:text-[28px] text-[#D1D5DB] font-['Poppins'] font-semibold">/ month</span>
                     </span>
 
                   </div>
@@ -154,15 +154,15 @@ export default function PlansPage() {
                   <div className="w-full h-[1px] bg-[#00000040] mb-6" />
 
                   <div className="flex flex-col gap-4 font-['Poppins'] font-regular mb-8">
-                    <div className="flex justify-between items-center text-[13px]">
+                    <div className="flex justify-between items-center text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">
                       <span className="text-[#000000]">Daily Interest</span>
                       <span className="text-[#00A651] font-semibold">{plan.dailyInterest}</span>
                     </div>
-                    <div className="flex justify-between items-center text-[13px]">
+                    <div className="flex justify-between items-center text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">
                       <span className="text-[#000000]">Lock-in Period</span>
                       <span className="text-[#000000] font-regular">{plan.lockIn}</span>
                     </div>
-                    <div className="flex justify-between items-center text-[13px]">
+                    <div className="flex justify-between items-center text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">
                       <span className="text-[#000000]">Total Interest</span>
                       <span className="text-[#000000] font-regular">{plan.totalInterest}</span>
                     </div>
@@ -171,13 +171,13 @@ export default function PlansPage() {
                   <div className="flex flex-col xl:flex-row items-center gap-3 mt-auto w-full">
                     <button 
                       onClick={() => setSelectedPlan(plan)}
-                      className="w-full xl:w-auto flex-1 py-2 px-4 rounded-2xl border border-[#23489F] text-[13px] font-medium text-[#000000] hover:bg-blue-50 transition-colors font-['Poppins'] bg-[#F5F5F5]"
+                      className="w-full xl:w-auto flex-1 py-2 px-4 rounded-2xl border border-[#23489F] text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] font-medium text-[#000000] hover:bg-blue-50 transition-colors font-['Poppins'] bg-[#F5F5F5]"
                     >
                       Details
                     </button>
                     <button 
                       onClick={() => navigate('/calculator', { state: { plan } })}
-                      className="w-full xl:w-auto flex-1 py-2 px-4 rounded-2xl bg-[#23489F] text-white text-[13px] font-medium flex items-center justify-center gap-1 hover:bg-[#1E3A8A] transition-colors font-['Poppins']"
+                      className="w-full xl:w-auto flex-1 py-2 px-4 rounded-2xl bg-[#23489F] text-white text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] font-medium flex items-center justify-center gap-1 hover:bg-[#1E3A8A] transition-colors font-['Poppins']"
                     >
                       Get Started
                       <img src={Arrow} alt="Arrow" className=" w-4 h-4 object-contain" />

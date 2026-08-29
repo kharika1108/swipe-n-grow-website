@@ -35,13 +35,13 @@ export default function TeamPage() {
                   </div>
                </div>
 
-               <h1 style={{ fontFamily: 'Poppins', fontWeight: '500', fontSize: '36px', lineHeight: '44px', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Medium' }} className="mb-6">
+               <h1 style={{ fontFamily: 'Poppins', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Medium' }} className="mb-6 font-medium text-[28px] leading-[1.2] sm:text-[32px] md:text-[36px] lg:text-[40px] xl:text-[46px] 2xl:text-[46px]">
                   The People Behind <br className="hidden lg:block" />
-                  <span style={{ fontFamily: 'Poppins', fontWeight: '500', fontSize: '36px', lineHeight: '44px', letterSpacing: '-1%', verticalAlign: 'middle', color: '#23489F', fontStyle: 'Medium' }}>SwipeN</span>
-                  <span style={{ fontFamily: 'Poppins', fontWeight: '500', fontSize: '36px', lineHeight: '44px', letterSpacing: '-1%', verticalAlign: 'middle', color: '#0B9718', fontStyle: 'Medium' }}>Grow</span>'s Success
+                  <span style={{ fontFamily: 'Poppins', letterSpacing: '-1%', verticalAlign: 'middle', color: '#23489F', fontStyle: 'Medium' }} className="font-medium text-[28px] leading-[1.2] sm:text-[32px] md:text-[36px] lg:text-[40px] xl:text-[46px] 2xl:text-[46px]">SwipeN</span>
+                  <span style={{ fontFamily: 'Poppins', letterSpacing: '-1%', verticalAlign: 'middle', color: '#0B9718', fontStyle: 'Medium' }} className="font-medium text-[28px] leading-[1.2] sm:text-[32px] md:text-[36px] lg:text-[40px] xl:text-[46px] 2xl:text-[46px]">Grow</span>'s Success
                </h1>
 
-               <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '14px', lineHeight: '24px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }} className="mb-8 max-w-[600px]">
+               <p style={{ fontFamily: 'Poppins', fontWeight: '400', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Regular' }} className="mb-8 max-w-[600px] text-[12px] leading-[1.4] sm:text-[13px] md:text-[14px] md:leading-[1.6] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
                   A passionate team of financial experts, technologists, and strategists committed to helping you invest smarter and achieve your financial goals.
                </p>
 
@@ -171,10 +171,10 @@ export default function TeamPage() {
                </div>
             </div>
 
-            <h2 style={{ fontFamily: 'Poppins', fontWeight: '500', fontSize: '24px', lineHeight: '32px', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Medium' }} className="mb-4 text-center">
+            <h2 style={{ fontFamily: 'Poppins', fontWeight: '500', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Medium' }} className="mb-4 text-center text-[18px] sm:text-[20px] md:text-[24px] lg:text-[26px] xl:text-[28px] 2xl:text-[28px]">
                Experienced Leaders, Proven Track Record
             </h2>
-            <p style={{ fontFamily: 'Poppins', fontWeight: '300', fontSize: '14px', lineHeight: '20px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="mb-12 text-center max-w-[700px]">
+            <p style={{ fontFamily: 'Poppins', fontWeight: '300', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="mb-12 text-center max-w-[700px] text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">
                Our leadership team combines decades of experience in finance, technology, and business strategy to build a platform you can trust.
             </p>
 
@@ -189,10 +189,10 @@ export default function TeamPage() {
                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" /></svg>
                         </div>
                      </div>
-                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '16px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3">
+                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3 text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">
                         Founder & CEO
                      </h3>
-                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6">
+                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6 text-[10px] sm:text-[10px] md:text-[11px] lg:text-[12px] xl:text-[12px] 2xl:text-[12px]">
                         Visionary leader with 15+ years of experience in investments and wealth management.
                      </p>
                      <div className="w-10 h-10 rounded-full border-[2px] border-[#E3EBF9] flex items-center justify-center text-[#23489F] hover:bg-blue-50 cursor-pointer mt-auto">
@@ -209,10 +209,10 @@ export default function TeamPage() {
                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" /></svg>
                         </div>
                      </div>
-                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '16px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3">
+                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3 text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">
                         COO
                      </h3>
-                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6">
+                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6 text-[10px] sm:text-[10px] md:text-[11px] lg:text-[12px] xl:text-[12px] 2xl:text-[12px]">
                         Operations expert ensuring seamless processes and exceptional client experience.
                      </p>
                      <div className="w-10 h-10 rounded-full border-[2px] border-[#E3EBF9] flex items-center justify-center text-[#23489F] hover:bg-blue-50 cursor-pointer mt-auto">
@@ -229,10 +229,10 @@ export default function TeamPage() {
                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" /></svg>
                         </div>
                      </div>
-                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '16px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3">
+                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3 text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">
                         CTO
                      </h3>
-                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6">
+                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6 text-[10px] sm:text-[10px] md:text-[11px] lg:text-[12px] xl:text-[12px] 2xl:text-[12px]">
                         Technology leader building secure, scalable, and innovative fintech solutions.
                      </p>
                      <div className="w-10 h-10 rounded-full border-[2px] border-[#E3EBF9] flex items-center justify-center text-[#23489F] hover:bg-blue-50 cursor-pointer mt-auto">
@@ -249,10 +249,10 @@ export default function TeamPage() {
                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" /></svg>
                         </div>
                      </div>
-                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '16px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3">
+                     <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold' }} className="mb-3 text-[14px] sm:text-[15px] md:text-[16px] lg:text-[17px] xl:text-[18px] 2xl:text-[18px]">
                         Head of Investments
                      </h3>
-                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', fontSize: '11px', lineHeight: '15px', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6">
+                     <p style={{ fontFamily: 'Poppins', fontWeight: '300', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Light' }} className="text-gray-600 leading-relaxed mb-6 text-[10px] sm:text-[10px] md:text-[11px] lg:text-[12px] xl:text-[12px] 2xl:text-[12px]">
                         Investment strategist with expertise in portfolio management and research.
                      </p>
                      <div className="w-10 h-10 rounded-full border-[2px] border-[#E3EBF9] flex items-center justify-center text-[#23489F] hover:bg-blue-50 cursor-pointer mt-auto">
@@ -308,7 +308,7 @@ export default function TeamPage() {
                         <span className="text-[12px] font-semibold text-black">
                            Complete Control
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Withdraw or adjust your savings
                            
                            anytime seamlessly
@@ -337,7 +337,7 @@ export default function TeamPage() {
                         <span className="text-[12px] font-semibold text-black">
                            Secure & Trusted
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Bank-level security for peace
                            
                            of mind
@@ -367,7 +367,7 @@ export default function TeamPage() {
                         <span className="text-[12px] font-semibold text-black">
                            Fast & Easy
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Invest, track & grow
                            
                            effortlessly
@@ -398,7 +398,7 @@ export default function TeamPage() {
                         <span className="text-[12px] font-semibold text-black">
                            Smart Automation
                         </span>
-                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                        <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                            Save & invest your spare
                            
                            change automatically

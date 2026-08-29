@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useRef, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { FiArrowRight, FiInfo } from 'react-icons/fi';
 import Navbar from './Navbar';
 import LoginBackground from './LoginBackground';
@@ -140,13 +141,13 @@ export default function CalculatorPage() {
       </div>
       <Navbar active="calculator" />
 
-      <main className="relative z-[1] px-4 sm:px-6 pt-28 sm:pt-32 md:pt-40 pb-16 md:pb-20">
+      <main className="relative z-[1] px-4 sm:px-6 pt-28 sm:pt-32 md:pt-40">
         {/* Heading */}
         <div className="max-w-2xl mx-auto text-center px-2">
-          <h1 style={{ fontFamily: "'Poppins'", fontWeight: 500, fontStyle: 'Medium', fontSize: '44px', lineHeight: '55px', letterSpacing: '-1%', color: '#000000' }} className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
+          <h1 style={{ fontFamily: "'Poppins'", fontWeight: 500, fontStyle: 'Medium', letterSpacing: '-1%', color: '#000000' }} className="text-[28px] sm:text-[32px] md:text-[36px] lg:text-[40px] xl:text-[44px] 2xl:text-[44px] leading-[1.2] font-bold text-gray-900">
             Estimate what your <span className="text-[#234997]">Money</span> becomes.
           </h1>
-          <p style={{ fontFamily: "'Poppins'", fontWeight: 400, fontStyle: 'Regular', fontSize: '14px', lineHeight: '100%', letterSpacing: '0%', color: '#000000' }} className="mt-3 md:mt-4 text-gray-500 text-sm md:text-base">
+          <p style={{ fontFamily: "'Poppins'", fontWeight: 400, fontStyle: 'Regular', letterSpacing: '0%', color: '#000000' }} className="mt-3 md:mt-4 text-gray-500 text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] leading-snug">
             Calculate your returns instantly and plan your investments with precision.
           </p>
         </div>
@@ -282,7 +283,7 @@ export default function CalculatorPage() {
 
               {/* Investment Summary */}
               <GradientBorderCard className="p-5 sm:p-6 flex-1 shadow-sm">
-                <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '18px', color: '#000000' }}>Your Investment Summary</h3>
+                <h3 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', color: '#000000' }} className="text-[16px] sm:text-[17px] md:text-[18px] lg:text-[18px] xl:text-[19px] 2xl:text-[19px]">Your Investment Summary</h3>
 
                 <div className="flex items-center justify-between relative gap-2 px-8 p-3">
                   <div>
@@ -308,9 +309,9 @@ export default function CalculatorPage() {
                   </div>
                 </div>
 
-                <button style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: 'Medium', fontSize: '12px', color: '#FFFFFF' }} className="w-full mt-6 bg-[#00A651] py-3.5 rounded-[20px] flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                <Link to="/login" style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: 'Medium', color: '#FFFFFF' }} className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] w-full mt-6 bg-[#00A651] py-3.5 rounded-[20px] flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
                   Start Investing {fmt(amount)} <FiArrowRight className="w-4 h-4" />
-                </button>
+                </Link>
 
                 <p className="flex items-center justify-center gap-1.5 text-center text-[11px] text-[#6F6F6F] mt-4">
                   <img src={verify} alt="" className="w-3.5 h-3.5 object-contain" /> Secure . Transparent . Trusted by 10,000+ Investors
@@ -368,13 +369,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col lg:max-w-[150px]">
+                  <div className="flex flex-col lg:max-w-[160px]">
                     <span className="text-[12px] font-semibold text-black">
                       Complete Control
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] leading-[155%]">
                       Withdraw or adjust your savings
-                      
+
                       anytime seamlessly
                     </span>
                   </div>
@@ -397,13 +398,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col lg:max-w-[150px]">
+                  <div className="flex flex-col lg:max-w-[160px]">
                     <span className="text-[12px] font-semibold text-black">
                       Secure & Trusted
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] leading-[155%]">
                       Bank-level security for peace
-                      
+
                       of mind
                     </span>
                   </div>
@@ -427,13 +428,13 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col lg:max-w-[150px]">
+                  <div className="flex flex-col lg:max-w-[160px]">
                     <span className="text-[12px] font-semibold text-black">
                       Fast & Easy
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] leading-[155%]">
                       Invest, track & grow
-                     
+
                       effortlessly
                     </span>
                   </div>
@@ -458,14 +459,12 @@ export default function CalculatorPage() {
                     </div>
                   </div>
 
-                  <div className="flex flex-col lg:max-w-[150px]">
+                  <div className="flex flex-col lg:max-w-[160px]">
                     <span className="text-[12px] font-semibold text-black">
                       Smart Automation
                     </span>
-                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
-                      Save & invest your spare
-                      
-                      change automatically
+                    <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }} className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] leading-[155%]">
+                      Save & invest your spare change automatically
                     </span>
                   </div>
                 </div>
@@ -663,9 +662,9 @@ function SelectBudgetCard({ budgetAmount, setBudgetAmount, fmt, planTitle = 'Fou
             Your returns are projected based on <span className="font-semibold text-gray-700">{planTitle}'s expected {PLAN_APR}% p.a. rate.</span>
           </p>
         </div>
-        <button className="shrink-0 bg-[#00A651] text-white font-semibold px-6 py-3 rounded-[20px] hover:opacity-90 transition-opacity text-sm whitespace-nowrap">
+        <Link to="/login" className="shrink-0 bg-[#00A651] text-white font-semibold px-6 py-3 rounded-[20px] hover:opacity-90 transition-opacity text-sm whitespace-nowrap flex items-center justify-center">
           Start with {fmt(budgetAmount)}
-        </button>
+        </Link>
       </div>
     </div>
   );

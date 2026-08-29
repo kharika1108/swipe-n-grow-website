@@ -71,8 +71,8 @@ export default function PlanDetailsModal({ plan, onClose }) {
               </svg>
             </div>
             <div>
-              <h2 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '18px', lineHeight: '100%', color: '#000000', fontStyle: 'normal', letterSpacing: '0%' }}> {plan.title} </h2>
-              <p style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '14px', lineHeight: '100%', color: '#000000', fontStyle: 'normal', letterSpacing: '0%', verticalAlign: 'middle', marginTop: '6px' }}>Secure your financial future with out investment plan.</p>
+              <h2 style={{ fontFamily: 'Poppins', fontWeight: '600', lineHeight: '100%', color: '#000000', fontStyle: 'normal', letterSpacing: '0%' }} className="text-[16px] sm:text-[17px] md:text-[18px] lg:text-[18px] xl:text-[19px] 2xl:text-[19px]"> {plan.title} </h2>
+              <p style={{ fontFamily: 'Poppins', fontWeight: '400', lineHeight: '100%', color: '#000000', fontStyle: 'normal', letterSpacing: '0%', verticalAlign: 'middle', marginTop: '6px' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">Secure your financial future with out investment plan.</p>
             </div>
           </div>
           <div className="flex gap-2 items-center">
@@ -105,8 +105,8 @@ export default function PlanDetailsModal({ plan, onClose }) {
                 <img src={MinIcon} alt="Min Icon" className="w-4 h-4 object-contain" />
               </div>
               <div className="flex flex-col">
-                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '10px', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }}>Min amount</span>
-                <span className="text-[14px] font-medium text-[#00A651] leading-none">{plan.minAmount}</span>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }} className="text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]">Min amount</span>
+                <span className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] font-medium text-[#00A651] leading-none">{plan.minAmount}</span>
               </div>
             </div>
           </div>
@@ -116,8 +116,8 @@ export default function PlanDetailsModal({ plan, onClose }) {
                 <img src={MaxIcon} alt="Max Icon" className="w-4 h-4 object-contain" />
               </div>
               <div className="flex flex-col">
-                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '10px', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }}>Max amount</span>
-                <span className="text-[14px] font-medium text-[#00A651] leading-none">{plan.maxAmount}</span>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }} className="text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]">Max amount</span>
+                <span className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] font-medium text-[#00A651] leading-none">{plan.maxAmount}</span>
               </div>
             </div>
           </div>
@@ -130,8 +130,8 @@ export default function PlanDetailsModal({ plan, onClose }) {
                 </svg>
               </div>
               <div className="flex flex-col">
-                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '10px', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }}>Returns p.a.</span>
-                <span className="text-[14px] font-medium text-[#00A651] leading-none">24%</span>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }} className="text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]">Returns p.a.</span>
+                <span className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] font-medium text-[#00A651] leading-none">24%</span>
               </div>
             </div>
           </div>
@@ -141,8 +141,8 @@ export default function PlanDetailsModal({ plan, onClose }) {
                 <img src={MinIcon} alt="Min Icon" className="w-4 h-4 object-contain" />
               </div>
               <div className="flex flex-col">
-                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontSize: '10px', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }}>Daily Returns</span>
-                <span className="text-[14px] font-medium text-[#00A651] leading-none">{plan.dailyInterest}</span>
+                <span style={{ fontFamily: 'Poppins', fontWeight: '400', fontStyle: 'Regular', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', marginBottom: '0.25rem' }} className="text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]">Daily Returns</span>
+                <span className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] font-medium text-[#00A651] leading-none">{plan.dailyInterest}</span>
               </div>
             </div>
           </div>
@@ -150,16 +150,16 @@ export default function PlanDetailsModal({ plan, onClose }) {
 
         {/* Return Calculator Area */}
         <div className="flex justify-between items-center mb-3">
-          <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '13px', fontStyle: 'SemiBold', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle' }}>Return Calculator</h3>
-          <span className="text-[10px] text-[#000000] font-['Poppins']" >Drag to see your returns</span>
+          <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontStyle: 'SemiBold', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle' }} className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px]">Return Calculator</h3>
+          <span className="text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px] text-[#000000] font-['Poppins']" >Drag to see your returns</span>
         </div>
         <div className="rounded-2xl p-[1px] bg-gradient-to-b from-[#000000] to-[#6D6D6D] mb-6">
           <div className="bg-white rounded-[15px] p-5 w-full h-full">
 
             <div >
-              <span style={{ fontFamily: 'Gilroy-SemiBold', fontWeight: '400', fontSize: '20px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>₹{investmentAmount}</span>
+              <span style={{ fontFamily: 'Gilroy-SemiBold', fontWeight: '400', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }} className="text-[18px] sm:text-[19px] md:text-[20px] lg:text-[20px] xl:text-[22px] 2xl:text-[22px]">₹{investmentAmount}</span>
             </div>
-            <span style={{ fontFamily: 'Poppins', fontWeight: '300', fontSize: '11px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', fontStyle: 'light', color: '#7A7A7A' }}>Investment amount</span>
+            <span style={{ fontFamily: 'Poppins', fontWeight: '300', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', fontStyle: 'light', color: '#7A7A7A' }} className="text-[9px] sm:text-[10px] md:text-[11px] lg:text-[11px] xl:text-[12px] 2xl:text-[12px]">Investment amount</span>
 
             {/* Custom Slider */}
             <div className="relative w-full h-8 flex items-center mb-1">
@@ -248,9 +248,8 @@ export default function PlanDetailsModal({ plan, onClose }) {
           </span>
         </div>
 
-        {/* Terms & Notes */}
         <div className="mb-8">
-          <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', fontSize: '14px', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold', marginBottom: '15px' }}>Terms & Notes</h3>
+          <h3 style={{ fontFamily: 'Poppins', fontWeight: '600', lineHeight: '100%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', fontStyle: 'SemiBold', marginBottom: '15px' }} className="text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px]">Terms & Notes</h3>
           <ul className="flex flex-col gap-2">
             <li className="flex items-start gap-2">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#81BD93" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
@@ -295,7 +294,7 @@ export default function PlanDetailsModal({ plan, onClose }) {
         <div className="flex justify-end gap-3 mt-auto">
           <button
             onClick={onClose}
-            className="px-6 py-2 rounded-xl border bg-white border-gray-200 text-[12px] font-semibold text-black hover:bg-gray-50 transition-colors font-['Poppins']"
+            className="px-6 py-2 rounded-xl border bg-white border-gray-200 text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] font-semibold text-black hover:bg-gray-50 transition-colors font-['Poppins']"
           >
             Close
           </button>

@@ -7,25 +7,25 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <section className="w-full flex flex-col items-center mt-10 md:mt-20 relative z-10">
-      <div className="max-w-[1200px] w-full px-4 md:px-10 lg:px-20">
+    <section className="w-full flex flex-col items-center mt-10 lg:mt-20 relative z-10">
+      <div className="max-w-[1400px] w-full px-4 sm:px-6 md:px-10 lg:px-16 xl:px-20">
         {/* Main Footer Box */}
         <div
-          className="w-full p-6 md:p-12 flex flex-col shadow-sm"
+          className="w-full p-6 sm:p-8 md:p-10 lg:p-12 flex flex-col shadow-sm"
           style={{
             borderRadius: '40px',
             border: '1px solid #D6DDED',
             background: 'linear-gradient(180deg, #FFFFFF 0%, #F6F9FF 100%)'
           }}
         >
-          <div className="flex flex-col md:flex-row justify-between w-full gap-10 md:gap-0">
+          <div className="flex flex-col lg:flex-row justify-between w-full gap-10 lg:gap-0">
             {/* Left Side */}
-            <div className="flex flex-col w-full md:max-w-[400px]">
-              <img src={Logo} alt="SwipeNGrow" className="h-[80px] md:h-[160px] object-contain md:-mb-8 md:-mt-7 md:-ml-6 origin-left self-start mb-4" />
-              <p className="text-[13px] text-[#8987A1] font-['Poppins'] font-regular mb-6 leading-[1.8] md:ml-5">
-                Ready to build a smarter financial future? Get started with <br className="hidden md:block" />SwipeNGrow today and watch your savings work harder <br className="hidden md:block" />for you.
+            <div className="flex flex-col w-full lg:max-w-[400px]">
+              <img src={Logo} alt="SwipeNGrow" className="h-[80px] lg:h-[160px] object-contain lg:-mb-8 lg:-mt-7 lg:-ml-6 origin-left self-start mb-4" />
+              <p className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] text-[#8987A1] font-['Poppins'] font-regular mb-6 leading-[1.8] lg:ml-5">
+                Ready to build a smarter financial future? Get started with SwipeNGrow today and watch your savings work harder for you.
               </p>
-              <div className="flex flex-col md:flex-row md:items-center gap-4 md:gap-8 text-[13px] text-[#404040] font-regular font-['inter'] mb-8 md:ml-5">
+              <div className="flex flex-col sm:flex-row sm:items-center gap-4 lg:gap-8 text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] text-[#404040] font-regular font-['inter'] mb-8 lg:ml-5">
                 <a href="tel:+919000012146" className="flex items-center gap-2 hover:text-[#234897] transition-colors">
                   <img src={Calling} alt="Calling" className='w-4 h-4' />
                   +91 9000012146
@@ -35,7 +35,7 @@ export default function Footer() {
                   info@swipengrow.com
                 </a>
               </div>
-              <div className="flex items-center gap-1.5 text-[12.5px] text-[#8987A1] font-['inter'] md:mt-6 md:ml-5">
+              <div className="flex items-center gap-1.5 text-[10px] sm:text-[11px] md:text-[12.5px] lg:text-[12.5px] xl:text-[13px] 2xl:text-[13px] text-[#8987A1] font-['inter'] lg:mt-6 lg:ml-5">
                 Made with 
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="#ef4444" xmlns="http://www.w3.org/2000/svg" className="mt-[1px]">
                   <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
@@ -44,9 +44,9 @@ export default function Footer() {
               </div>
             </div>
             {/* Right Side */}
-            <div className="flex flex-col items-start md:items-end w-full md:w-1/2">
+            <div className="flex flex-col items-start lg:items-end w-full lg:w-1/2">
               {/* Navigation */}
-              <div className="flex flex-wrap gap-4 md:gap-9 text-[14px] font-['inter'] text-[#000000] mb-8 md:mb-11 mt-2 md:mt-4">
+              <div className="flex flex-wrap gap-4 lg:gap-9 text-[12px] sm:text-[13px] md:text-[14px] lg:text-[14px] xl:text-[15px] 2xl:text-[15px] font-['inter'] text-[#000000] mb-8 lg:mb-11 mt-2 lg:mt-4">
                 <Link
                   to="/"
                   className="text-gray-700 hover:text-blue-600 transition-colors"
@@ -86,18 +86,18 @@ export default function Footer() {
                 </Link>
               </div>
               {/* Subscribe text */}
-              <p className="text-[13px] text-[#8987A1] font-['inter'] text-left md:text-left w-full md:max-w-[310px] mb-6 leading-[1.6]">
-                Subscribe to get the latest updates on finance, investments, <br className="hidden md:block" />and market insights.
+              <p className="text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] text-[#8987A1] font-['inter'] text-left lg:text-left w-full lg:max-w-[310px] mb-6 leading-[1.6]">
+                Subscribe to get the latest updates on finance, investments, and market insights.
               </p>
               {/* Input field */}
-              <div className="relative w-full max-w-[310px] mb-8 md:mb-5 rounded-full p-[1px] bg-gradient-to-r from-black to-white">
+              <div className="relative w-full max-w-[310px] mb-8 lg:mb-5 rounded-full p-[1px] bg-gradient-to-r from-black to-white">
                 <div className="relative w-full h-full bg-white rounded-full">
                   <input
                     type="email"
                     placeholder="Enter email address"
-                    className="w-full h-12 rounded-full pl-6 pr-[110px] text-[13px] outline-none font-['Manrope'] bg-transparent text-[#333333]"
+                    className="w-full h-12 rounded-full pl-6 pr-[110px] text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13px] xl:text-[14px] 2xl:text-[14px] outline-none font-['Manrope'] bg-transparent text-[#333333]"
                   />
-                  <button className="absolute right-1 top-1 bottom-1 bg-[#00A859] text-white px-4 md:px-5 rounded-full text-[12px] md:text-[13px] font-semibold hover:bg-[#008f4c] transition-colors font-['Manrope'] z-10">
+                  <button className="absolute right-1 top-1 bottom-1 bg-[#00A859] text-white px-4 lg:px-5 rounded-full text-[12px] lg:text-[13px] font-semibold hover:bg-[#008f4c] transition-colors font-['Manrope'] z-10">
                     Get Listed
                   </button>
                 </div>
@@ -136,7 +136,7 @@ export default function Footer() {
                 </a>
               </div>
               {/* Links */}
-              <div className="flex gap-3 text-[12px] text-[#000000] font-['Roboto'] font-medium">
+              <div className="flex gap-3 text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px] text-[#000000] font-['Roboto'] font-medium">
                 <a href="#" className="hover:text-gray-800">Privacy Policy</a>
                 <span className='text-[#000000]'>|</span>
                 <a href="#" className="hover:text-[#000000]">Terms & Conditions</a>
@@ -153,10 +153,10 @@ export default function Footer() {
           <span
             style={{
               color: '#020202',
-              fontSize: '12px',
               fontWeight: 300,
               fontFamily: 'Roboto',
             }}
+            className="text-[10px] sm:text-[11px] md:text-[12px] lg:text-[12px] xl:text-[13px] 2xl:text-[13px]"
           >
             © Copyright 2026 - SwipeNGrow Private Limited. All Rights Reserved
           </span>

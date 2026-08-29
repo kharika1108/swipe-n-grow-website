@@ -113,12 +113,12 @@ const FaqPage = () => {
             <span className="text-[10px] font-semibold text-green-600 tracking-wider">FAQ's</span>
           </div>
 
-          <h1 style={{ fontFamily: 'Poppins', fontWeight: '500', fontSize: '46px', lineHeight: '44px', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', fontStyle: 'Medium' }}>
+          <h1 style={{ fontFamily: 'Poppins', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000' }} className="font-medium text-[30px] leading-[34px] sm:text-[34px] sm:leading-[38px] md:text-[38px] md:leading-[40px] lg:text-[42px] lg:leading-[44px] xl:text-[46px] xl:leading-[44px] 2xl:text-[50px] 2xl:leading-[48px]">
             Frequently Asked<br />
-            <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: 'Medium', fontSize: '46px', color: '#23489F', lineHeight: '50px', letterSpacing: '-1%' }}>Questions</span>
+            <span style={{ fontFamily: 'Poppins', color: '#23489F', letterSpacing: '-1%' }} className="font-medium text-[30px] leading-[34px] sm:text-[34px] sm:leading-[38px] md:text-[38px] md:leading-[40px] lg:text-[42px] lg:leading-[44px] xl:text-[46px] xl:leading-[50px] 2xl:text-[50px] 2xl:leading-[54px]">Questions</span>
           </h1>
 
-          <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#000000', lineHeight: '20px', letterSpacing: '1px' }} className='max-w-[500px] mb-8 mt-4'>
+          <p style={{ fontFamily: 'Poppins', color: '#000000', letterSpacing: '1px' }} className='max-w-[500px] mb-8 mt-4 font-normal text-[11px] leading-[18px] sm:text-[12px] sm:leading-[18px] md:text-[12px] md:leading-[18px] lg:text-[13px] lg:leading-[20px] xl:text-[13px] xl:leading-[20px] 2xl:text-[14px] 2xl:leading-[22px]'>
             Find answers to common questions about our services, investment plans and how SwipeNGrow helps you grow.
           </p>
 
@@ -263,10 +263,10 @@ const FaqPage = () => {
               <div className="inline-flex items-center justify-center bg-blue-50 border border-blue-100 px-3 py-1 rounded-full mb-6">
                 <span style={{ fontFamily: 'Poppins', fontWeight: 700, fontStyle: 'Bold', fontSize: '9px', color: '#1862E0' }}>STILL HAVING QUESTIONS</span>
               </div>
-              <h2 style={{ fontFamily: 'Poppins', fontWeight: 600, fontStyle: 'SemiBold', fontSize: '25px', color: '#000000' }}>
+              <h2 style={{ fontFamily: 'Poppins', color: '#000000' }} className="font-semibold text-[20px] sm:text-[22px] md:text-[22px] lg:text-[24px] xl:text-[25px] 2xl:text-[28px]">
                 We're Here to <span className="text-[#1862E0]">Help You</span>
               </h2>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: 'Regular', fontSize: '13px', color: '#68758C', marginBottom: '15px' }}>
+              <p style={{ fontFamily: 'Poppins', color: '#68758C' }} className="font-normal text-[11px] sm:text-[12px] md:text-[12px] lg:text-[13px] xl:text-[13px] 2xl:text-[14px] mb-[15px]">
                 Our support team is always ready to assist you with any questions or concerns.
               </p>
               <Link to="/contact" className="bg-[#00A651] text-white px-6 py-3 rounded-xl text-[13px] font-medium inline-flex items-center justify-center gap-2 hover:bg-green-600 transition-colors shadow-md">

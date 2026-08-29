@@ -1,4 +1,4 @@
-import React, { useState } from 'react'; // trigger rebuild
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from './Navbar';
 import ITSectorImg from './assets/IT-Sector.png';
@@ -42,13 +42,13 @@ export default function PortfolioPage() {
             <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: "Medium", lineHeight: '1.2', letterSpacing: '-1%', verticalAlign: 'middle', color: '#000000', }}>Technology & IT</span><br />
             <span style={{ fontFamily: 'Poppins', fontWeight: 500, fontStyle: "Medium", lineHeight: '1.2', letterSpacing: '-1%', verticalAlign: 'middle', color: '#23489F' }}>investment Strategy</span>
           </h1>
-          <p style={{ fontFamily: 'Poppins', fontWeight: 400, fontStyle: "Regular", fontSize: '14px', lineHeight: '1.5', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '30px' }} className="max-w-[600px]">
+          <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '30px' }} className="max-w-[600px] font-normal text-[12px] leading-[1.4] sm:text-[13px] md:text-[14px] md:leading-[1.5] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
             Capturing long-term value across IT services, SaaS, fintech and deep-tech startups in the digital economy.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mb-8">
-            <button className="bg-[#00A651] text-white px-8 py-3 rounded-xl text-[14px] font-semibold hover:bg-[#008C44] transition-colors">
+            <Link to="/login" className="bg-[#00A651] text-white px-8 py-3 rounded-xl text-[14px] font-semibold hover:bg-[#008C44] transition-colors flex items-center justify-center">
               Invest Now
-            </button>
+            </Link>
             <button className="bg-white text-[#23489F] px-8 py-3 rounded-xl text-[14px] font-semibold border border-[#00A651] hover:bg-gray-50 transition-colors">
               Download Brochure
             </button>
@@ -118,10 +118,10 @@ export default function PortfolioPage() {
 
               {/* Text Content */}
               <h2 className="text-[24px] font-semibold text-black mb-4">Technology & IT Investment Strategy</h2>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
                 Capturing long-term value across IT services, SaaS, fintech, and deep-tech startups in the digital economy.
               </p>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
                 India's IT sector - home to global giants like TCS, Infosys, and Wipro - as well as a thriving startup ecosystem, presents unmatched investment opportunities. Our approach blends fundamental analysis with sector intelligence to identify winners across market caps.
               </p>
             </div>
@@ -129,7 +129,7 @@ export default function PortfolioPage() {
             <div className="w-full lg:max-w-[420px] xl:max-w-[560px]">
 
               <h3 className="text-[24px] font-semibold text-black mb-4">Why Invest in Technology & IT</h3>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
                 The global digital economy is expanding at an unprecedented
                 pace. India's IT sector contributes over $250 billion in exports and continues to attract global investment. Our investment thesis focuses on secular growth trends that transcend economic cycles.
               </p>
@@ -163,7 +163,7 @@ export default function PortfolioPage() {
             <div className="w-full lg:max-w-[420px] xl:max-w-[560px]">
 
               <h3 className="text-[24px] font-semibold text-black mb-4">Fintech & Digital Finance Investments</h3>
-              <p style={{ fontFamily: 'Poppins', fontWeight: 300, fontStyle: "Light", fontSize: '14px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }}>
+              <p style={{ fontFamily: 'Poppins', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000', marginBottom: '20px' }} className="font-light text-[12px] leading-[140%] sm:text-[13px] sm:leading-[150%] md:text-[14px] md:leading-[155%] lg:text-[15px] xl:text-[16px] 2xl:text-[16px]">
                 Fintech is disrupting traditional banking and financial services with payments, lending, insurance, and wealth management solutions. We identify high-quality fintech companies with scalable business models and strong regulatory standing for your investment portfolio.
               </p>
             </div>
@@ -269,7 +269,7 @@ export default function PortfolioPage() {
                 <span className="text-[12px] font-semibold text-black">
                   Complete Control
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Withdraw or adjust your savings
 
                   anytime seamlessly
@@ -298,7 +298,7 @@ export default function PortfolioPage() {
                 <span className="text-[12px] font-semibold text-black">
                   Secure & Trusted
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Bank-level security for peace
 
                   of mind
@@ -328,7 +328,7 @@ export default function PortfolioPage() {
                 <span className="text-[12px] font-semibold text-black">
                   Fast & Easy
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Invest, track & grow
 
                   effortlessly
@@ -359,7 +359,7 @@ export default function PortfolioPage() {
                 <span className="text-[12px] font-semibold text-black">
                   Smart Automation
                 </span>
-                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '10px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
+                <span style={{ fontFamily: 'Poppins', fontWeight: 275, fontStyle: "ExtraLight", fontSize: '12px', lineHeight: '155%', letterSpacing: '0%', verticalAlign: 'middle', color: '#000000' }}>
                   Save & invest your spare
 
                   change automatically
